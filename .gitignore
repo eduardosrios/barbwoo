@@ -1,0 +1,23 @@
+# Local agent instructions and project planning
+/AGENTS.md
+/IGNORE.MD
+/0temp.md
+/FILTRO IMAGENS VERTICAIS.MD
+/dev-instructions/
+/texts/
+/referencias/
+
+# Local QA, diagnostics, and temporary material
+/tmp/
+/.playwright-mcp/
+/test-results/
+/playwright-report/
+/coverage/
+*.log
+*.zip
+
+# Dependencies and local tooling
+/node_modules/
+.env
+.env.*
+!.env.example
