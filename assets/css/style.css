@@ -755,6 +755,18 @@ body {
 .barbwoo-team-directory__grid nav a { display: grid; width: 29px; height: 29px; place-items: center; border-radius: 50%; background: #050505; color: #fff; font-size: .8rem; text-decoration: none; }
 .barbwoo-team-directory__grid nav a:hover, .barbwoo-team-directory__grid nav a:focus-visible { background: #d0b66e; color: #1f1f1f; outline: none; }
 
+.barbwoo-pricing-banner { position: relative; display: grid; align-content: end; min-height: clamp(620px, 57vw, 880px); padding: clamp(45px, 6.5vw, 105px) max(24px, 7.3vw); overflow: hidden; background: url("../images/barber-portrait-04.jpg") 72% center / cover no-repeat; color: #fff; isolation: isolate; }
+.barbwoo-pricing-banner::before { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(150,72,94,.94) 0%, rgba(109,51,73,.73) 43%, rgba(39,37,55,.11) 77%); content: ""; }
+.barbwoo-pricing-banner::after { position: absolute; z-index: -1; top: 0; right: 0; left: 0; height: 27%; background: rgba(239,198,196,.38); content: ""; }
+.barbwoo-pricing-banner__services { position: absolute; top: 29px; left: max(24px, 7.3vw); display: inline-flex; align-items: center; gap: 25px; border: 2px solid #fff; padding: 12px 28px; color: #fff; font-size: .85rem; font-weight: 800; letter-spacing: .18em; text-decoration: none; text-transform: uppercase; }
+.barbwoo-pricing-banner__copy { max-width: 560px; }
+.barbwoo-pricing-banner__copy > p:first-child { display: inline-flex; align-items: center; gap: 12px; margin: 0; font-weight: 800; }
+.barbwoo-pricing-banner__copy > p:first-child::after { width: 80px; height: 2px; background: #fff; content: ""; }
+.barbwoo-pricing-banner__copy h2 { margin: 17px 0 8px; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(4.2rem, 7.7vw, 9rem); font-weight: 400; letter-spacing: .04em; line-height: .87; text-transform: uppercase; }
+.barbwoo-pricing-banner__copy h3 { display: flex; align-items: center; gap: 12px; margin: 0; font-size: .9rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.barbwoo-pricing-banner__copy h3::before { width: 45px; height: 2px; background: #fff; content: ""; }
+.barbwoo-pricing-banner__copy > p:last-child { max-width: 510px; margin: clamp(55px, 7vw, 105px) 0 0; font-size: clamp(1rem, 1.45vw, 1.4rem); font-weight: 800; line-height: 1.5; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -813,6 +825,7 @@ body {
   .barbwoo-team-directory__grid { gap: 28px; }
   .barbwoo-team-directory__grid article > div { gap: 10px; }
   .barbwoo-team-directory__grid article > div p { font-size: .86rem; }
+  .barbwoo-pricing-banner { min-height: 680px; }
 }
 
 @media (max-width: 575.98px) {
@@ -1030,4 +1043,10 @@ body {
   .barbwoo-team-directory__grid article > div { grid-template-columns: auto 1fr; }
   .barbwoo-team-directory__grid article > div > span { display: none; }
   .barbwoo-team-directory__grid h3 { font-size: 1.7rem; }
+  .barbwoo-pricing-banner { min-height: 680px; padding: 38px 23px 70px; background-position: 61% center; }
+  .barbwoo-pricing-banner::before { background: linear-gradient(90deg, rgba(133,62,81,.9), rgba(74,45,63,.52)); }
+  .barbwoo-pricing-banner::after { height: 25%; }
+  .barbwoo-pricing-banner__services { top: 22px; left: 23px; gap: 16px; padding: 10px 16px; font-size: .69rem; }
+  .barbwoo-pricing-banner__copy h2 { font-size: clamp(4rem, 20vw, 5.2rem); }
+  .barbwoo-pricing-banner__copy > p:last-child { margin-top: 62px; font-size: .95rem; }
 }
