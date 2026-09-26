@@ -641,6 +641,10 @@ body {
 .barbwoo-experience-note h2 { position: absolute; right: 7%; bottom: -2%; margin: 0; color: #fff; font-family: "Bowlby One SC", sans-serif; font-size: clamp(3rem, 7vw, 8rem); font-weight: 400; letter-spacing: -.075em; line-height: .78; text-align: right; }
 .barbwoo-experience-note h2 span { color: #087b39; }
 
+.barbwoo-appointment-strip { display: flex; justify-content: flex-end; padding: clamp(40px, 5vw, 90px) max(24px, 9vw); background: #c4b29f; }
+.barbwoo-appointment-strip a { display: inline-flex; align-items: center; gap: clamp(48px, 8vw, 130px); min-width: min(100%, 550px); justify-content: space-between; padding: 24px 35px; background: #0d0e0b; color: #fff; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(1.15rem, 1.85vw, 2rem); letter-spacing: .055em; text-decoration: none; text-transform: uppercase; }
+.barbwoo-appointment-strip a i { color: #fff; font-size: 1.25em; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -857,4 +861,6 @@ body {
   .barbwoo-experience-note { padding: 70px 23px; }
   .barbwoo-experience-note > div { min-height: 420px; border-radius: 0 0 28px 28px; }
   .barbwoo-experience-note h2 { right: 7%; font-size: clamp(2.8rem, 15vw, 4.6rem); }
+  .barbwoo-appointment-strip { padding: 28px 23px; }
+  .barbwoo-appointment-strip a { min-width: 100%; padding: 20px; }
 }
