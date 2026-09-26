@@ -899,6 +899,15 @@ body {
 .barbwoo-word-ribbon p span { display: inline-block; margin: 0 .33em; font-size: .55em; vertical-align: .14em; }
 .barbwoo-word-ribbon__plane--bottom { height: 160px; margin: -28px -3% 0; transform: skewY(-10deg); border-top: 2px solid #050505; border-bottom: 0; }
 .barbwoo-word-ribbon h2 { margin: -57px 0 0; padding: 0 23px 72px; font-size: clamp(2.5rem, 4.5vw, 5.3rem); font-weight: 400; line-height: .99; letter-spacing: -.045em; text-transform: uppercase; }
+.barbwoo-book-offer { padding: 65px max(23px, 8vw); background: #fff; }
+.barbwoo-book-offer > div { position: relative; min-height: 485px; overflow: hidden; padding: 89px 23px 78px; background: #fff5f2; color: #17161b; text-align: center; }
+.barbwoo-book-offer h2 { margin: 0; font-size: clamp(3.1rem, 4.4vw, 5.5rem); font-weight: 800; line-height: 1.12; letter-spacing: -.047em; text-transform: none; }
+.barbwoo-book-offer h2 strong { color: #f57458; font-weight: inherit; }
+.barbwoo-book-offer > div > p:not(.barbwoo-book-offer__seal) { max-width: 660px; margin: 38px auto 43px; color: #70686a; font-size: 1rem; line-height: 1.7; }
+.barbwoo-book-offer a { display: inline-block; padding: 16px 27px; background: #f57458; color: #fff; font-size: .96rem; font-weight: 600; text-decoration: none; }
+.barbwoo-book-offer__seal { position: absolute; top: 42px; left: 55px; width: 122px; height: 122px; margin: 0; font-size: .77rem; line-height: 1.1; transform: rotate(-42deg); }
+.barbwoo-book-offer__seal i { position: absolute; top: 38px; left: 50px; color: #f5ad9d; font-size: 4.6rem; font-style: normal; font-weight: 200; line-height: 1; }
+.barbwoo-book-offer__plus--right { position: absolute; right: 38px; bottom: 25px; color: #f5ad9d; font-size: 6.2rem; font-weight: 200; line-height: 1; }
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -1279,4 +1288,10 @@ body {
   .barbwoo-word-ribbon p { padding: 29px 0 31px; font-size: clamp(2.25rem, 10vw, 4rem); transform: translateX(-20%); }
   .barbwoo-word-ribbon__plane--bottom { height: 115px; }
   .barbwoo-word-ribbon h2 { margin-top: 0; padding-bottom: 62px; }
+  .barbwoo-book-offer { padding: 32px 23px; }
+  .barbwoo-book-offer > div { min-height: 0; padding: 106px 22px 72px; }
+  .barbwoo-book-offer h2 { font-size: clamp(2.45rem, 12vw, 4.1rem); }
+  .barbwoo-book-offer > div > p:not(.barbwoo-book-offer__seal) { margin: 29px auto 36px; font-size: .94rem; }
+  .barbwoo-book-offer__seal { top: 26px; left: 15px; transform: scale(.7) rotate(-42deg); transform-origin: top left; }
+  .barbwoo-book-offer__plus--right { right: 13px; bottom: 13px; font-size: 4.8rem; }
 }
