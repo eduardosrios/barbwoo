@@ -826,6 +826,19 @@ body {
 .barbwoo-journal-grid h2 { margin: 0; color: #262a36; font-size: clamp(1.25rem, 1.7vw, 2rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.06; }
 .barbwoo-journal-grid time { color: #292d37; font-size: .88rem; white-space: nowrap; }
 
+.barbwoo-package-menu { padding: 0 max(24px, 5vw); background: #1e1d24; }
+.barbwoo-package-menu > div { padding: clamp(70px, 8vw, 125px) max(24px, 10vw); background: #f5f1ea; }
+.barbwoo-package-menu h2 { max-width: 870px; margin: 0 auto clamp(55px, 7vw, 105px); color: #282624; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.9rem, 3.25vw, 4rem); font-weight: 400; letter-spacing: -.04em; line-height: 1.12; text-align: center; }
+.barbwoo-package-menu__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(55px, 9vw, 155px); max-width: 1340px; margin: 0 auto; }
+.barbwoo-package-menu ul { display: grid; gap: 31px; margin: 0; padding: 0; list-style: none; }
+.barbwoo-package-menu li { display: grid; grid-template-columns: 120px minmax(0, 1fr) auto; align-items: center; gap: 28px; }
+.barbwoo-package-menu li img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: center; filter: saturate(.7); }
+.barbwoo-package-menu li > div { display: grid; grid-template-columns: auto minmax(40px, 1fr); column-gap: 15px; align-items: baseline; }
+.barbwoo-package-menu li > div::after { grid-column: 2; height: 1px; border-top: 1px dashed #d8d1c6; content: ""; }
+.barbwoo-package-menu h3 { margin: 0; color: #3c3835; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.25rem, 1.7vw, 2rem); font-weight: 400; }
+.barbwoo-package-menu li p { grid-column: 1 / -1; margin: 10px 0 0; color: #918b84; font-size: .95rem; }
+.barbwoo-package-menu li > strong { color: #393431; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.35rem, 2vw, 2.2rem); font-weight: 400; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -896,6 +909,10 @@ body {
   .barbwoo-journal-grid > div { gap: 18px; padding: 36px; }
   .barbwoo-journal-grid footer { gap: 10px; margin-right: 16px; margin-left: 16px; }
   .barbwoo-journal-grid time { font-size: .72rem; }
+  .barbwoo-package-menu > div { padding-right: 7vw; padding-left: 7vw; }
+  .barbwoo-package-menu__grid { gap: 55px; }
+  .barbwoo-package-menu li { grid-template-columns: 94px minmax(0, 1fr) auto; gap: 18px; }
+  .barbwoo-package-menu li img { width: 94px; height: 94px; }
 }
 
 @media (max-width: 575.98px) {
@@ -1150,4 +1167,13 @@ body {
   .barbwoo-journal-grid > div { grid-template-columns: 1fr; gap: 18px; padding: 48px 23px; }
   .barbwoo-journal-grid img { height: 220px; }
   .barbwoo-journal-grid footer { margin: 22px; }
+  .barbwoo-package-menu { padding: 0; }
+  .barbwoo-package-menu > div { padding: 75px 23px; }
+  .barbwoo-package-menu h2 { margin-bottom: 60px; font-size: clamp(1.85rem, 9vw, 3rem); }
+  .barbwoo-package-menu__grid { grid-template-columns: 1fr; gap: 34px; }
+  .barbwoo-package-menu ul { gap: 24px; }
+  .barbwoo-package-menu li { grid-template-columns: 74px minmax(0, 1fr) auto; gap: 15px; }
+  .barbwoo-package-menu li img { width: 74px; height: 74px; }
+  .barbwoo-package-menu h3 { font-size: 1.16rem; }
+  .barbwoo-package-menu li p { margin-top: 6px; font-size: .77rem; }
 }
