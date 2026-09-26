@@ -818,6 +818,14 @@ body {
 .barbwoo-red-feature__aside .barbwoo-red-feature__copy { min-height: 340px; }
 .barbwoo-red-feature__aside .barbwoo-red-feature__copy p { font-size: .92rem; }
 
+.barbwoo-journal-grid { padding: clamp(70px, 8vw, 130px) max(24px, 7.5vw); background: #827be6; }
+.barbwoo-journal-grid > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; padding: clamp(38px, 5vw, 80px); background: #f5f3eb; }
+.barbwoo-journal-grid article { overflow: hidden; border: 1px solid #929292; border-radius: 20px; background: #f7f5ee; }
+.barbwoo-journal-grid img { display: block; width: calc(100% - 42px); height: clamp(190px, 16vw, 285px); margin: 21px auto 0; border-radius: 14px; object-fit: cover; object-position: center; }
+.barbwoo-journal-grid footer { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 18px; margin: 28px 21px 28px; padding-top: 22px; border-top: 1px solid #d4d1ca; }
+.barbwoo-journal-grid h2 { margin: 0; color: #262a36; font-size: clamp(1.25rem, 1.7vw, 2rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.06; }
+.barbwoo-journal-grid time { color: #292d37; font-size: .88rem; white-space: nowrap; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -884,6 +892,10 @@ body {
   .barbwoo-relaxation__cards article { padding: 25px; }
   .barbwoo-red-feature { gap: 30px; padding-right: 4vw; padding-left: 4vw; }
   .barbwoo-red-feature > article { min-height: 740px; }
+  .barbwoo-journal-grid { padding-right: 5vw; padding-left: 5vw; }
+  .barbwoo-journal-grid > div { gap: 18px; padding: 36px; }
+  .barbwoo-journal-grid footer { gap: 10px; margin-right: 16px; margin-left: 16px; }
+  .barbwoo-journal-grid time { font-size: .72rem; }
 }
 
 @media (max-width: 575.98px) {
@@ -1134,4 +1146,8 @@ body {
   .barbwoo-red-feature__copy h2 { font-size: clamp(2.2rem, 12vw, 3.5rem); }
   .barbwoo-red-feature__copy a { right: 23px; bottom: 28px; }
   .barbwoo-red-feature__aside { display: none; }
+  .barbwoo-journal-grid { padding: 0; }
+  .barbwoo-journal-grid > div { grid-template-columns: 1fr; gap: 18px; padding: 48px 23px; }
+  .barbwoo-journal-grid img { height: 220px; }
+  .barbwoo-journal-grid footer { margin: 22px; }
 }
