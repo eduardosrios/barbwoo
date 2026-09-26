@@ -598,6 +598,24 @@ body {
 .barbwoo-rate-cards article:nth-child(2) a { background: #f16e50; color: #fff; }
 .barbwoo-rate-cards__more { display: inline-block; margin-top: 38px; padding: 16px 28px; background: #f16e50; color: #fff; font-size: .9rem; font-weight: 700; text-decoration: none; }
 
+.barbwoo-about-panel { display: grid; grid-template-columns: 1.03fr .97fr; min-height: 615px; background: #2c2c2b; color: #eee; }
+.barbwoo-about-panel__copy { padding: clamp(60px, 7vw, 128px) clamp(30px, 9vw, 165px); }
+.barbwoo-about-panel h2 { margin: 0; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(3rem, 5vw, 5.7rem); font-weight: 400; letter-spacing: .045em; text-transform: uppercase; }
+.barbwoo-about-panel h2 span { color: #af9a61; }
+.barbwoo-about-panel__copy > i { display: block; width: 80px; height: 1px; margin: 48px 0 54px; background: rgba(255,255,255,.25); }
+.barbwoo-about-panel__copy > p { max-width: 560px; margin: 0; color: rgba(255,255,255,.58); font-size: clamp(.98rem, 1.4vw, 1.32rem); line-height: 1.5; }
+.barbwoo-about-panel ul { margin: 64px 0 0; padding: 0; list-style: none; }
+.barbwoo-about-panel li { padding: 25px 0; border-bottom: 1px dashed rgba(255,255,255,.2); font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(1.1rem, 1.6vw, 1.7rem); letter-spacing: .035em; text-transform: uppercase; }
+.barbwoo-about-panel li::before { margin-right: 25px; color: #af9a61; content: "✓"; }
+.barbwoo-about-panel__services { display: grid; grid-template-columns: repeat(2, 1fr); }
+.barbwoo-about-panel__services a { position: relative; min-height: 100%; overflow: hidden; color: #fff; text-decoration: none; }
+.barbwoo-about-panel__services a::after { position: absolute; inset: 0; background: rgba(15,13,10,.57); content: ""; transition: background-color .2s ease; }
+.barbwoo-about-panel__services a:hover::after { background: rgba(15,13,10,.3); }
+.barbwoo-about-panel__services img { width: 100%; height: 100%; object-fit: cover; }
+.barbwoo-about-panel__services a:first-child img { object-position: 52% center; }
+.barbwoo-about-panel__services a:last-child img { object-position: 50% center; }
+.barbwoo-about-panel__services span { position: absolute; z-index: 1; top: 36%; left: 50%; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(1.4rem, 2.25vw, 2.8rem); letter-spacing: .04em; text-transform: uppercase; transform: translate(-50%, -50%); }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -639,6 +657,8 @@ body {
   .barbwoo-services-intro__visuals { gap: 25px; }
   .barbwoo-warm-services__cards { gap: 16px; }
   .barbwoo-rate-cards__grid { grid-template-columns: 1fr; max-width: 600px; }
+  .barbwoo-about-panel { grid-template-columns: 1fr; }
+  .barbwoo-about-panel__services { min-height: 420px; }
 }
 
 @media (max-width: 575.98px) {
@@ -789,4 +809,10 @@ body {
   .barbwoo-rate-cards article { min-height: 0; padding: 38px 26px; }
   .barbwoo-rate-cards article > i { height: 62px; font-size: 3.2rem; }
   .barbwoo-rate-cards p { min-height: 0; }
+  .barbwoo-about-panel__copy { padding: 70px 23px; }
+  .barbwoo-about-panel__copy > i { margin: 35px 0; }
+  .barbwoo-about-panel ul { margin-top: 42px; }
+  .barbwoo-about-panel li { padding: 18px 0; font-size: 1.2rem; }
+  .barbwoo-about-panel__services { grid-template-columns: 1fr; min-height: 0; }
+  .barbwoo-about-panel__services a { min-height: 260px; }
 }
