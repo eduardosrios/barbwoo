@@ -767,6 +767,13 @@ body {
 .barbwoo-pricing-banner__copy h3::before { width: 45px; height: 2px; background: #fff; content: ""; }
 .barbwoo-pricing-banner__copy > p:last-child { max-width: 510px; margin: clamp(55px, 7vw, 105px) 0 0; font-size: clamp(1rem, 1.45vw, 1.4rem); font-weight: 800; line-height: 1.5; }
 
+.barbwoo-metrics-ribbon { padding: clamp(90px, 11vw, 165px) max(24px, 8.5vw); background: #fff3f3; }
+.barbwoo-metrics-ribbon > div { display: grid; grid-template-columns: repeat(4, 1fr); align-items: center; min-height: 310px; padding: 46px clamp(24px, 6vw, 105px); background: #fff; }
+.barbwoo-metrics-ribbon article { display: grid; justify-items: center; gap: 13px; padding: 8px 20px; color: #332931; text-align: center; }
+.barbwoo-metrics-ribbon article > i { color: #bd808c; font-size: clamp(2rem, 3vw, 3.5rem); }
+.barbwoo-metrics-ribbon strong { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.4rem, 4vw, 4.9rem); font-weight: 400; line-height: 1; }
+.barbwoo-metrics-ribbon p { margin: 0; color: #494149; font-size: 1rem; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -826,6 +833,7 @@ body {
   .barbwoo-team-directory__grid article > div { gap: 10px; }
   .barbwoo-team-directory__grid article > div p { font-size: .86rem; }
   .barbwoo-pricing-banner { min-height: 680px; }
+  .barbwoo-metrics-ribbon > div { padding-right: 35px; padding-left: 35px; }
 }
 
 @media (max-width: 575.98px) {
@@ -1049,4 +1057,9 @@ body {
   .barbwoo-pricing-banner__services { top: 22px; left: 23px; gap: 16px; padding: 10px 16px; font-size: .69rem; }
   .barbwoo-pricing-banner__copy h2 { font-size: clamp(4rem, 20vw, 5.2rem); }
   .barbwoo-pricing-banner__copy > p:last-child { margin-top: 62px; font-size: .95rem; }
+  .barbwoo-metrics-ribbon { padding: 70px 23px; }
+  .barbwoo-metrics-ribbon > div { grid-template-columns: repeat(2, 1fr); gap: 43px 10px; min-height: 0; padding: 52px 15px; }
+  .barbwoo-metrics-ribbon article { gap: 10px; padding: 0 5px; }
+  .barbwoo-metrics-ribbon strong { font-size: 2.4rem; }
+  .barbwoo-metrics-ribbon p { font-size: .8rem; }
 }
