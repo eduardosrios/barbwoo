@@ -741,6 +741,20 @@ body {
 .barbwoo-latest-styles__shop { padding: clamp(110px, 13vw, 210px) 24px 58px; text-align: center; }
 .barbwoo-latest-styles__shop h2 { margin-top: 27px; }
 
+.barbwoo-team-directory { padding: clamp(75px, 8.5vw, 130px) max(24px, 4.3vw) clamp(70px, 6vw, 105px); background: #292929; color: #e6dcc2; }
+.barbwoo-team-directory > header p { margin: 0; color: #d5c292; font-size: .85rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
+.barbwoo-team-directory > header h2 { margin: 33px 0 0; color: transparent; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(3.1rem, 6vw, 7.3rem); font-weight: 400; letter-spacing: .015em; line-height: .95; text-transform: uppercase; -webkit-text-stroke: 2px #e7dcc0; }
+.barbwoo-team-directory__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4.3vw, 68px); margin-top: clamp(60px, 7vw, 110px); }
+.barbwoo-team-directory__grid article { min-width: 0; }
+.barbwoo-team-directory__grid img { display: block; width: 100%; aspect-ratio: .91 / 1; object-fit: cover; object-position: center; }
+.barbwoo-team-directory__grid article > div { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 15px; margin-top: 20px; }
+.barbwoo-team-directory__grid h3 { margin: 0; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(1.4rem, 2vw, 2.3rem); font-weight: 400; letter-spacing: .025em; text-transform: uppercase; }
+.barbwoo-team-directory__grid article > div > span { height: 1px; background: #d0bb87; }
+.barbwoo-team-directory__grid article > div p { margin: 0; color: #eee6d2; font-size: 1rem; white-space: nowrap; }
+.barbwoo-team-directory__grid nav { display: flex; gap: 9px; margin-top: 17px; }
+.barbwoo-team-directory__grid nav a { display: grid; width: 29px; height: 29px; place-items: center; border-radius: 50%; background: #050505; color: #fff; font-size: .8rem; text-decoration: none; }
+.barbwoo-team-directory__grid nav a:hover, .barbwoo-team-directory__grid nav a:focus-visible { background: #d0b66e; color: #1f1f1f; outline: none; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -796,6 +810,9 @@ body {
   .barbwoo-gallery__filters { top: calc(50% + 48px); }
   .barbwoo-latest-styles__grid { gap: 22px; }
   .barbwoo-latest-styles__lead header { padding-left: 20px; }
+  .barbwoo-team-directory__grid { gap: 28px; }
+  .barbwoo-team-directory__grid article > div { gap: 10px; }
+  .barbwoo-team-directory__grid article > div p { font-size: .86rem; }
 }
 
 @media (max-width: 575.98px) {
@@ -1007,4 +1024,10 @@ body {
   .barbwoo-latest-styles figure button { width: 72px; height: 72px; font-size: 1.3rem; }
   .barbwoo-latest-styles article { min-height: 410px; }
   .barbwoo-latest-styles__shop { padding-top: 100px; }
+  .barbwoo-team-directory { padding: 73px 23px; }
+  .barbwoo-team-directory > header h2 { margin-top: 25px; font-size: clamp(2.9rem, 15vw, 4.4rem); -webkit-text-stroke-width: 1px; }
+  .barbwoo-team-directory__grid { grid-template-columns: 1fr; gap: 62px; margin-top: 61px; }
+  .barbwoo-team-directory__grid article > div { grid-template-columns: auto 1fr; }
+  .barbwoo-team-directory__grid article > div > span { display: none; }
+  .barbwoo-team-directory__grid h3 { font-size: 1.7rem; }
 }
