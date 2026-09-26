@@ -774,6 +774,24 @@ body {
 .barbwoo-metrics-ribbon strong { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.4rem, 4vw, 4.9rem); font-weight: 400; line-height: 1; }
 .barbwoo-metrics-ribbon p { margin: 0; color: #494149; font-size: 1rem; }
 
+.barbwoo-modern-craft { background: #fff; color: #282728; }
+.barbwoo-modern-craft__priority { display: grid; grid-template-columns: 1fr 1fr; min-height: 420px; }
+.barbwoo-modern-craft__priority > div { display: flex; align-items: flex-start; gap: 25px; padding: clamp(48px, 7vw, 100px) max(24px, 9vw); }
+.barbwoo-modern-craft__priority > div > i { color: #c29a42; font-size: 2.3rem; }
+.barbwoo-modern-craft__priority article { max-width: 315px; }
+.barbwoo-modern-craft__priority h2 { margin: 0; color: #b18b35; font-size: .83rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.barbwoo-modern-craft__priority article p { margin: 11px 0 0; color: #525252; font-family: "Courier New", monospace; font-size: .88rem; line-height: 1.6; }
+.barbwoo-modern-craft__priority a { display: inline-flex; margin-top: 42px; border: 2px solid #282728; padding: 12px 23px; color: #282728; font-size: .7rem; font-weight: 800; text-decoration: none; text-transform: uppercase; }
+.barbwoo-modern-craft__priority > img { width: 100%; height: 100%; min-height: 420px; object-fit: cover; object-position: 50% 42%; filter: saturate(.73); }
+.barbwoo-modern-craft__ribbon { display: flex; align-items: center; justify-content: center; gap: clamp(34px, 8vw, 150px); min-height: 112px; padding: 24px; background: #b9933f; color: #fff; }
+.barbwoo-modern-craft__ribbon p { margin: 0; font-size: clamp(.8rem, 1.15vw, 1.1rem); font-weight: 800; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+.barbwoo-modern-craft__ribbon a { border: 2px solid rgba(255,255,255,.85); padding: 12px 25px; color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-decoration: none; text-transform: uppercase; }
+.barbwoo-modern-craft__heading { padding: clamp(75px, 9vw, 140px) 24px 0; overflow: hidden; text-align: center; }
+.barbwoo-modern-craft__heading > p { margin: 0; color: #b28a34; font-size: .8rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
+.barbwoo-modern-craft__heading h2 { margin: 30px 0 20px; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(3rem, 6vw, 7rem); font-weight: 400; letter-spacing: .03em; line-height: .93; text-transform: uppercase; }
+.barbwoo-modern-craft__heading h3 { max-width: 850px; margin: 0 auto; color: #9f9f9f; font-size: clamp(1.2rem, 2vw, 2.25rem); font-weight: 700; letter-spacing: .06em; line-height: 1.2; text-transform: uppercase; }
+.barbwoo-modern-craft__heading img { display: block; width: min(560px, 78vw); height: 280px; margin: clamp(45px, 6vw, 100px) auto 0; object-fit: cover; object-position: center 46%; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -834,6 +852,7 @@ body {
   .barbwoo-team-directory__grid article > div p { font-size: .86rem; }
   .barbwoo-pricing-banner { min-height: 680px; }
   .barbwoo-metrics-ribbon > div { padding-right: 35px; padding-left: 35px; }
+  .barbwoo-modern-craft__priority > div { padding-right: 6vw; padding-left: 6vw; }
 }
 
 @media (max-width: 575.98px) {
@@ -1062,4 +1081,12 @@ body {
   .barbwoo-metrics-ribbon article { gap: 10px; padding: 0 5px; }
   .barbwoo-metrics-ribbon strong { font-size: 2.4rem; }
   .barbwoo-metrics-ribbon p { font-size: .8rem; }
+  .barbwoo-modern-craft__priority { grid-template-columns: 1fr; min-height: 0; }
+  .barbwoo-modern-craft__priority > div { padding: 60px 23px; }
+  .barbwoo-modern-craft__priority > img { min-height: 330px; }
+  .barbwoo-modern-craft__ribbon { flex-direction: column; gap: 18px; padding: 31px 23px; }
+  .barbwoo-modern-craft__heading { padding-top: 75px; }
+  .barbwoo-modern-craft__heading h2 { font-size: clamp(2.8rem, 14vw, 4.4rem); }
+  .barbwoo-modern-craft__heading h3 { font-size: 1.05rem; }
+  .barbwoo-modern-craft__heading img { height: 240px; width: 100%; }
 }
