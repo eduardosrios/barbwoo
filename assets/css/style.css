@@ -864,6 +864,13 @@ body {
 .barbwoo-pricing-review__prices li:first-child { padding-top: 0; }
 .barbwoo-pricing-review__prices strong { font-weight: 400; white-space: nowrap; }
 
+.barbwoo-price-lines { padding: clamp(95px, 11vw, 180px) max(24px, 8vw); background: #fff; color: #050505; }
+.barbwoo-price-lines h2 { margin: 0 0 clamp(65px, 8vw, 120px); font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(3.4rem, 6vw, 7rem); font-weight: 400; letter-spacing: .045em; line-height: .9; text-align: center; text-transform: uppercase; }
+.barbwoo-price-lines ul { max-width: 1480px; margin: 0 auto; padding: 0; list-style: none; }
+.barbwoo-price-lines li { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 12px; padding: 20px 0; font-size: clamp(1.7rem, 3.15vw, 3.8rem); line-height: 1; text-transform: uppercase; }
+.barbwoo-price-lines li i { height: 1px; border-top: 1px dashed #282828; }
+.barbwoo-price-lines strong { font-weight: 400; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -942,6 +949,7 @@ body {
   .barbwoo-team-mosaic > div { gap: 55px 24px; }
   .barbwoo-pricing-review { gap: 80px; padding-right: 6vw; padding-left: 6vw; }
   .barbwoo-pricing-review__quote { padding: 55px; }
+  .barbwoo-price-lines { padding-right: 6vw; padding-left: 6vw; }
 }
 
 @media (max-width: 575.98px) {
@@ -1218,4 +1226,7 @@ body {
   .barbwoo-pricing-review__prices { padding: 0 23px 75px; }
   .barbwoo-pricing-review__prices h2 { margin-bottom: 60px; font-size: clamp(3.2rem, 17vw, 5rem); }
   .barbwoo-pricing-review__prices li { padding: 23px 0; font-size: clamp(1.65rem, 8vw, 2.5rem); }
+  .barbwoo-price-lines { padding: 78px 23px; }
+  .barbwoo-price-lines h2 { margin-bottom: 64px; font-size: clamp(3.1rem, 16vw, 4.7rem); }
+  .barbwoo-price-lines li { gap: 8px; padding: 17px 0; font-size: clamp(1.35rem, 7vw, 2.05rem); }
 }
