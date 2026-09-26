@@ -890,6 +890,9 @@ body {
 .barbwoo-article-cards a { display: inline-flex; margin-top: 25px; padding: 12px 32px; border-radius: 4px; background: #d6a54a; color: #fff; font-size: 1rem; text-decoration: none; }
 
 
+.barbwoo-photo-ribbon { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: hidden; }
+.barbwoo-photo-ribbon img { width: 100%; aspect-ratio: .515 / 1; object-fit: cover; display: block; }
+
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
   .hero-section__content { margin-top: 137px; }
@@ -1263,4 +1266,6 @@ body {
   .barbwoo-article-cards__meta i { display: none; }
   .barbwoo-article-cards h2 { margin: 21px 0 15px; font-size: 1.75rem; }
   .barbwoo-article-cards p { font-size: .93rem; }
+  .barbwoo-photo-ribbon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .barbwoo-photo-ribbon img { aspect-ratio: .72 / 1; }
 }
