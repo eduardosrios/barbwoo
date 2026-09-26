@@ -645,6 +645,13 @@ body {
 .barbwoo-appointment-strip a { display: inline-flex; align-items: center; gap: clamp(48px, 8vw, 130px); min-width: min(100%, 550px); justify-content: space-between; padding: 24px 35px; background: #0d0e0b; color: #fff; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(1.15rem, 1.85vw, 2rem); letter-spacing: .055em; text-decoration: none; text-transform: uppercase; }
 .barbwoo-appointment-strip a i { color: #fff; font-size: 1.25em; }
 
+.barbwoo-value-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(25px, 4.7vw, 86px); padding: clamp(80px, 10vw, 158px) max(24px, 9vw); background: #000; color: #f6f6f3; }
+.barbwoo-value-row article { min-width: 0; }
+.barbwoo-value-row article > i { display: grid; width: 105px; height: 105px; place-items: center; margin-bottom: 34px; border-radius: 50%; background: #111; font-size: 2.4rem; }
+.barbwoo-value-row h2 { margin: 0; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(1.5rem, 2vw, 2.35rem); font-weight: 400; letter-spacing: .055em; line-height: 1.2; text-transform: uppercase; }
+.barbwoo-value-row p { margin: 22px 0 0; color: rgba(255,255,255,.58); font-size: 1rem; line-height: 1.7; }
+.barbwoo-value-row a { display: inline-flex; align-items: center; gap: 17px; margin-top: 25px; color: #fff; font-weight: 800; text-decoration: none; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -691,6 +698,7 @@ body {
   .barbwoo-story-about__body { grid-template-columns: .82fr 1.18fr; gap: 50px; }
   .barbwoo-certification { grid-template-columns: 1fr; }
   .barbwoo-certification > img { max-width: 620px; }
+  .barbwoo-value-row { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 575.98px) {
@@ -863,4 +871,6 @@ body {
   .barbwoo-experience-note h2 { right: 7%; font-size: clamp(2.8rem, 15vw, 4.6rem); }
   .barbwoo-appointment-strip { padding: 28px 23px; }
   .barbwoo-appointment-strip a { min-width: 100%; padding: 20px; }
+  .barbwoo-value-row { grid-template-columns: 1fr; gap: 52px; padding: 75px 23px; }
+  .barbwoo-value-row article > i { width: 74px; height: 74px; margin-bottom: 24px; font-size: 1.75rem; }
 }
