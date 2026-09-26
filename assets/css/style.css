@@ -723,6 +723,24 @@ body {
 .barbwoo-gallery__filters a { flex: 0 0 auto; padding: 16px 12px; color: #24211f; font-family: Georgia, "Times New Roman", serif; font-size: .9rem; text-decoration: none; }
 .barbwoo-gallery__filters a.is-current { color: #aa955c; }
 
+.barbwoo-latest-styles { overflow: hidden; padding: clamp(90px, 10vw, 150px) max(24px, 8.4vw) 0; background: #242000; color: #fff; }
+.barbwoo-latest-styles__grid { display: grid; grid-template-columns: 1.05fr .95fr .95fr; align-items: end; gap: clamp(25px, 2.6vw, 50px); max-width: 1460px; margin: 0 auto; }
+.barbwoo-latest-styles__lead header { min-height: clamp(220px, 20vw, 350px); padding: 0 clamp(25px, 4vw, 72px); }
+.barbwoo-latest-styles__lead header p, .barbwoo-latest-styles__shop p { display: inline-flex; align-items: center; gap: 10px; margin: 0; color: #ba9c5b; font-size: .88rem; letter-spacing: .1em; text-transform: uppercase; }
+.barbwoo-latest-styles__lead header p::before, .barbwoo-latest-styles__lead header p::after, .barbwoo-latest-styles__shop p::before, .barbwoo-latest-styles__shop p::after { width: 19px; height: 1px; background: currentColor; content: ""; }
+.barbwoo-latest-styles h2 { margin: 27px 0 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.6rem, 4.15vw, 5rem); font-weight: 700; letter-spacing: -.04em; line-height: 1.02; text-transform: uppercase; }
+.barbwoo-latest-styles figure { position: relative; min-height: clamp(370px, 35vw, 600px); margin: 0; overflow: hidden; }
+.barbwoo-latest-styles figure img, .barbwoo-latest-styles article > img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: brightness(.8) saturate(.78); }
+.barbwoo-latest-styles figure button { position: absolute; top: 50%; left: 50%; display: grid; width: 92px; height: 92px; place-items: center; border: 4px solid #fff; border-radius: 50%; background: transparent; color: #fff; font-size: 1.8rem; transform: translate(-50%, -50%); }
+.barbwoo-latest-styles figure button:hover, .barbwoo-latest-styles figure button:focus-visible { background: rgba(255,255,255,.17); outline: none; }
+.barbwoo-latest-styles article { position: relative; display: grid; min-height: clamp(455px, 39vw, 660px); overflow: hidden; }
+.barbwoo-latest-styles article > img, .barbwoo-latest-styles article > div { grid-area: 1 / 1; }
+.barbwoo-latest-styles article > div { z-index: 1; align-self: end; padding: clamp(25px, 3vw, 50px); background: linear-gradient(transparent 25%, rgba(24,24,25,.88) 100%); }
+.barbwoo-latest-styles h3 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.8rem, 2.75vw, 3.2rem); font-weight: 700; letter-spacing: -.04em; line-height: 1.03; text-transform: uppercase; }
+.barbwoo-latest-styles article a { display: inline-flex; margin-top: 30px; padding: 17px 26px; background: #bd9500; color: #fff; font-size: .9rem; font-weight: 700; text-decoration: none; text-transform: uppercase; }
+.barbwoo-latest-styles__shop { padding: clamp(110px, 13vw, 210px) 24px 58px; text-align: center; }
+.barbwoo-latest-styles__shop h2 { margin-top: 27px; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -776,6 +794,8 @@ body {
   .barbwoo-why-barbwoo__cards { gap: 45px; }
   .barbwoo-why-barbwoo__story > div { padding: 65px; }
   .barbwoo-gallery__filters { top: calc(50% + 48px); }
+  .barbwoo-latest-styles__grid { gap: 22px; }
+  .barbwoo-latest-styles__lead header { padding-left: 20px; }
 }
 
 @media (max-width: 575.98px) {
@@ -980,4 +1000,11 @@ body {
   .barbwoo-gallery__grid { grid-template-columns: 1fr; }
   .barbwoo-gallery__grid figure { min-height: 330px; }
   .barbwoo-gallery__filters { top: auto; bottom: calc(50% - 20px); max-width: calc(100% - 36px); }
+  .barbwoo-latest-styles { padding: 76px 23px 0; }
+  .barbwoo-latest-styles__grid { grid-template-columns: 1fr; gap: 20px; }
+  .barbwoo-latest-styles__lead header { min-height: 0; padding: 0 0 46px; }
+  .barbwoo-latest-styles figure { min-height: 370px; }
+  .barbwoo-latest-styles figure button { width: 72px; height: 72px; font-size: 1.3rem; }
+  .barbwoo-latest-styles article { min-height: 410px; }
+  .barbwoo-latest-styles__shop { padding-top: 100px; }
 }
