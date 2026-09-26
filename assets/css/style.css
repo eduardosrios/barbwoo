@@ -626,6 +626,15 @@ body {
 .barbwoo-story-about h2 { max-width: 980px; margin: 0; font-family: "Manrope", sans-serif; font-size: clamp(2.25rem, 4vw, 4.85rem); font-weight: 400; letter-spacing: -.065em; line-height: 1.23; }
 .barbwoo-story-about__body a { display: inline-flex; align-items: center; gap: 18px; margin-top: 44px; color: #fff; font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-decoration: none; text-transform: uppercase; }
 
+.barbwoo-certification { display: grid; grid-template-columns: 1.3fr .8fr; gap: clamp(50px, 8vw, 150px); align-items: center; padding: clamp(85px, 10vw, 170px) max(24px, 8vw); background: #fff; color: #111; }
+.barbwoo-certification > div > p:first-child { margin: 0 0 25px; color: #6b6b6b; font-size: .86rem; letter-spacing: .14em; text-transform: uppercase; }
+.barbwoo-certification h2 { margin: 0; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(3rem, 4.65vw, 5.6rem); font-weight: 400; letter-spacing: .025em; line-height: 1.08; text-transform: uppercase; }
+.barbwoo-certification > div > p:nth-of-type(2) { max-width: 790px; margin: 35px 0 0; color: #727272; font-size: clamp(1rem, 1.3vw, 1.25rem); line-height: 1.6; }
+.barbwoo-certification ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 40px; margin: 58px 0 0; padding: 0; list-style: none; color: #666; font-size: clamp(.95rem, 1.3vw, 1.23rem); }
+.barbwoo-certification li { display: flex; align-items: center; gap: 13px; }
+.barbwoo-certification li::before { display: grid; width: 23px; height: 23px; place-items: center; border-radius: 50%; background: #707070; color: #fff; content: "✓"; font-size: .8rem; }
+.barbwoo-certification > img { width: 100%; height: clamp(490px, 43vw, 720px); object-fit: cover; object-position: 55% center; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -670,6 +679,8 @@ body {
   .barbwoo-about-panel { grid-template-columns: 1fr; }
   .barbwoo-about-panel__services { min-height: 420px; }
   .barbwoo-story-about__body { grid-template-columns: .82fr 1.18fr; gap: 50px; }
+  .barbwoo-certification { grid-template-columns: 1fr; }
+  .barbwoo-certification > img { max-width: 620px; }
 }
 
 @media (max-width: 575.98px) {
@@ -833,4 +844,8 @@ body {
   .barbwoo-story-about__body > img { height: 390px; }
   .barbwoo-story-about__body p { margin-bottom: 32px; }
   .barbwoo-story-about h2 { font-size: clamp(2rem, 9vw, 3.2rem); }
+  .barbwoo-certification { gap: 50px; padding: 76px 23px; }
+  .barbwoo-certification h2 { font-size: clamp(2.6rem, 11vw, 4rem); }
+  .barbwoo-certification ul { grid-template-columns: 1fr; gap: 15px; margin-top: 42px; }
+  .barbwoo-certification > img { height: 420px; }
 }
