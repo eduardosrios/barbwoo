@@ -878,6 +878,17 @@ body {
 .barbwoo-service-gallery h2 { margin: clamp(35px, 4vw, 65px) 0; font-size: clamp(2.2rem, 4.3vw, 5rem); font-weight: 300; letter-spacing: .01em; line-height: 1; }
 .barbwoo-service-gallery h2 strong { font-weight: 800; }
 
+.barbwoo-article-cards { padding: clamp(75px, 9vw, 140px) max(24px, 7vw); background: #fff; }
+.barbwoo-article-cards > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(25px, 3vw, 52px); max-width: 1420px; margin: 0 auto; }
+.barbwoo-article-cards article { padding: 0 clamp(20px, 2vw, 32px) clamp(26px, 3vw, 42px); border-radius: 0 0 12px 12px; background: #fff; box-shadow: 0 16px 32px rgba(0,0,0,.08); }
+.barbwoo-article-cards article > img { width: calc(100% + clamp(40px, 4vw, 64px)); height: clamp(200px, 17vw, 310px); margin-left: calc(clamp(20px, 2vw, 32px) * -1); border-radius: 0 0 12px 12px; object-fit: cover; object-position: center; }
+.barbwoo-article-cards__meta { display: flex; align-items: center; gap: 18px; margin-top: 25px; color: #464646; font-size: .78rem; }
+.barbwoo-article-cards__meta time, .barbwoo-article-cards__meta span { display: inline-flex; align-items: center; gap: 8px; }
+.barbwoo-article-cards__meta i { color: #cda25a; }
+.barbwoo-article-cards h2 { margin: 25px 0 19px; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(1.65rem, 2.25vw, 2.6rem); font-weight: 400; letter-spacing: .02em; line-height: 1.08; text-transform: uppercase; }
+.barbwoo-article-cards p { margin: 0; color: #4b4b4b; font-size: 1rem; line-height: 1.55; }
+.barbwoo-article-cards a { display: inline-flex; margin-top: 25px; padding: 12px 32px; border-radius: 4px; background: #d6a54a; color: #fff; font-size: 1rem; text-decoration: none; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -958,6 +969,9 @@ body {
   .barbwoo-pricing-review__quote { padding: 55px; }
   .barbwoo-price-lines { padding-right: 6vw; padding-left: 6vw; }
   .barbwoo-service-gallery { padding-right: 5vw; padding-left: 5vw; }
+  .barbwoo-article-cards { padding-right: 5vw; padding-left: 5vw; }
+  .barbwoo-article-cards > div { gap: 22px; }
+  .barbwoo-article-cards__meta { gap: 12px; font-size: .66rem; }
 }
 
 @media (max-width: 575.98px) {
@@ -1241,4 +1255,12 @@ body {
   .barbwoo-service-gallery__row { grid-template-columns: 1fr; gap: 16px; }
   .barbwoo-service-gallery__row img { aspect-ratio: 1 / .92; }
   .barbwoo-service-gallery h2 { margin: 35px 0; font-size: clamp(2.05rem, 10.5vw, 3.5rem); }
+  .barbwoo-article-cards { padding: 70px 23px; }
+  .barbwoo-article-cards > div { grid-template-columns: 1fr; gap: 28px; }
+  .barbwoo-article-cards article { padding: 0 22px 30px; }
+  .barbwoo-article-cards article > img { width: calc(100% + 44px); height: 230px; margin-left: -22px; }
+  .barbwoo-article-cards__meta { gap: 11px; margin-top: 20px; font-size: .66rem; }
+  .barbwoo-article-cards__meta i { display: none; }
+  .barbwoo-article-cards h2 { margin: 21px 0 15px; font-size: 1.75rem; }
+  .barbwoo-article-cards p { font-size: .93rem; }
 }
