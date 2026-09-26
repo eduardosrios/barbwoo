@@ -665,6 +665,26 @@ body {
 .barbwoo-who-we-are__copy p + p { margin-top: 4px; }
 .barbwoo-who-we-are__copy a { display: inline-flex; justify-content: center; min-width: 245px; margin-top: clamp(42px, 5vw, 88px); padding: 23px 32px; background: #262425; color: #fff; font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; font-weight: 700; letter-spacing: .04em; text-decoration: none; text-transform: uppercase; }
 
+.barbwoo-service-expectation { padding: clamp(85px, 10vw, 165px) max(24px, 9vw) clamp(70px, 8vw, 130px); background: #252525; color: #f5f2ec; text-align: center; }
+.barbwoo-service-expectation > header { max-width: 840px; margin: 0 auto; }
+.barbwoo-service-expectation > header > p:first-child { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.2rem, 1.75vw, 1.8rem); }
+.barbwoo-service-expectation > header h2 { margin: 18px 0 24px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.8rem, 5vw, 5.8rem); font-weight: 400; letter-spacing: -.06em; line-height: .95; }
+.barbwoo-service-expectation h2 strong { color: #d2a662; font-weight: 400; }
+.barbwoo-service-expectation > header > p:last-child { margin: 0 auto; color: rgba(255,255,255,.75); font-size: clamp(1rem, 1.3vw, 1.35rem); line-height: 1.55; }
+.barbwoo-service-expectation__cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 3.5vw, 58px); max-width: 1160px; margin: clamp(55px, 6.8vw, 105px) auto 0; }
+.barbwoo-service-expectation__cards article { display: flex; flex-direction: column; min-height: 390px; padding: 56px clamp(24px, 3vw, 52px) 42px; border-radius: 18px; background: #292929; }
+.barbwoo-service-expectation__cards article:nth-child(2) { background: #d2a662; color: #242322; }
+.barbwoo-service-expectation__cards > article > i { font-size: clamp(2.4rem, 3.6vw, 4rem); }
+.barbwoo-service-expectation__cards h3 { margin: 48px 0 28px; font-size: clamp(1.35rem, 2vw, 2rem); font-weight: 800; letter-spacing: .03em; text-transform: uppercase; }
+.barbwoo-service-expectation__cards p { margin: 0; color: rgba(255,255,255,.5); font-size: 1rem; line-height: 1.55; }
+.barbwoo-service-expectation__cards article:nth-child(2) p { color: rgba(36,35,34,.75); }
+.barbwoo-service-expectation__cards a { display: inline-flex; align-items: center; justify-content: center; gap: 11px; margin-top: auto; padding-top: 46px; color: #d2a662; font-size: .9rem; font-weight: 800; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
+.barbwoo-service-expectation__cards article:nth-child(2) a { color: #242322; }
+.barbwoo-service-expectation__cards a i { font-size: .72em; }
+.barbwoo-service-expectation__team { max-width: 850px; margin: clamp(110px, 13vw, 210px) auto 0; }
+.barbwoo-service-expectation__team h2 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.4rem, 4.3vw, 5rem); font-weight: 400; letter-spacing: -.06em; line-height: 1; }
+.barbwoo-service-expectation__team p { margin: 25px auto 0; color: rgba(255,255,255,.72); font-size: 1.15rem; line-height: 1.55; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -713,6 +733,8 @@ body {
   .barbwoo-certification > img { max-width: 620px; }
   .barbwoo-value-row { grid-template-columns: repeat(2, 1fr); }
   .barbwoo-who-we-are { grid-template-columns: minmax(300px, .85fr) minmax(390px, 1.15fr); gap: 55px; }
+  .barbwoo-service-expectation__cards { gap: 24px; }
+  .barbwoo-service-expectation__cards article { min-height: 355px; padding-right: 25px; padding-left: 25px; }
 }
 
 @media (max-width: 575.98px) {
@@ -895,4 +917,12 @@ body {
   .barbwoo-who-we-are__copy h3 { margin: 48px 0 25px; font-size: clamp(1.9rem, 9.5vw, 3rem); }
   .barbwoo-who-we-are__copy p { font-size: .97rem; }
   .barbwoo-who-we-are__copy a { width: 100%; margin-top: 43px; padding: 20px 26px; }
+  .barbwoo-service-expectation { padding: 74px 23px 68px; }
+  .barbwoo-service-expectation > header h2 { margin-top: 14px; }
+  .barbwoo-service-expectation__cards { grid-template-columns: 1fr; gap: 16px; margin-top: 52px; }
+  .barbwoo-service-expectation__cards article { min-height: 0; padding: 42px 25px 34px; }
+  .barbwoo-service-expectation__cards h3 { margin: 29px 0 17px; }
+  .barbwoo-service-expectation__cards a { padding-top: 32px; }
+  .barbwoo-service-expectation__team { margin-top: 92px; }
+  .barbwoo-service-expectation__team p { font-size: 1rem; }
 }
