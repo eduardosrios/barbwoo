@@ -839,6 +839,13 @@ body {
 .barbwoo-package-menu li p { grid-column: 1 / -1; margin: 10px 0 0; color: #918b84; font-size: .95rem; }
 .barbwoo-package-menu li > strong { color: #393431; font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.35rem, 2vw, 2.2rem); font-weight: 400; }
 
+.barbwoo-team-mosaic { padding: clamp(80px, 9vw, 140px) max(24px, 8.5vw); background: #171717; color: #f4f4f2; }
+.barbwoo-team-mosaic > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(52px, 7vw, 115px) clamp(26px, 3vw, 55px); max-width: 1220px; margin: 0 auto; }
+.barbwoo-team-mosaic article { min-width: 0; }
+.barbwoo-team-mosaic img { display: block; width: 100%; aspect-ratio: 1 / .86; object-fit: cover; object-position: center; filter: grayscale(1) contrast(1.1); }
+.barbwoo-team-mosaic h2 { margin: 26px 0 12px; font-size: clamp(1.3rem, 1.8vw, 2rem); font-weight: 800; }
+.barbwoo-team-mosaic p { margin: 0; color: #d4d4d4; font-size: clamp(.92rem, 1.17vw, 1.2rem); line-height: 1.45; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -913,6 +920,8 @@ body {
   .barbwoo-package-menu__grid { gap: 55px; }
   .barbwoo-package-menu li { grid-template-columns: 94px minmax(0, 1fr) auto; gap: 18px; }
   .barbwoo-package-menu li img { width: 94px; height: 94px; }
+  .barbwoo-team-mosaic { padding-right: 7vw; padding-left: 7vw; }
+  .barbwoo-team-mosaic > div { gap: 55px 24px; }
 }
 
 @media (max-width: 575.98px) {
@@ -1176,4 +1185,7 @@ body {
   .barbwoo-package-menu li img { width: 74px; height: 74px; }
   .barbwoo-package-menu h3 { font-size: 1.16rem; }
   .barbwoo-package-menu li p { margin-top: 6px; font-size: .77rem; }
+  .barbwoo-team-mosaic { padding: 75px 23px; }
+  .barbwoo-team-mosaic > div { grid-template-columns: 1fr; gap: 57px; }
+  .barbwoo-team-mosaic h2 { margin-top: 19px; }
 }
