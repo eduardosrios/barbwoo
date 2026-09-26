@@ -542,6 +542,17 @@ body {
 .barbwoo-identity__rail img:nth-of-type(2) { object-position: 50% 43%; }
 .barbwoo-identity__rail img:nth-of-type(3) { object-position: 50% 47%; }
 
+.barbwoo-team-intro { background: #000; color: #f6f6f4; }
+.barbwoo-team-intro__ribbon { display: grid; grid-template-columns: 1.05fr .9fr 1.6fr .78fr; gap: 28px; padding: 0 0 0; }
+.barbwoo-team-intro__ribbon img { width: 100%; height: clamp(215px, 25vw, 420px); object-fit: cover; }
+.barbwoo-team-intro__ribbon img:nth-child(1) { filter: grayscale(1) contrast(1.2); object-position: 52% center; }
+.barbwoo-team-intro__ribbon img:nth-child(2) { object-position: 49% 43%; }
+.barbwoo-team-intro__ribbon img:nth-child(3) { object-position: 45% center; }
+.barbwoo-team-intro__ribbon img:nth-child(4) { object-position: 50% 43%; }
+.barbwoo-team-intro__copy { max-width: 780px; padding: clamp(84px, 10vw, 175px) 24px clamp(82px, 12vw, 200px); margin-left: max(24px, 19vw); }
+.barbwoo-team-intro__copy p { margin: 0 0 34px; color: rgba(255,255,255,.54); font-size: .72rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+.barbwoo-team-intro h2 { margin: 0; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(3rem, 4.4vw, 5.3rem); font-weight: 400; letter-spacing: .035em; line-height: .98; text-transform: uppercase; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -579,6 +590,7 @@ body {
   .barbwoo-identity__rail { grid-template-columns: 1fr repeat(2, 1fr); }
   .barbwoo-identity__rail > div { grid-column: 1 / -1; }
   .barbwoo-identity__rail img:last-child { display: none; }
+  .barbwoo-team-intro__copy { margin-left: 10vw; }
 }
 
 @media (max-width: 575.98px) {
@@ -712,4 +724,8 @@ body {
   .barbwoo-identity__rail button { width: 66px; height: 66px; }
   .barbwoo-identity__rail img { height: 220px; }
   .barbwoo-identity__rail img:last-child { display: block; }
+  .barbwoo-team-intro__ribbon { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .barbwoo-team-intro__ribbon img { height: 175px; }
+  .barbwoo-team-intro__copy { margin-left: 0; padding: 76px 23px 100px; }
+  .barbwoo-team-intro h2 { font-size: clamp(2.7rem, 13vw, 4rem); }
 }
