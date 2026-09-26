@@ -685,6 +685,27 @@ body {
 .barbwoo-service-expectation__team h2 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.4rem, 4.3vw, 5rem); font-weight: 400; letter-spacing: -.06em; line-height: 1; }
 .barbwoo-service-expectation__team p { margin: 25px auto 0; color: rgba(255,255,255,.72); font-size: 1.15rem; line-height: 1.55; }
 
+.barbwoo-why-barbwoo { overflow: hidden; background: #fff; color: #242323; }
+.barbwoo-why-barbwoo__marks { display: grid; grid-template-columns: repeat(6, 1fr); border-bottom: 1px solid #222; }
+.barbwoo-why-barbwoo__marks span { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 137px; padding: 20px 12px; border-right: 1px solid #222; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(1rem, 1.35vw, 1.55rem); letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+.barbwoo-why-barbwoo__marks span:last-child { border-right: 0; }
+.barbwoo-why-barbwoo__marks i { font-size: 1.3em; }
+.barbwoo-why-barbwoo__marks small { display: block; font-family: Arial, sans-serif; font-size: .47em; letter-spacing: .13em; }
+.barbwoo-why-barbwoo__intro { padding: clamp(85px, 10vw, 145px) 24px 0; text-align: center; }
+.barbwoo-why-barbwoo__intro p, .barbwoo-why-barbwoo__story > div > p:first-child { margin: 0; color: #aaa; font-size: .78rem; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
+.barbwoo-why-barbwoo__intro h2 { margin: 27px 0 0; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(2.8rem, 5.2vw, 5.7rem); font-weight: 400; letter-spacing: .025em; line-height: 1.05; text-transform: uppercase; }
+.barbwoo-why-barbwoo__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(35px, 8vw, 150px); max-width: 1210px; margin: clamp(55px, 7vw, 110px) auto 0; padding: 0 max(24px, 9vw) clamp(110px, 13vw, 205px); text-align: center; }
+.barbwoo-why-barbwoo__cards article > i { position: relative; display: grid; width: 172px; height: 172px; place-items: center; margin: 0 auto 39px; border-radius: 50%; background: #f7f7f7; font-size: clamp(4rem, 6vw, 6.6rem); }
+.barbwoo-why-barbwoo__cards h3 { margin: 0; font-size: clamp(1.35rem, 1.85vw, 2rem); font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+.barbwoo-why-barbwoo__cards p { max-width: 310px; margin: 22px auto 0; color: #656565; font-size: 1rem; line-height: 1.8; }
+.barbwoo-why-barbwoo__cards a { display: inline-flex; align-items: center; gap: 11px; margin-top: 25px; color: #232323; font-weight: 800; text-decoration: none; }
+.barbwoo-why-barbwoo__cards a i { color: #bbb; }
+.barbwoo-why-barbwoo__story { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: 560px; background: #f8f8f8; }
+.barbwoo-why-barbwoo__story img { width: 100%; height: 100%; min-height: 560px; object-fit: cover; object-position: 50% center; }
+.barbwoo-why-barbwoo__story > div { max-width: 700px; padding: clamp(65px, 8vw, 130px); }
+.barbwoo-why-barbwoo__story h2 { margin: 24px 0 25px; font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif; font-size: clamp(2.4rem, 4vw, 4.8rem); font-weight: 400; letter-spacing: .02em; line-height: 1.1; text-transform: uppercase; }
+.barbwoo-why-barbwoo__story > div > p:last-child { margin: 0; color: #565656; font-size: 1rem; line-height: 1.8; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -735,6 +756,8 @@ body {
   .barbwoo-who-we-are { grid-template-columns: minmax(300px, .85fr) minmax(390px, 1.15fr); gap: 55px; }
   .barbwoo-service-expectation__cards { gap: 24px; }
   .barbwoo-service-expectation__cards article { min-height: 355px; padding-right: 25px; padding-left: 25px; }
+  .barbwoo-why-barbwoo__cards { gap: 45px; }
+  .barbwoo-why-barbwoo__story > div { padding: 65px; }
 }
 
 @media (max-width: 575.98px) {
@@ -925,4 +948,13 @@ body {
   .barbwoo-service-expectation__cards a { padding-top: 32px; }
   .barbwoo-service-expectation__team { margin-top: 92px; }
   .barbwoo-service-expectation__team p { font-size: 1rem; }
+  .barbwoo-why-barbwoo__marks { grid-template-columns: repeat(2, 1fr); }
+  .barbwoo-why-barbwoo__marks span { min-height: 88px; border-bottom: 1px solid #222; font-size: .85rem; }
+  .barbwoo-why-barbwoo__marks span:nth-child(2n) { border-right: 0; }
+  .barbwoo-why-barbwoo__intro { padding: 74px 23px 0; }
+  .barbwoo-why-barbwoo__cards { grid-template-columns: 1fr; gap: 70px; margin-top: 57px; padding: 0 23px 90px; }
+  .barbwoo-why-barbwoo__cards article > i { width: 138px; height: 138px; margin-bottom: 29px; }
+  .barbwoo-why-barbwoo__story { grid-template-columns: 1fr; min-height: 0; }
+  .barbwoo-why-barbwoo__story img { min-height: 400px; }
+  .barbwoo-why-barbwoo__story > div { padding: 70px 23px; }
 }
