@@ -569,6 +569,24 @@ body {
 .barbwoo-services-intro figure:nth-child(4) img { object-position: 50% center; }
 .barbwoo-services-intro figcaption { margin-top: 22px; font-size: .76rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
 
+.barbwoo-warm-services { position: relative; overflow: hidden; padding: clamp(80px, 9vw, 150px) max(24px, 8vw) 0; background: #fbf4e5; color: #181818; }
+.barbwoo-warm-services__scroll { display: flex; align-items: center; gap: 24px; font-size: .9rem; }
+.barbwoo-warm-services__scroll span { display: block; width: 31px; height: 54px; border: 3px solid #111; border-radius: 18px; }
+.barbwoo-warm-services__scroll span::after { display: block; width: 14px; height: 14px; margin: 7px auto 0; border-radius: 50%; background: #111; content: ""; }
+.barbwoo-warm-services header { max-width: 1120px; margin: clamp(100px, 12vw, 215px) auto clamp(65px, 8vw, 125px); text-align: center; }
+.barbwoo-warm-services header > p:first-child { margin: 0; color: #ff633e; font-size: clamp(1rem, 1.85vw, 2rem); letter-spacing: .2em; text-transform: uppercase; }
+.barbwoo-warm-services h2 { margin: 22px 0 28px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(4rem, 6.3vw, 7.5rem); font-weight: 400; line-height: 1; }
+.barbwoo-warm-services header > p:last-child { max-width: 920px; margin: 0 auto; color: #747474; font-size: clamp(1.1rem, 1.75vw, 1.65rem); line-height: 1.45; }
+.barbwoo-warm-services__cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.barbwoo-warm-services__cards article { position: relative; overflow: hidden; min-height: 420px; background: #e4ded2; }
+.barbwoo-warm-services__cards img { width: 100%; height: 100%; object-fit: cover; }
+.barbwoo-warm-services__cards article:nth-child(1) img { object-position: 48% center; }
+.barbwoo-warm-services__cards article:nth-child(2) img { object-position: 47% center; }
+.barbwoo-warm-services__cards article:nth-child(3) img { object-position: 50% center; }
+.barbwoo-warm-services__cards article:nth-child(4) img { object-position: 50% 43%; }
+.barbwoo-warm-services__cards span { position: absolute; bottom: -26px; left: 50%; display: grid; width: 70px; height: 70px; place-items: center; border-radius: 50%; background: #fff; color: #ff633e; font-size: 1.6rem; transform: translateX(-50%); }
+.barbwoo-warm-services__cards h3 { position: absolute; right: 20px; bottom: 20px; left: 20px; margin: 0; color: #fff; font-size: 1rem; letter-spacing: .12em; text-align: center; text-shadow: 0 1px 12px rgba(0,0,0,.62); text-transform: uppercase; }
+
 
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
@@ -608,6 +626,7 @@ body {
   .barbwoo-identity__rail img:last-child { display: none; }
   .barbwoo-team-intro__copy { margin-left: 10vw; }
   .barbwoo-services-intro__visuals { gap: 25px; }
+  .barbwoo-warm-services__cards { gap: 16px; }
 }
 
 @media (max-width: 575.98px) {
@@ -747,4 +766,11 @@ body {
   .barbwoo-team-intro h2 { font-size: clamp(2.7rem, 13vw, 4rem); }
   .barbwoo-services-intro { padding: 78px 23px; }
   .barbwoo-services-intro__visuals { grid-template-columns: repeat(2, 1fr); gap: 42px 22px; }
+  .barbwoo-warm-services { padding: 65px 23px 0; }
+  .barbwoo-warm-services header { margin: 88px auto 66px; }
+  .barbwoo-warm-services h2 { font-size: clamp(3.6rem, 16vw, 5.2rem); }
+  .barbwoo-warm-services__cards { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .barbwoo-warm-services__cards article { min-height: 260px; }
+  .barbwoo-warm-services__cards span { width: 54px; height: 54px; bottom: -20px; font-size: 1.25rem; }
+  .barbwoo-warm-services__cards h3 { bottom: 16px; font-size: .67rem; }
 }
