@@ -960,6 +960,14 @@ body {
 .barbwoo-prices-split i { width:78px; height:2px; margin-top:42px; background:#535353; }
 .barbwoo-prices-split img { width:100%; height:100%; min-height:430px; object-fit:cover; filter:sepia(.2) saturate(.85); }
 
+.barbwoo-best-salon { display:grid; grid-template-columns:100px minmax(0,1fr); gap:22px; padding:0 5% 86px; background:#101014; color:#f7f7f4; }
+.barbwoo-best-salon h2 { margin:0; padding-top:28px; font-size:clamp(2.3rem,4vw,5rem); line-height:.9; text-transform:uppercase; writing-mode:vertical-rl; transform:rotate(180deg); }
+.barbwoo-best-salon h2 strong { color:#f3c35f; }
+.barbwoo-best-salon > div { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+.barbwoo-best-salon img { width:100%; height:340px; object-fit:cover; display:block; }
+.barbwoo-best-salon > a { grid-column:2; justify-self:end; width:36%; margin-top:2px; padding:17px 25px; background:#f3c35f; color:#08080b; font-size:1.15rem; font-weight:800; text-align:center; text-decoration:none; text-transform:capitalize; }
+.barbwoo-best-salon > a i { margin-left:18px; }
+
 @media (max-width: 991.98px) {
   .hero-section { min-height: 930px; }
   .hero-section__content { margin-top: 137px; }
@@ -1366,4 +1374,9 @@ body {
   .barbwoo-prices-split { grid-template-columns:1fr; }
   .barbwoo-prices-split > div { min-height:270px; padding:60px 23px; }
   .barbwoo-prices-split img { min-height:300px; }
+  .barbwoo-best-salon { grid-template-columns:50px minmax(0,1fr); gap:14px; padding:0 23px 55px; }
+  .barbwoo-best-salon h2 { font-size:2rem; }
+  .barbwoo-best-salon > div { grid-template-columns:repeat(2,1fr); gap:14px; }
+  .barbwoo-best-salon img { height:230px; }
+  .barbwoo-best-salon > a { width:100%; padding:16px; }
 }
