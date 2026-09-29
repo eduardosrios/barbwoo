@@ -234,6 +234,7 @@ body {
 .hero-section-2__intro { max-width: 385px; margin: 29px 0 0; color: rgba(255,255,255,.68); font-size: .88rem; font-weight: 500; line-height: 1.8; }
 .hero-section-2__cta, .hero-section-2__cta:hover { display: inline-flex; align-items: center; gap: 36px; width: fit-content; margin-top: 38px; padding: 16px 0 13px; border-bottom: 1px solid var(--barbwoo-orange); color: #FFFFFF; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
 .hero-section-2__cta i { color: var(--barbwoo-orange); font-size: 1rem; }
+.hero-section-2__cta.is-selected{border-bottom-color:#FFFFFF;color:#B89D65}.hero-section-2__cta.is-selected i{transform:translateX(6px)}
 .hero-section-2__meta { display: flex; gap: 22px; margin-top: 74px; color: rgba(255,255,255,.47); font-size: .6rem; font-weight: 800; letter-spacing: .12em; }
 
 .hero-section-2__image { position: relative; overflow: hidden; min-height: 530px; background: #B89D65; }
