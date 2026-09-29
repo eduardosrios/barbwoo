@@ -111,7 +111,10 @@ $(function () {
     var $slides = $showcase.find('nav button');
     $showcase.find('.barbwoo-video-showcase__play').on('click', function () {
       var $play = $(this);
-      $play.attr('aria-pressed', $play.attr('aria-pressed') !== 'true');
+      var isPlaying = $play.attr('aria-pressed') !== 'true';
+      $play.attr('aria-pressed', String(isPlaying)).attr('aria-label', isPlaying ? 'Pause video preview' : 'Play video preview');
+      $play.find('i').toggleClass('fa-play', !isPlaying).toggleClass('fa-pause', isPlaying);
+      $showcase.toggleClass('is-playing', isPlaying);
     });
     $slides.on('click', function () {
       $slides.removeClass('is-active').removeAttr('aria-current');
