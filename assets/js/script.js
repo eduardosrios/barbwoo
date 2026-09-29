@@ -131,7 +131,9 @@ $(function () {
     $button.addClass('is-selected').attr('aria-pressed', 'true');
   });
   $('.barbwoo-explore-shop article button').on('click', function () {
-    $(this).toggleClass('is-added').text($(this).hasClass('is-added') ? 'Added' : 'Add to Cart');
+    var $button = $(this);
+    var added = $button.toggleClass('is-added').hasClass('is-added');
+    $button.text(added ? 'Added' : 'Add to Cart').attr('aria-pressed', String(added)).attr('aria-label', added ? 'Remove product from cart' : 'Add product to cart');
   });
   $('.barbwoo-grooming-booking form').on('submit', function (event) {
     event.preventDefault();
