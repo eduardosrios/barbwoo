@@ -146,10 +146,15 @@ $(function () {
   var previousScrollPosition = window.scrollY;
   var stickyThreshold = 120;
 
+  function setStickySubmenuState($toggle, isOpen) {
+    $toggle.attr('aria-expanded', String(isOpen));
+    $toggle.find('i').toggleClass('fa-chevron-up', isOpen).toggleClass('fa-chevron-down', !isOpen);
+  }
+
   function closeStickyMenus() {
     $stickyNav.removeClass('is-menu-open');
     $stickyNav.find('.barbwoo-sticky-nav__menu-toggle').attr('aria-expanded', 'false');
-    $stickyNav.find('[data-sticky-submenu]').attr('aria-expanded', 'false').closest('li').removeClass('is-open');
+    $stickyNav.find('[data-sticky-submenu]').each(function () { setStickySubmenuState($(this), false); }).closest('li').removeClass('is-open');
   }
 
   $(window).on('scroll', function () {
@@ -170,9 +175,9 @@ $(function () {
     var $toggle = $(this);
     var $item = $toggle.closest('li');
     var isOpen = !$item.hasClass('is-open');
-    $item.siblings('.barbwoo-sticky-nav__item--submenu').removeClass('is-open').find('[data-sticky-submenu]').attr('aria-expanded', 'false');
+    $item.siblings('.barbwoo-sticky-nav__item--submenu').removeClass('is-open').find('[data-sticky-submenu]').each(function () { setStickySubmenuState($(this), false); });
     $item.toggleClass('is-open', isOpen);
-    $toggle.attr('aria-expanded', isOpen);
+    setStickySubmenuState($toggle, isOpen);
   });
 
   $stickyNav.find('a').on('click', function () {

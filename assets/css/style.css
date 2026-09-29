@@ -1751,6 +1751,7 @@ body select{background-image:linear-gradient(45deg,transparent 50%,currentColor 
 .barbwoo-footer-source__contacts h2{margin-bottom:21px}
 .barbwoo-footer-source__contacts{transform:translateY(111px)}
 .barbwoo-footer-source__contacts address{margin:0}
+@media(max-width:850px){.barbwoo-footer-source__contacts{transform:none}}
 
 /* Source-faithful 48px interaction areas for compact text links and icon controls. */
 .barbwoo-hit-target{position:relative;z-index:0}.barbwoo-hit-target::after{position:absolute;top:50%;left:50%;z-index:1;width:max(100%,48px);height:max(100%,48px);content:"";transform:translate(-50%,-50%);cursor:pointer}
