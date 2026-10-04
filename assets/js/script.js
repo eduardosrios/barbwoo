@@ -209,7 +209,7 @@ $(function () {
   var genericTextScales = [16, 18, 20, 24, 28];
   $('body').find('p,a,span,li,label,button,input,select,textarea,time,small,cite,dt,dd,figcaption,strong,b,address').each(function () {
     var $element = $(this);
-    if (!$element.text().trim() || $element.closest('h1,h2,h3,h4,h5,h6').length || $element.is('.fa,.fa-solid,.fa-regular,.fa-brands')) return;
+    if ($element.closest('[data-complete-section]').length || !$element.text().trim() || $element.closest('h1,h2,h3,h4,h5,h6').length || $element.is('.fa,.fa-solid,.fa-regular,.fa-brands')) return;
     var currentSize = parseFloat(window.getComputedStyle(this).fontSize);
     if (!Number.isFinite(currentSize) || currentSize > 28) return;
     var normalizedSize = genericTextScales.reduce(function (closest, candidate) {
@@ -222,8 +222,16 @@ $(function () {
   $layoutContainers.find('*').addBack().filter(function () {
     return window.getComputedStyle(this).display === 'grid';
   }).each(function () {
+    if ($(this).closest('[data-complete-section]').length) return;
     var $grid = $(this).addClass('row g-0 barbwoo-bootstrap-grid');
     $grid.children('article,figure,div,li,form').addClass('col barbwoo-bootstrap-col');
+  });
+
+  $('[data-card-direction]').on('click', function () {
+    var $section = $(this).closest('[data-complete-section]');
+    var $cards = $section.find('.barbwoo-service-spectrum__cards, .complete-team-row').first();
+    if (Number($(this).attr('data-card-direction')) > 0) $cards.children().first().appendTo($cards);
+    else $cards.children().last().prependTo($cards);
   });
 
   $('a[href],button').each(function () {
