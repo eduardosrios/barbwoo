@@ -125,6 +125,7 @@
   "#products": 120,
   "#portfolio-gallery": 121,
   "#specialists": 122,
+  ".barbwoo-dark-triad": 123,
   "#barber-collage": 124,
   "#signature-styles": 125,
   "#appointment-mosaic": 126,
