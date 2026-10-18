@@ -209,7 +209,7 @@ $(function () {
   var genericTextScales = [16, 18, 20, 24, 28];
   $('body').find('p,a,span,li,label,button,input,select,textarea,time,small,cite,dt,dd,figcaption,strong,b,address').each(function () {
     var $element = $(this);
-    if ($element.closest('[data-complete-section]').length || !$element.text().trim() || $element.closest('h1,h2,h3,h4,h5,h6').length || $element.is('.fa,.fa-solid,.fa-regular,.fa-brands')) return;
+    if ($element.closest('[data-complete-section],[data-fidelity]').length || !$element.text().trim() || $element.closest('h1,h2,h3,h4,h5,h6').length || $element.is('.fa,.fa-solid,.fa-regular,.fa-brands')) return;
     var currentSize = parseFloat(window.getComputedStyle(this).fontSize);
     if (!Number.isFinite(currentSize) || currentSize > 28) return;
     var normalizedSize = genericTextScales.reduce(function (closest, candidate) {
@@ -222,7 +222,7 @@ $(function () {
   $layoutContainers.find('*').addBack().filter(function () {
     return window.getComputedStyle(this).display === 'grid';
   }).each(function () {
-    if ($(this).closest('[data-complete-section]').length) return;
+    if ($(this).closest('[data-complete-section],[data-fidelity]').length) return;
     var $grid = $(this).addClass('row g-0 barbwoo-bootstrap-grid');
     $grid.children('article,figure,div,li,form').addClass('col barbwoo-bootstrap-col');
   });
