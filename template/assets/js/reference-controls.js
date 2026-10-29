@@ -758,7 +758,7 @@
   }
 
   function controlsMarkup(key, cropped, original, comparisonGroup) {
-    return '<div class="barbwoo-reference-controls" aria-label="Reference controls for section ' + key + '">' +
+    return '<div class="col-12 barbwoo-reference-controls" aria-label="Reference controls for section ' + key + '">' +
       '<a class="barbwoo-reference-controls__link" href="' + localReferenceUrl(cropped) + '" target="_blank" rel="noopener" aria-label="Open cropped reference for section ' + key + '">C</a>' +
       '<a class="barbwoo-reference-controls__link" href="' + localReferenceUrl(original) + '" target="_blank" rel="noopener" aria-label="Open original reference for section ' + key + '">O</a>' +
       '<button class="barbwoo-reference-controls__number" type="button" data-reference-key="' + key + '" aria-label="Copy section ' + key + '"><span>' + key + '</span><i class="fa-solid fa-check" aria-hidden="true"></i></button>' +
@@ -770,8 +770,10 @@
   function mountControls(selector, key, asset) {
     $(selector).each(function () {
       var $target = $(this);
-      if ($target.children('.barbwoo-reference-controls').length) return;
-      $target.addClass('barbwoo-reference-target').append(controlsMarkup(key, asset.cropped, asset.original, $target.attr('data-comparison-group')));
+      if ($target.find('.barbwoo-reference-controls').length) return;
+      var $row = $target.children('.container').children('.barbwoo-section-row');
+      $target.addClass('barbwoo-reference-target');
+      $row.append(controlsMarkup(key, asset.cropped, asset.original, $target.attr('data-comparison-group')));
     });
   }
 

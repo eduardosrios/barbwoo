@@ -218,15 +218,6 @@ $(function () {
     if (Math.abs(currentSize - normalizedSize) > 0.1) this.style.fontSize = normalizedSize + 'px';
   });
 
-  var $layoutContainers = $('main').addClass('container-fluid px-0 barbwoo-bootstrap-container').add($('main > section, body > footer').addClass('container-fluid barbwoo-bootstrap-container'));
-  $layoutContainers.find('*').addBack().filter(function () {
-    return window.getComputedStyle(this).display === 'grid';
-  }).each(function () {
-    if ($(this).closest('[data-complete-section],[data-fidelity]').length) return;
-    var $grid = $(this).addClass('row g-0 barbwoo-bootstrap-grid');
-    $grid.children('article,figure,div,li,form').addClass('col barbwoo-bootstrap-col');
-  });
-
   $('[data-card-direction]').on('click', function () {
     var $section = $(this).closest('[data-complete-section]');
     var $cards = $section.find('.barbwoo-service-spectrum__cards, .complete-team-row').first();
