@@ -1,6 +1,6 @@
 /* Complete, independently scoped section layouts. */
 [data-complete-section] { position: relative; isolation: isolate; box-sizing: border-box; container-type: inline-size; color: #fff; }
-[data-complete-section] :where(header,article,figure,aside,form,div,ul,dl) { min-width: 0; }
+
 [data-complete-section] :where(p,li,a,span,label,button,cite,small) { font-size: clamp(14px, 1.05vw, 18px); line-height: 1.6; }
 [data-complete-section] :where(h2,h3,p,figure,ul) { margin-top: 0; }
 [data-complete-section] :where(h2,h3) :where(strong,b,span) { font: inherit !important; }
@@ -9,26 +9,26 @@
 [data-complete-section] h3 { font-size: clamp(20px, 1.6vw, 30px); line-height: 1.3; }
 [data-complete-section] :where(ul) { list-style: none; padding: 0; }
 [data-complete-section] :where(a,button) { color: inherit; }
-[data-complete-section] .complete-arrows { display: flex; justify-content: center; gap: 16px; margin: 32px 0 0; }
+[data-complete-section] .complete-arrows{display: flex;justify-content: center;margin-top:32px;margin-bottom:0}
 .complete-arrows button { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid #777; border-radius: 50%; color: #fff; background: transparent; }
 #service-spectrum { background: #252525; padding: 6% 0 4%; }
-#service-spectrum header { width: 66%; margin: 0 auto 3%; text-align: center; }
+#service-spectrum header{margin-top:0;margin-bottom:3%;text-align: center}
 #service-spectrum h2, #about-panel h2 { font-family: Oswald, sans-serif !important; text-transform: uppercase; font-weight: 600; }
 #service-spectrum h2 strong { display: inline; font-family: inherit !important; }
 #service-spectrum header > span { display: block; width: 60px; height: 2px; background: #eee; margin: 24px auto; }
 #service-spectrum header > p { max-width: 720px; margin: 0 auto; color: #aaa; }
-#service-spectrum .barbwoo-service-spectrum__cards { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; width: 66%; margin: auto; }
-#service-spectrum .barbwoo-service-spectrum__cards article { padding: 32px 20px; background: #2e2e2e; text-align: center; }
-#service-spectrum .barbwoo-service-spectrum__cards article > i { font-size: 38px; height: 50px; color: #829d89; }
+#service-spectrum .barbwoo-service-spectrum__cards{margin-top:auto;margin-bottom:auto}
+#service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article{ padding: 32px 20px; background: #2e2e2e; text-align: center; }
+#service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article > i{ font-size: 38px; height: 50px; color: #829d89; }
 #service-spectrum .barbwoo-service-spectrum__cards h3 { margin: 18px 0; }
 #service-spectrum .barbwoo-service-spectrum__cards p { color: #aaa; min-height: 3.2em; font-size: clamp(13px,.9vw,16px); }
 #service-spectrum .barbwoo-service-spectrum__cards a { font-size: 13px; text-transform: uppercase; text-decoration: none; }
 #team { padding: 5% 19%; background: #080808; }
-#team .barbwoo-team-intro__copy { padding: 0; margin: 0; max-width: none; }
+#team .barbwoo-team-intro__copy{padding: 0;margin-top:0;margin-bottom:0}
 #team .barbwoo-team-intro__copy > p { text-transform: uppercase; letter-spacing: .12em; color: #aaa; }
 #team h2 { margin-bottom: 36px; font-size: clamp(28px,2.6vw,48px); font-weight: 700; }
-#team .complete-team-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 30px; text-align: center; }
-#team .complete-team-row article { position: relative; }
+#team .complete-team-row{text-align: center}
+#team .complete-team-row :where(.barbwoo-native-column) > article{ position: relative; }
 #team .complete-team-row img { width: 100%; aspect-ratio: .78; filter: brightness(.75); }
 #team .complete-team-row h3 { position: absolute; bottom: 22px; left: 18px; font-size: 22px; }
 #team .complete-team-row p { position: absolute; bottom: 52px; left: 18px; text-transform: uppercase; font-size: 10px; letter-spacing: .1em; }
@@ -37,7 +37,7 @@
 #team .complete-arrows button { pointer-events: auto; border-radius: 0; }
 #team .complete-team-row h3 { margin: 20px 0 4px; }
 #team .complete-team-row p { color: #888; margin-bottom: 12px; }
-#about-panel { display: grid; grid-template-columns: 1.03fr .97fr; gap: 0; padding: 0; background: #2c2c2c; }
+#about-panel{padding: 0;background: #2c2c2c}
 #about-panel .barbwoo-about-panel__copy { padding: 7% 16% 10% 19%; }
 #about-panel h2 { font-size: clamp(40px,4.8vw,72px); }
 #about-panel .barbwoo-about-panel__copy > p { color: #bbb; }
@@ -45,13 +45,13 @@
 #about-panel li { margin: 0; padding: 18px 0; font-family: Oswald,sans-serif !important; font-size: 18px; letter-spacing: 0; }
 #about-panel li::before { content: '\2713'; margin-right: 16px; }
 #about-panel .complete-outline { display: inline-block; padding: 12px 24px; border: 1px solid #ccc; text-transform: uppercase; text-decoration: none; }
-#about-panel .barbwoo-about-panel__services { display: grid; grid-template-columns: repeat(2,1fr); grid-template-rows: repeat(2,1fr); gap: 0; align-self: stretch; min-height: 0; }
+#about-panel .barbwoo-about-panel__services{align-self: stretch;min-height: 0}
 #about-panel .barbwoo-about-panel__services a { position: relative; display: block; aspect-ratio: auto; min-height: 250px; overflow: hidden; }
 #about-panel .barbwoo-about-panel__services img { width: 100%; height: 100%; }
 #about-panel .barbwoo-about-panel__services span { position: absolute; inset: 42% 0 auto; transform: none; text-align: center; font: 600 28px Oswald,sans-serif !important; text-shadow: 0 2px 10px #000; }
 .barbwoo-appointment-strip[data-complete-section] { display: block; padding: 3%; background: #777; color: #181817; }
 .barbwoo-appointment-strip[data-complete-section] .complete-style-collage a { min-width: 0; letter-spacing: 0; }
-.complete-style-collage { background: #ded6c5; padding: 6%; display: grid; grid-template-columns: 1.1fr 1.35fr .9fr; gap: 36px; align-items: start; }
+.complete-style-collage{background: #ded6c5;padding: 6%;display: grid;align-items: start}
 .complete-style-collage h2 { font-size: clamp(42px,6vw,115px); text-transform: uppercase; letter-spacing: -.06em; line-height: .95; }
 .complete-style-collage h3 { font-size: clamp(24px,2.7vw,48px); text-transform: uppercase; }
 .complete-style-collage > header p { text-transform: uppercase; letter-spacing: .12em; }
@@ -60,59 +60,59 @@
 .complete-style-collage__barber img { width: 100%; aspect-ratio: .8; }
 .complete-style-collage aside > i { font-size: 72px; }
 .complete-style-collage aside img { width: 100%; aspect-ratio: 1.25; }
-.barbwoo-appointment-strip .complete-style-collage__booking { grid-column: 2 / 4; justify-self: start; display: inline-flex; align-items: center; gap: 24px; padding: 18px 32px; background: #111; color: #fff; font-size: 16px; text-decoration: none; }
-.complete-style-collage__journal { grid-row: 2 / 4; }
+.barbwoo-appointment-strip .complete-style-collage__booking{justify-self: start;display: inline-flex;align-items: center;padding: 18px 32px;background: #111;color: #fff;font-size: 16px;text-decoration: none}
+
 .complete-style-collage__journal img { display: block; margin-top: 28px; aspect-ratio: .85; width: 100%; }
 .complete-style-collage__journal img, .complete-style-collage__finish img { object-position: center bottom; }
-.complete-style-collage__statement { grid-column: 2 / 4; padding: 24px 0; }
+.complete-style-collage__statement{padding: 24px 0}
 .complete-style-collage__statement p { max-width: 480px; }
-.complete-style-collage__finish { grid-column: 2 / 4; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: center; }
-.complete-style-collage__finish p { grid-column: 1; margin: 0; }
-.complete-style-collage__finish h3 { grid-column: 1; }
-.complete-style-collage__finish img { grid-column: 2; grid-row: 1 / 3; aspect-ratio: 1.2; width: 100%; }
+.complete-style-collage__finish{display: grid;align-items: center}
+.complete-style-collage__finish p{margin: 0}
+
+.complete-style-collage__finish img{aspect-ratio: 1.2;width: 100%}
 #metrics { padding: 4% 10%; background: #f6e6e8; }
-#metrics > div:not(.barbwoo-reference-controls) { background: white; padding: 28px; display: grid; grid-template-columns: repeat(4,1fr); }
+#metrics > div:not(.barbwoo-reference-controls){ background: white; padding: 28px; display: grid; }
 #metrics article { padding: 12px; text-align: center; color: #171717; }
 #metrics article > i { color: #d8aeb4; font-size: 32px; }
 #metrics strong { display: block; font-size: clamp(28px,3vw,48px); line-height: 1.4; }
 #metrics p { color: #777; margin-bottom: 0; }
 #relaxation { padding: 13% 7% 7%; background: linear-gradient(#10151d 0 36%,#171f27 36%); }
-.complete-overlap-plans { display: grid; grid-template-columns: 1fr; gap: 24px; width: 49%; margin: 0 0 -18px auto; }
-.complete-overlap-plans article { display: grid; grid-template-columns: .9fr 1.1fr; background: #10151d80; border: 1px solid #272e37; padding: 24px; }
-.complete-overlap-plans article { min-height: clamp(100px,12.2vw,220px); }
-.complete-overlap-plans article h3 { grid-column: 1; font-family: Georgia,serif !important; }
-.complete-overlap-plans article strong { grid-column: 1; grid-row: 2; float: none; font-family: Georgia,serif !important; }
-.complete-overlap-plans article ul { grid-column: 2; grid-row: 1 / 3; margin: 0; align-self: center; }
+.complete-overlap-plans{margin-top:0;margin-bottom:-18px}
+.complete-overlap-plans :where(.barbwoo-native-column) > article{background: #10151d80;border: 1px solid #272e37;padding-top:24px;padding-bottom:24px}
+.complete-overlap-plans :where(.barbwoo-native-column) > article{ min-height: clamp(100px,12.2vw,220px); }
+.complete-overlap-plans :where(.barbwoo-native-column) > article h3{font-family: Georgia,serif !important}
+.complete-overlap-plans :where(.barbwoo-native-column) > article strong{float: none;font-family: Georgia,serif !important}
+.complete-overlap-plans :where(.barbwoo-native-column) > article ul{margin-top:0;margin-bottom:0;align-self: center}
 .complete-overlap-plans h3 { display: inline-block; font-family: Georgia,serif !important; font-size: 24px; }
 .complete-overlap-plans strong { float: right; font-size: 26px; color: #c4a579; }
 .complete-overlap-plans li { color: #a4a8ae; font-size: 14px; }
 .complete-overlap-plans li::before { content: '\2713'; padding-right: 10px; color: #ba9d73; }
 #relaxation header { text-align: left; margin-bottom: 36px; }
-#relaxation header > p { color: #c1a37a; text-transform: uppercase; font-size: 13px; }
+#relaxation header > :where(.barbwoo-card-row) > p{ color: #c1a37a; text-transform: uppercase; font-size: 13px; }
 #relaxation h2 { font-family: Georgia,serif !important; font-size: clamp(28px,3vw,46px); text-transform: uppercase; }
-#relaxation .barbwoo-relaxation__cards { display: grid; grid-template-columns: repeat(4,1fr); gap: 26px; }
+
 #relaxation .barbwoo-relaxation__cards { margin-top: 36px; }
-#relaxation .barbwoo-relaxation__cards article { padding: 28px; min-height: 0; text-align: left; background: #10151d; }
-#relaxation .barbwoo-relaxation__cards article { min-height: clamp(230px,24vw,460px); }
+#relaxation .barbwoo-relaxation__cards :where(.barbwoo-native-column) > article{ padding: 28px; min-height: 0; text-align: left; background: #10151d; }
+#relaxation .barbwoo-relaxation__cards :where(.barbwoo-native-column) > article{ min-height: clamp(230px,24vw,460px); }
 #relaxation .barbwoo-relaxation__cards h3 { font-family: Georgia,serif !important; text-transform: uppercase; font-size: clamp(17px,1.5vw,24px); }
 #relaxation .barbwoo-relaxation__cards i { color: #b6c0cf; font-size: 38px; margin: 12px 0; }
 #relaxation .barbwoo-relaxation__cards p { color: #a2a7af; font-size: 14px; }
 #craft-pricing { padding: 8.5% 8.3% 10%; background: #fff; color: #111; }
-#craft-pricing .barbwoo-craft-pricing__intro { display: grid; grid-template-columns: .9fr 1.1fr; gap: 6%; align-items: center; }
+#craft-pricing .barbwoo-craft-pricing__intro{display: grid;align-items: center}
 .complete-feature-photo { position: relative; }
 #craft-pricing .complete-feature-photo img { width: 100%; height: auto; aspect-ratio: .85; }
 .complete-photo-play { display: grid; place-items: center; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 58px; height: 58px; border-radius: 50%; background: white; color: #111 !important; text-decoration: none; z-index: 1; }
 #craft-pricing h2, .complete-experts-heading h2 { font-family: Oswald,sans-serif !important; text-transform: none; font-weight: 500; }
 #craft-pricing h2 { font-size: clamp(30px,3.9vw,64px); color: #111; }
 #craft-pricing :where(p,span) { color: #777; }
-#craft-pricing .barbwoo-craft-pricing__intro ul { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 40px; }
+#craft-pricing .barbwoo-craft-pricing__intro ul{display: grid;margin-top: 40px}
 #craft-pricing .barbwoo-craft-pricing__intro li { display: block; }
 #craft-pricing .barbwoo-craft-pricing__intro li > i { display: block; color: #777; font-size: 42px; margin-bottom: 18px; }
 #craft-pricing .barbwoo-craft-pricing__intro li > b { display: block; font: 400 22px Oswald,sans-serif !important; color: #111; }
 #craft-pricing .barbwoo-craft-pricing__intro li > span { display: block; margin-top: 12px; color: #888; }
 #craft-pricing > header { text-align: center; margin: 15% 0 8%; }
 #craft-pricing > header > p { color: #777; text-transform: uppercase; font: 400 24px Oswald,sans-serif !important; }
-#craft-pricing .barbwoo-craft-pricing__plans { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; align-items: stretch; }
+#craft-pricing .barbwoo-craft-pricing__plans{display: grid;align-items: stretch}
 #craft-pricing .barbwoo-craft-pricing__plans article { padding: 38px 32px; background: #fff; border: 1px solid #dfcbcb; display: flex; flex-direction: column; min-height: 0; }
 #craft-pricing .barbwoo-craft-pricing__plans h3 { font: 500 30px Oswald,sans-serif !important; color: #777; }
 #craft-pricing .barbwoo-craft-pricing__plans article.is-featured { background: #ffb12a; border-color: #ffb12a; color: #fff; transform: none; margin: -50px 0; padding-top: 88px; padding-bottom: 88px; }
@@ -126,7 +126,7 @@
 #craft-pricing .complete-plan-benefits { border-bottom: 1px solid #ddd; margin-bottom: 32px; }
 #craft-pricing .barbwoo-craft-pricing__plans a { margin: auto auto 0; align-self: center; border: 0; text-align: center; padding: 10px 28px; background: #000; color: #fff; font: 400 18px Oswald,sans-serif !important; }
 #craft-pricing .is-featured a { background: #fff; color: #111; }
-#service-panels { padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+#service-panels{padding: 0}
 #service-panels > :where(.container) > :where(.barbwoo-section-row) > article { position: relative; min-height: 0; height: clamp(280px,23.55vw,452px); overflow: hidden; }
 #service-panels > :where(.container) > :where(.barbwoo-section-row) > article > img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .55; }
 #service-panels > :where(.container) > :where(.barbwoo-section-row) > article > div { position: relative; inset: auto; height: 100%; display: flex; align-items: center; justify-content: center; flex-direction: column; padding: 24px 14%; text-align: center; background: transparent; }
@@ -137,112 +137,111 @@
 #plan-gallery h2 { font-size: clamp(28px,2.5vw,48px); }
 #plan-gallery header { margin-bottom: 4%; }
 #plan-gallery header p { text-transform: uppercase; letter-spacing: .08em; color: #999; }
-#plan-gallery > :where(.container) > :where(.barbwoo-section-row) > div:not(.barbwoo-reference-controls) { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
-#plan-gallery article { padding: 30px; border: 1px solid #888; border-radius: 0; text-align: center; min-height: 0; }
-#plan-gallery article:last-child { background: #242424; }
-#plan-gallery article img { height: 110px; width: 110px; border-radius: 50%; margin-bottom: 30px; }
-#plan-gallery article > p { font-size: 13px; color: #aaa; }
+#plan-gallery :where(.barbwoo-native-column) > article{ padding: 30px; border: 1px solid #888; border-radius: 0; text-align: center; min-height: 0; }
+#plan-gallery .barbwoo-native-column:last-child > article{ background: #242424; }
+#plan-gallery :where(.barbwoo-native-column) > article img{ height: 110px; width: 110px; border-radius: 50%; margin-bottom: 30px; }
+#plan-gallery :where(.barbwoo-native-column) > article > p{ font-size: 13px; color: #aaa; }
 #plan-gallery strong { display: block; font-size: clamp(28px,3vw,48px); margin: 18px 0; }
 #plan-gallery ul { margin: 28px 0; }
-#plan-gallery li { display: flex; justify-content: center; gap: 10px; padding: 0; margin: 15px 0; color: #ddd; font-size: 15px; }
+#plan-gallery li{display: flex;justify-content: center;padding: 0;margin: 15px 0;color: #ddd;font-size: 15px}
 #plan-gallery a { display: flex; justify-content: space-between; background: transparent; color: #fff; border-radius: 0; padding: 10px 16px; text-decoration: none; margin-top: 10px; width: auto; font-size: 13px; }
 #plan-gallery a > i { border: none; padding: 0; margin: 0 0 0 16px; }
-#contact-booking { padding: 7% 5%; display: grid; grid-template-columns: 1fr 1fr; gap: 8%; background: #191919; }
-.complete-booking-brand { display: flex; align-items: center; gap: 14px; font-weight: 800; text-decoration: none; margin-bottom: 20px; }
+#contact-booking{padding: 7% 5%;display: grid;background: #191919}
+.complete-booking-brand{display: flex;align-items: center;font-weight: 800;text-decoration: none;margin-bottom: 20px}
 .complete-booking-brand img { width: 60px; height: 60px; }
 #contact-booking .barbwoo-contact-booking__details > p { color: #aaa; }
-#contact-booking dl { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin: 30px 0 0; }
+#contact-booking dl{display: grid;margin: 30px 0 0}
 #contact-booking dt { color: #777; margin-bottom: 8px; font-weight: 400; }
 #contact-booking dd { margin: 0; }
-#contact-booking form { display: flex; flex-direction: column; gap: 20px; margin: 0; padding: 0; }
+#contact-booking form{display: flex;flex-direction: column;margin: 0;padding: 0}
 #contact-booking h2 { font: 700 clamp(32px,4vw,64px) Oswald,sans-serif !important; text-transform: uppercase; margin-bottom: 44px; }
 #contact-booking label { display: block; }
 #contact-booking input { width: 100%; background: transparent; border: none; border-bottom: 1px solid #777; color: #fff; padding: 16px; }
 #contact-booking button { background: #0865b4; padding: 12px 16px; border: none; color: white; align-self: start; font-family: Oswald,sans-serif !important; }
 #team-strip, #talent-cards { display: block; padding: 8% 2.5%; background: #fff; color: #111; }
-.complete-experts-heading { text-align: center; margin: 0 auto 40px; max-width: 660px; }
+.complete-experts-heading{text-align: center;margin-top:0;margin-bottom:40px}
 .complete-experts-heading h2 { font-size: clamp(32px,3.5vw,60px); text-transform: uppercase; }
 .complete-experts-heading p { color: #111; font-size: 14px; }
 #team-strip .complete-experts-heading { margin-bottom: 7%; }
-#team-strip .complete-experts-heading { max-width: 85%; }
+
 #team-strip .complete-experts-heading h2 { font-size: clamp(32px,4.5vw,150px); }
 #team-strip .complete-experts-heading p { font-size: clamp(14px,1vw,34px); }
 #talent-cards { padding: 4% 8% 10%; }
-.complete-experts-grid { display: grid; gap: 24px; grid-template-columns: repeat(4,1fr); align-items: start; }
-.complete-experts-grid > article { position: relative; border-radius: 24px; overflow: hidden; background: #eee; margin: 0; padding: 0; min-height: 0; }
-.complete-experts-grid > article > img { width: 100%; height: auto; aspect-ratio: .72; object-fit: cover; }
-.complete-experts-grid > article > div:not(.complete-recruitment) { padding: 12px 18px; background: #fff; position: absolute; inset: 24px auto auto 24px; color: #111; }
+.complete-experts-grid{align-items: start}
+.complete-experts-grid > :where(.barbwoo-card-row) > :where(.barbwoo-native-column) > article{position: relative;border-radius: 24px;overflow: hidden;background: #eee;margin-top:0;margin-bottom:0;padding: 0;min-height: 0}
+.complete-experts-grid > :where(.barbwoo-card-row) > :where(.barbwoo-native-column) > article > img{ width: 100%; height: auto; aspect-ratio: .72; object-fit: cover; }
+.complete-experts-grid > :where(.barbwoo-card-row) > :where(.barbwoo-native-column) > article > div:not(.complete-recruitment){ padding: 12px 18px; background: #fff; position: absolute; inset: 24px auto auto 24px; color: #111; }
 .complete-experts-grid h3 { margin: 0 0 5px; font-size: 22px; }
 .complete-experts-grid p { margin: 0; color: #999; }
 #team-strip aside { position: absolute; top: 18px; right: 18px; display: flex; }
 #team-strip aside a { background: #303030; border-radius: 50%; padding: 10px; }
-.complete-experts-grid .barbwoo-team-strip__join { margin-top: 0; }
-.complete-experts-grid .barbwoo-team-strip__join > img { aspect-ratio: .61; opacity: .45; }
+.complete-experts-grid :where(.barbwoo-native-column) > .barbwoo-team-strip__join{ margin-top: 0; }
+.complete-experts-grid :where(.barbwoo-native-column) > .barbwoo-team-strip__join > img{ aspect-ratio: .61; opacity: .45; }
 .complete-experts-grid .complete-recruitment { position: absolute; inset: auto 20px 20px; padding: 20px; background: #fff; color: #111; border-radius: 12px; }
 .complete-recruitment h3 { font-size: 20px; }
-#team-strip .complete-recruitment a { position: static; display: inline-flex; align-items: center; gap: 12px; margin-top: 15px; padding: 0; background: none; font-size: 14px; text-decoration: underline; }
+#team-strip .complete-recruitment a{position: static;display: inline-flex;align-items: center;margin-top: 15px;padding: 0;background: none;font-size: 14px;text-decoration: underline}
 .complete-recruitment a > i { padding: 12px; background: #ec6916; }
-#talent-cards .complete-experts-grid { grid-template-columns: repeat(3,1fr); }
-#talent-cards .complete-experts-grid > article > img { aspect-ratio: .78; }
-#talent-cards .complete-experts-grid > article > div { position: absolute; inset: auto 18px 18px; padding: 18px; background: white; color: #111; border-radius: 5px; }
-#talent-cards .barbwoo-talent-cards__join img { opacity: .4; }
-#talent-cards .barbwoo-talent-cards__join h3 { max-width: none; font-size: 20px; }
-#talent-cards .barbwoo-talent-cards__join a { display: inline-block; margin-top: 20px; }
+
+#talent-cards .complete-experts-grid > :where(.barbwoo-card-row) > :where(.barbwoo-native-column) > article > img{ aspect-ratio: .78; }
+#talent-cards .complete-experts-grid > :where(.barbwoo-card-row) > :where(.barbwoo-native-column) > article > div{ position: absolute; inset: auto 18px 18px; padding: 18px; background: white; color: #111; border-radius: 5px; }
+#talent-cards :where(.barbwoo-native-column) > .barbwoo-talent-cards__join img{ opacity: .4; }
+#talent-cards :where(.barbwoo-native-column) > .barbwoo-talent-cards__join h3{ max-width: none; font-size: 20px; }
+#talent-cards :where(.barbwoo-native-column) > .barbwoo-talent-cards__join a{ display: inline-block; margin-top: 20px; }
 #inner-circle { display: block; min-height: 0; padding: 11% 7% 10%; background: #000; }
-#inner-circle > :where(.container) > :where(.barbwoo-section-row) > div:not(.barbwoo-reference-controls) { min-height: 0; padding: 0; border-radius: 0; background: transparent; }
-#inner-circle .barbwoo-inner-circle__intro { display: grid; grid-template-columns: 1fr 1.2fr; gap: 0 12%; align-items: center; margin: 0 auto 5%; }
-#inner-circle .barbwoo-inner-circle__intro > p { grid-column: 1; max-width: 330px; color: #aaa; }
-#inner-circle .barbwoo-inner-circle__intro > a { grid-column: 1; justify-self: start; padding: 10px 20px; border: 1px solid #555; border-radius: 30px; }
-#inner-circle .barbwoo-inner-circle__intro > h2 { grid-column: 2; grid-row: 1 / 3; margin: 0; font-size: clamp(32px,4vw,65px); }
+#inner-circle > :where(.container) > :where(.barbwoo-section-row) > div:not(.barbwoo-reference-controls){min-height: 0;padding-top:0;padding-bottom:0;border-radius: 0;background: transparent}
+#inner-circle .barbwoo-inner-circle__intro{align-items: center;margin-top:0;margin-bottom:5%}
+#inner-circle .barbwoo-inner-circle__intro > :where(.barbwoo-card-row) > p{max-width: 330px;color: #aaa}
+#inner-circle .barbwoo-inner-circle__intro > :where(.barbwoo-card-row) > a{justify-self: start;padding: 10px 20px;border: 1px solid #555;border-radius: 30px}
+#inner-circle .barbwoo-inner-circle__intro > :where(.barbwoo-card-row) > h2{margin-top:0;margin-bottom:0;font-size: clamp(32px,4vw,65px)}
 #inner-circle h2 small { display: block; text-transform: uppercase; color: #777; font-size: 13px; letter-spacing: .1em; margin-bottom: 20px; }
 #inner-circle h2 b { color: #fff; font-weight: 800 !important; }
-#inner-circle .barbwoo-inner-circle__media { display: grid; grid-template-columns: 1fr 1.1fr 1fr; gap: 28px; align-items: center; }
-#inner-circle .barbwoo-inner-circle__media article { position: relative; padding: 0; background: #050505; border-radius: 30px; overflow: hidden; }
-#inner-circle .barbwoo-inner-circle__media article > img { width: 100%; height: auto; aspect-ratio: 1.55; border-radius: 22px; }
-#inner-circle .barbwoo-inner-circle__media article { padding: 16px; background: #101010; }
-#inner-circle .barbwoo-inner-circle__media article:nth-child(2) > img { aspect-ratio: .9; }
+#inner-circle .barbwoo-inner-circle__media{align-items: center}
+#inner-circle .barbwoo-inner-circle__media :where(.barbwoo-native-column) > article{ position: relative; padding: 0; background: #050505; border-radius: 30px; overflow: hidden; }
+#inner-circle .barbwoo-inner-circle__media :where(.barbwoo-native-column) > article > img{ width: 100%; height: auto; aspect-ratio: 1.55; border-radius: 22px; }
+#inner-circle .barbwoo-inner-circle__media :where(.barbwoo-native-column) > article{ padding: 16px; background: #101010; }
+#inner-circle .barbwoo-inner-circle__media .barbwoo-native-column:nth-child(2) > article > img{ aspect-ratio: .9; }
 #inner-circle .complete-photo-play { top: 36%; }
 #inner-circle .barbwoo-inner-circle__media footer { display: block; height: auto; margin: 0; padding: 24px 10px 14px; background: none; }
 #inner-circle .barbwoo-inner-circle__media i { position: static; inset: auto; display: inline-block; transform: none; width: auto; height: auto; border: none; border-radius: 0; font-size: 18px; }
 #inner-circle .complete-photo-play { background: transparent; color: #fff !important; border: 4px solid #fff; }
 #inner-circle .complete-photo-play i { font-size: 24px; }
 #inner-circle footer h3 { font-size: 20px; margin-bottom: 8px; text-transform: uppercase; }
-#inner-circle footer p { display: flex; gap: 4px; color: #fff; margin: 0; }
+#inner-circle footer p{display: flex;color: #fff;margin: 0}
 #glass-appointment { padding: 6% 6.5% 6%; background: #fff; color: #111; }
 #glass-appointment > header { text-align: center; max-width: 680px; margin: 0 auto 4%; }
 #glass-appointment > header h2 { font: 38px Georgia,serif !important; }
 #glass-appointment > header p { color: #111; font-size: 16px; }
 #glass-appointment > div:not(.barbwoo-reference-controls) { display: block; padding: 7%; background: url('../images/barber-portrait-01.jpg') center/cover; min-height: 0; border: 0; border-radius: 6px; }
-#glass-appointment form { margin: 0; width: 56%; max-width: none; background: #66512ab0; backdrop-filter: blur(8px); padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; border: 1px solid #a18b6c; border-radius: 6px; }
-#glass-appointment form > h2, #glass-appointment form > p { grid-column: 1 / -1; }
+#glass-appointment form{margin: 0;width: 56%;max-width: none;background: #66512ab0;backdrop-filter: blur(8px);padding: 40px;display: grid;border: 1px solid #a18b6c;border-radius: 6px}
+
 #glass-appointment form h2 { font: 32px Georgia,serif !important; margin-bottom: 0; }
 #glass-appointment form p { color: #ddd; }
 #glass-appointment form label { margin: 0; display: block; }
 #glass-appointment :where(input,textarea) { width: 100%; background: #ffffff0a; border: 1px solid #ad9a81; padding: 14px; color: #fff; }
 #glass-appointment textarea { resize: vertical; min-height: 135px; }
 #glass-appointment :where(input,textarea)::placeholder { color: #e0d6cb; opacity: 1; }
-#glass-appointment .barbwoo-glass-appointment__full { grid-column: 1 / -1; }
-#glass-appointment button { display: flex; justify-content: center; gap: 20px; align-items: center; border: 1px solid #eee; background: transparent; color: #fff; padding: 12px; }
+
+#glass-appointment button{display: flex;justify-content: center;align-items: center;border: 1px solid #eee;background: transparent;color: #fff;padding: 12px}
 #style-testimonial { padding: 5% 14% 3%; background: #f4f4f4; color: #111; text-align: center; }
 #style-testimonial h2 { font-size: clamp(28px,2.8vw,46px); margin-bottom: 28px; }
 #style-testimonial h2 { font-size: clamp(28px,2.3vw,42px); font-weight: 500; }
-#style-testimonial blockquote { font-size: clamp(18px,1.7vw,32px); line-height: 1.3; max-width: 1100px; margin: 55px auto 28px; }
+#style-testimonial blockquote{font-size: clamp(18px,1.7vw,32px);line-height: 1.3;margin-top:55px;margin-bottom:28px}
 #style-testimonial > :where(.container) > :where(.barbwoo-section-row) > p { font-size: 14px; color: #111; }
 #style-testimonial cite { display: block; font-size: 20px; font-style: normal; }
-#style-testimonial nav { display: flex; justify-content: center; gap: 30px; margin-top: 25px; }
+#style-testimonial nav{display: flex;justify-content: center;margin-top: 25px}
 #style-testimonial nav button { border: 1px solid #111; background: none; color: #111; width: 48px; height: 48px; }
 #style-testimonial nav button:last-child { width: 150px; background: #000; color: white; }
 #blog-stories { padding: 0; height: auto; background: #272727; }
-#blog-stories header { text-align: center; height: auto; padding: 8% 24px; margin: 0; }
+#blog-stories header{text-align: center;height: auto;padding: 8% 24px;margin-top:0;margin-bottom:0}
 #blog-stories header h2 { font-size: clamp(30px,3.5vw,52px); }
 #blog-stories header p { color: #ccc; }
-#blog-stories > :where(.container) > :where(.barbwoo-section-row) > div:not(.barbwoo-reference-controls) { display: grid; grid-template-columns: 1fr 1fr; gap: 0; height: auto; }
+#blog-stories > :where(.container) > :where(.barbwoo-section-row) > div:not(.barbwoo-reference-controls){height: auto}
 #blog-stories article { position: relative; min-height: 0; height: auto; aspect-ratio: 1.9; overflow: hidden; }
 #blog-stories article > img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .6; }
 #blog-stories article > div { position: absolute; inset: auto 8% 12%; }
 #blog-stories article > div { top: auto; }
 #blog-stories article h3 { font-size: clamp(24px,2.8vw,42px); }
-#blog-stories article p { display: flex; align-items: center; gap: 20px; font-size: 14px; }
+#blog-stories article p{display: flex;align-items: center;font-size: 14px}
 #blog-stories article p > span { padding: 4px 12px; background: #fff; color: #111; border-radius: 0; }
 /* Shared content rules must never leak into permanent navigation controls. */
 [data-complete-section] > .barbwoo-reference-controls { background: transparent !important; border: 0 !important; border-radius: 0 !important; grid-column: auto !important; }
@@ -250,7 +249,7 @@
 [data-complete-section] > .barbwoo-reference-controls > :is(a,button) { justify-content: center !important; align-items: center !important; text-align: center !important; }
 [data-complete-section] > .barbwoo-reference-controls > button > span { color: #fff !important; font: inherit !important; margin: 0 !important; padding: 0 !important; }
 #service-spectrum h2 *, #about-panel h2 * { font-family: inherit !important; }
-#service-spectrum .barbwoo-service-spectrum__cards article > a > i { font-size: 12px; margin-left: 8px; color: #aaa; }
+#service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article > a > i{ font-size: 12px; margin-left: 8px; color: #aaa; }
 #service-spectrum .barbwoo-service-spectrum__cards h3 { font-family: Oswald,sans-serif !important; font-size: 24px; }
 #top .complete-style-collage :where(h2,h3,p,a,figcaption,strong), #team-strip .complete-experts-heading h2 { font-family: Oswald,sans-serif !important; }
 #relaxation .complete-overlap-plans :where(h3,strong) { font-family: Georgia,serif !important; }
@@ -272,7 +271,7 @@
   .complete-style-collage > aside > p { font-size: 1.4vw; text-transform: uppercase; min-height: 9vw; }
   .complete-style-collage > aside h3 { font-size: 1.8vw; }
   .complete-style-collage > aside img { aspect-ratio: 1.5; }
-  .barbwoo-appointment-strip .complete-style-collage__booking { position: absolute; left: 72%; top: 55%; width: 20%; padding: 14px 16px; font-size: 1.1vw; gap: 10px; justify-content: space-between; }
+  .barbwoo-appointment-strip .complete-style-collage__booking{position: absolute;left: 72%;top: 55%;width: 20%;padding: 14px 16px;font-size: 1.1vw;justify-content: space-between}
   .complete-style-collage__journal { position: absolute; top: 43%; left: 12%; width: 20%; }
   .complete-style-collage__journal h3 { font-size: 1.9vw; }
   .complete-style-collage__journal p { font-size: 1.2vw; text-transform: uppercase; }
@@ -281,13 +280,13 @@
   .complete-style-collage__statement { position: absolute; top: 76%; left: 33%; width: 30%; padding: 0; }
   .complete-style-collage__statement h2 { font-size: 3.8vw; font-weight: 500; }
   .complete-style-collage__statement p { font-size: 1.2vw; margin-top: 22px; max-width: none; width: 85%; }
-  .complete-style-collage__finish { position: absolute; top: 75%; left: 72%; width: 20%; display: flex; flex-direction: column; align-items: start; gap: 12px; }
+  .complete-style-collage__finish{position: absolute;top: 75%;left: 72%;width: 20%;display: flex;flex-direction: column;align-items: start}
   .complete-style-collage__finish p { font-size: 1.3vw; text-transform: uppercase; }
   .complete-style-collage__finish h3 { font-size: 1.5vw; }
   .complete-style-collage__finish img { width: 100%; aspect-ratio: 1.45; }
 }
 @media (min-width: 1001px) {
-  #glass-appointment form { padding: 4%; gap: 2vw; }
+  #glass-appointment form{padding: 4%}
   #glass-appointment form h2 { font-size: clamp(32px,2.8vw,56px) !important; }
   #glass-appointment input { min-height: 85px; }
   #glass-appointment textarea { min-height: 190px; }
@@ -297,16 +296,16 @@
   #team-strip .complete-recruitment h3 { font-size: clamp(20px,1.3vw,42px); }
 }
 @media (max-width: 1000px) {
-  #service-spectrum header, #service-spectrum .barbwoo-service-spectrum__cards { width: 82%; }
+
   #team, #about-panel, #relaxation, #craft-pricing, #plan-gallery, #contact-booking, #inner-circle, #glass-appointment { padding-left: 7%; padding-right: 7%; }
-  #service-spectrum .barbwoo-service-spectrum__cards { grid-template-columns: repeat(2,1fr); }
+
   #craft-pricing .barbwoo-craft-pricing__plans article { padding: 24px 18px; }
-  .complete-experts-grid { grid-template-columns: repeat(2,1fr); }
-  #talent-cards .complete-experts-grid { gap: 14px; }
+
+
   #glass-appointment form { width: 80%; }
-  #relaxation .barbwoo-relaxation__cards { grid-template-columns: repeat(2,1fr); }
-  #relaxation .complete-overlap-plans { width: 80%; margin-bottom: 30px; }
-  #relaxation header { grid-template-columns: 1fr; gap: 20px; }
+
+  #relaxation .complete-overlap-plans{margin-bottom: 30px}
+
 }
 @media (min-width: 601px) and (max-width: 1000px) {
   body [data-complete-section].barbwoo-reference-target .barbwoo-reference-controls { position: relative !important; top: auto !important; right: auto !important; left: auto !important; margin: 24px 0 0 auto !important; transform: none !important; grid-column: 1 / -1 !important; }
@@ -314,48 +313,46 @@
 @media (max-width: 600px) {
   [data-complete-section] h2 { font-size: 32px; }
   #service-spectrum, #team, #about-panel, #relaxation, #craft-pricing, #plan-gallery, #contact-booking, #team-strip, #talent-cards, #inner-circle, #glass-appointment, #style-testimonial { padding: 48px 24px; }
-  #service-spectrum header, #service-spectrum .barbwoo-service-spectrum__cards { width: 100%; }
-  #service-spectrum .barbwoo-service-spectrum__cards { gap: 12px; }
-  #service-spectrum .barbwoo-service-spectrum__cards article { padding: 24px 12px; }
+
+
+  #service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article{ padding: 24px 12px; }
   #service-spectrum .barbwoo-service-spectrum__cards p { min-height: 0; }
-  #team .complete-team-row, #about-panel, #craft-pricing .barbwoo-craft-pricing__intro, #craft-pricing .barbwoo-craft-pricing__plans, #service-panels, #plan-gallery > :where(.container) > :where(.barbwoo-section-row) > div:not(.barbwoo-reference-controls), #contact-booking, .complete-experts-grid, #talent-cards .complete-experts-grid, #inner-circle .barbwoo-inner-circle__media { grid-template-columns: 1fr; }
   #team .complete-team-row img { aspect-ratio: 1.05; }
   #team .complete-arrows { position: static; pointer-events: auto; margin-top: 20px; justify-content: center; }
   #about-panel .barbwoo-about-panel__copy { padding: 0; }
   #about-panel .barbwoo-about-panel__services a { min-height: 230px; }
-  #about-panel { gap: 32px; }
-  #about-panel .barbwoo-about-panel__services { gap: 12px; }
-  .complete-style-collage { padding: 24px; grid-template-columns: 1fr; gap: 28px; }
-  .complete-style-collage > * { grid-column: 1 !important; grid-row: auto !important; }
+
+
+  .complete-style-collage{padding: 24px}
+
   .complete-style-collage h2 { font-size: 56px; }
   .complete-style-collage__barber img { aspect-ratio: 1; }
   #metrics { padding: 32px 24px; }
-  #metrics > div:not(.barbwoo-reference-controls) { padding: 12px; grid-template-columns: 1fr 1fr; }
+  #metrics > div:not(.barbwoo-reference-controls){ padding: 12px; }
   #metrics article { padding: 15px 8px; }
-  .complete-overlap-plans { width: 100%; grid-template-columns: 1fr; margin-bottom: 40px; }
-  #relaxation .complete-overlap-plans { width: 100%; }
-  #relaxation .barbwoo-relaxation__cards { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .complete-overlap-plans{margin-bottom: 40px}
+
+
   #relaxation h2 { font-size: 28px; }
-  #craft-pricing .barbwoo-craft-pricing__intro { gap: 30px; }
+
   #craft-pricing > header { margin: 48px 0 28px; }
   #craft-pricing .barbwoo-craft-pricing__plans article.is-featured { transform: none; }
   #craft-pricing .barbwoo-craft-pricing__plans article.is-featured { margin: 0; padding: 38px 24px; }
   #service-panels > :where(.container) > :where(.barbwoo-section-row) > article { height: 340px; }
   #plan-gallery header { margin-bottom: 30px; }
-  #contact-booking { gap: 40px; }
-  #contact-booking dl { gap: 24px 14px; }
-  .complete-experts-grid { gap: 28px; }
-  .complete-experts-grid .barbwoo-team-strip__join { margin-top: 0; }
-  #inner-circle .barbwoo-inner-circle__intro { grid-template-columns: 1fr; gap: 20px; margin-bottom: 30px; }
-  #inner-circle .barbwoo-inner-circle__intro > h2 { grid-column: 1; grid-row: 1; }
-  #inner-circle .barbwoo-inner-circle__media article:nth-child(2) > img { aspect-ratio: 1.1; }
+
+
+
+  .complete-experts-grid :where(.barbwoo-native-column) > .barbwoo-team-strip__join{ margin-top: 0; }
+  #inner-circle .barbwoo-inner-circle__intro{margin-bottom: 30px}
+
+  #inner-circle .barbwoo-inner-circle__media .barbwoo-native-column:nth-child(2) > article > img{ aspect-ratio: 1.1; }
   #glass-appointment > div:not(.barbwoo-reference-controls) { padding: 12px; }
-  #glass-appointment form { width: 100%; padding: 20px; grid-template-columns: 1fr; gap: 16px; }
+  #glass-appointment form{width: 100%;padding: 20px}
   #glass-appointment > header h2 { font-size: 32px !important; }
   #style-testimonial blockquote { font-size: 22px; }
   #blog-stories { padding-top: 48px; }
   #blog-stories header { padding: 0 24px; margin-bottom: 30px; }
-  #blog-stories > :where(.container) > :where(.barbwoo-section-row) > div:not(.barbwoo-reference-controls) { grid-template-columns: 1fr; }
   #blog-stories article { aspect-ratio: 1.35; }
-  .barbwoo-appointment-strip .complete-style-collage__booking { gap: 16px; font-size: 16px; padding: 16px; }
+  .barbwoo-appointment-strip .complete-style-collage__booking{font-size: 16px;padding: 16px}
 }
