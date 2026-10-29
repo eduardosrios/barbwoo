@@ -42,7 +42,7 @@ body [data-fidelity="H1"] #hero-title{font-family:"Lilita One",sans-serif!import
 #studio-milestones .barbwoo-stats__inner{position:relative;padding:0;height:100%;display:grid;place-items:center}
 #studio-milestones .barbwoo-stats__list{margin-top:0;margin-bottom:0}
 #studio-milestones .barbwoo-stats__item dt{font:700 4vw/1.2 Georgia,serif!important;letter-spacing:0}
-#studio-milestones .barbwoo-stats__item dd{display:flex;flex-direction:column;font-size:1vw!important;font-weight:400;letter-spacing:0;margin:0;text-transform:uppercase}
+#studio-milestones .barbwoo-stats__item dd{display:flex;flex-direction:column;font-size:1vw!important;font-weight:400;letter-spacing:0;margin:0;text-transform:uppercase;gap:1vw;}
 #studio-milestones .barbwoo-stats__item dd span{display:block;color:#b7a159;font-size:1.4vw!important;margin:.5vw 0 0}
 
 /* Style selector. */
@@ -69,7 +69,7 @@ body #service-spectrum :is(h2,h2 strong,h3){font-family:Oswald,sans-serif!import
 #service-spectrum header>span{width:4vw;height:1px;margin:2.1vw auto 2.6vw;background:#444}
 #service-spectrum header>p{font-size:.9vw;line-height:1.65;color:#999;margin:0}
 #service-spectrum .barbwoo-service-spectrum__cards{margin-top:4.2vw;margin-bottom:0}
-#service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article{display:flex;align-items:center;min-height:0;height:21.1vw;padding:3.1vw 1.8vw 2vw;background:#2b2b2b;text-align:center}
+#service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article{display:flex;align-items:center;min-height:0;height:21.1vw;padding:3.1vw 1.8vw 2vw;background:#2b2b2b;text-align:center;gap:0;}
 #service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article>i{display:block;font-size:3vw;height:4vw;color:#789a81}
 #service-spectrum .barbwoo-service-spectrum__cards h3{font-size:1.45vw;line-height:1.4;margin:1.5vw 0 1.7vw}
 #service-spectrum .barbwoo-service-spectrum__cards p{font-size:.85vw;min-height:0;line-height:1.6;margin:0;color:#999}
@@ -236,9 +236,9 @@ body #partner-booking :is(header>p,h2,footer>span){font-family:Georgia,serif!imp
 #plan-gallery :where(.barbwoo-native-column) > article>p{font-size:.7vw;letter-spacing:.1vw;line-height:1;margin:0 0 .6vw;color:#aaa;text-transform:uppercase}
 #plan-gallery :where(.barbwoo-native-column) > article>strong{font-size:2.8vw;font-weight:700;line-height:1;margin:0}
 #plan-gallery :where(.barbwoo-native-column) > article ul{margin:1.4vw 0 2vw;padding:0;list-style:none}
-#plan-gallery :where(.barbwoo-native-column) > article li{font-size:1.1vw;line-height:2.1;padding:0;margin:0;align-items:center}
+#plan-gallery :where(.barbwoo-native-column) > article li{font-size:1.1vw;line-height:2.1;padding:0;margin:0;align-items:center;gap:.6vw;}
 #plan-gallery :where(.barbwoo-native-column) > article li i{font-size:.7vw;color:#777}
-#plan-gallery :where(.barbwoo-native-column) > article a{display:inline-flex;align-items:center;padding:.8vw 1.5vw;border:1px solid #aaa;font-size:.8vw;background:transparent;text-decoration:none;margin:0}
+#plan-gallery :where(.barbwoo-native-column) > article a{display:inline-flex;align-items:center;padding:.8vw 1.5vw;border:1px solid #aaa;font-size:.8vw;background:transparent;text-decoration:none;margin:0;gap:1.7vw;}
 
 /* Editorial masonry. */
 #editorial-mosaic{min-height:0;padding:0 17.2vw 0;background:#fff;color:#222}
@@ -267,7 +267,7 @@ body #gold-invitation :is(h2,h2 span){font-family:Oswald,sans-serif!important}
 #gold-invitation h2{font-size:2.8vw;font-weight:700;line-height:1.2;color:#eee;margin:0;text-transform:uppercase}
 #gold-invitation h2 span{color:#262626;font-size:inherit}
 #gold-invitation p{font-size:1vw!important;line-height:1.7;color:#222;max-width:37vw;margin:5vw auto 2.7vw}
-#gold-invitation nav{display:flex;justify-content:center;margin:0}
+#gold-invitation nav{display:flex;justify-content:center;margin:0;gap:1.6vw;}
 #gold-invitation a{display:inline-flex;align-items:center;justify-content:center;min-height:0;height:4.2vw;padding:0 2.5vw;border:3px solid #252525;font-size:.75vw!important;font-weight:800;text-transform:uppercase;color:#252525;background:transparent}
 #gold-invitation a+a{border-color:#eee;color:#eee}
 
@@ -300,7 +300,7 @@ body #gold-invitation :is(h2,h2 span){font-family:Oswald,sans-serif!important}
 /* Circular open-hours list. */
 #open-hours{--section-font:Georgia,serif;min-height:0;height:42.61vw;padding:6.5vw 0 0;background:#fff;color:#222}
 #open-hours h2{font-family:Georgia,serif!important;font-size:3.2vw;line-height:1;letter-spacing:.03vw;font-weight:400;margin:0}
-#open-hours .barbwoo-open-hours__rule{width:8.8vw;margin:2.5vw auto 2.7vw}
+#open-hours .barbwoo-open-hours__rule{width:8.8vw;margin:2.5vw auto 2.7vw;gap:2px;}
 #open-hours .barbwoo-open-hours__rule i{border-color:#ddd}
 #open-hours header p{font-size:1.3vw!important;line-height:1.8;margin:0;color:#aaa}
 #open-hours .barbwoo-open-hours__days{margin-top:5vw;margin-bottom:0}
@@ -483,7 +483,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #blog-stories article>img{width:100%;height:100%;filter:brightness(.72)}
 #blog-stories article:nth-child(2)>img{filter:grayscale(1) brightness(.8)}
 #blog-stories article>div{left:1.8vw;bottom:9vw;right:1vw}
-#blog-stories article p{display:flex;align-items:center;line-height:1;margin:0 0 1.2vw}
+#blog-stories article p{display:flex;align-items:center;line-height:1;margin:0 0 1.2vw;gap:2.3vw;}
 #blog-stories article p span{font-family:Georgia,serif!important;font-size:1vw;font-weight:700;line-height:1;background:#fff;color:#333;padding:.6vw .7vw}
 #blog-stories article time{font-size:1vw;letter-spacing:.1vw;text-transform:uppercase}
 #blog-stories article h3{font-size:2.3vw;letter-spacing:.1vw;line-height:1.2;margin:0;text-transform:uppercase}
@@ -520,7 +520,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #selected-work> :where(.container) > :where(.barbwoo-section-row) >header{margin-top:0;margin-bottom:5.1vw;padding-top:0;padding-bottom:0;align-items:start}
 #selected-work> :where(.container) > :where(.barbwoo-section-row) >header> :where(.barbwoo-card-row) >p{font-size:1.3vw!important;line-height:1.1;text-transform:uppercase;text-align:right;font-weight:700;margin-top:.5vw;margin-bottom:0}
 #selected-work h2{font-size:4.7vw;line-height:.98;font-weight:800;letter-spacing:-.3vw;text-transform:uppercase;margin:0}
-#selected-work header a{display:inline-flex;align-items:center;margin:2vw 0 0;padding:.4vw .4vw .4vw 1.1vw;border:0;background:#000;color:#e31e24;font-size:1.2vw;font-weight:700;text-transform:uppercase}
+#selected-work header a{display:inline-flex;align-items:center;margin:2vw 0 0;padding:.4vw .4vw .4vw 1.1vw;border:0;background:#000;color:#e31e24;font-size:1.2vw;font-weight:700;text-transform:uppercase;gap:1vw;}
 #selected-work header a i{display:grid;place-items:center;width:2.5vw;height:2.5vw;background:#e31e24;color:#000;font-size:1.4vw}
 #selected-work .barbwoo-selected-work__track{padding-top:0;padding-bottom:0;overflow:visible;transform:none}
 
@@ -545,7 +545,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #service-board> :where(.container) > :where(.barbwoo-section-row) >h2{font-family:Oswald,sans-serif!important;font-size:4.2vw;line-height:1.1;font-weight:700;margin-top:0;margin-bottom:6vw}
 #service-board :where(.barbwoo-native-column) > article{height:27.3vw;padding:2.2vw 2vw;border:1px solid #444;background:#292929}
 #service-board :where(.barbwoo-native-column) > article>div{margin:0 0 2vw}
-#service-board :where(.barbwoo-native-column) > article p{display:flex;justify-content:space-between;font-size:1.3vw!important;line-height:1.3;margin:0 0 1vw}
+#service-board :where(.barbwoo-native-column) > article p{display:flex;justify-content:space-between;font-size:1.3vw!important;line-height:1.3;margin:0 0 1vw;gap:1vw;}
 #service-board :where(.barbwoo-native-column) > article :is(b,strong){font-size:inherit!important;font-weight:700;letter-spacing:.02vw}
 #service-board :where(.barbwoo-native-column) > article span{display:block;font-size:1.1vw!important;line-height:1.2;color:#ccc}
 
@@ -574,7 +574,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #our-prices :where(.barbwoo-native-column) > .barbwoo-prices-testimonial__quote{min-height:0;height:27.5vw;padding:3.8vw 3.7vw;background:#ffa957;border-radius:1.8vw}
 #our-prices :where(.barbwoo-native-column) > .barbwoo-prices-testimonial__quote>p{font-size:1.4vw!important;line-height:1.35;letter-spacing:-.05vw;margin:0}
 #our-prices :where(.barbwoo-native-column) > .barbwoo-prices-testimonial__quote>p br{display:none}
-#our-prices .barbwoo-prices-testimonial__markers{display:flex;margin:3.2vw 0 0 9vw}
+#our-prices .barbwoo-prices-testimonial__markers{display:flex;margin:3.2vw 0 0 9vw;gap:.8vw;}
 #our-prices .barbwoo-prices-testimonial__markers button{width:2.6vw;height:.2vw;min-height:0;border:0;background:#cd833d;border-radius:0;padding:0}
 #our-prices .barbwoo-prices-testimonial__markers button.is-active{width:3.7vw;background:#111}
 #our-prices :where(.barbwoo-native-column) > .barbwoo-prices-testimonial__quote footer{left:3.7vw;right:3.5vw;bottom:3.4vw}
@@ -608,7 +608,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #appointment-studio .barbwoo-appointment-studio__booking header>button{top:3.5vw;right:4.3vw;font-size:1.2vw}
 #appointment-studio .barbwoo-appointment-studio__booking form{width:100%;min-height:0;height:52.2vw;margin:2.3vw 0 0;padding:3.7vw 3vw 2vw;border-radius:3vw;background:#0d0d0d}
 
-#appointment-studio .barbwoo-appointment-studio__services :where(.barbwoo-native-column) > button{height:6.3vw;padding:0 3vw 0 0;background:#222;border-radius:1vw}
+#appointment-studio .barbwoo-appointment-studio__services :where(.barbwoo-native-column) > button{height:6.3vw;padding:0 3vw 0 0;background:#222;border-radius:1vw;grid-template-columns:6.4vw 1fr auto;}
 #appointment-studio .barbwoo-appointment-studio__services :where(.barbwoo-native-column) > button>i{background:#333;border-radius:1vw;font-size:3vw}
 #appointment-studio .barbwoo-appointment-studio__services span{padding-left:1vw}
 #appointment-studio .barbwoo-appointment-studio__services b{font-size:1.05vw!important;line-height:1.2;font-weight:400}
@@ -632,7 +632,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 /* Membership options. */
 #membership-inner-circle{--section-font:Poppins,sans-serif;min-height:0;height:66.4vw;padding:6.4vw 7vw 5.4vw;background:#000;color:#ddd}
 #membership-inner-circle> :where(.container) > :where(.barbwoo-section-row) >div:not(.barbwoo-reference-controls){height:100%;padding:5.4vw 5.7vw 0;background:#0d0d0d;border-radius:4vw}
-#membership-inner-circle header{margin:0 0 3vw;text-align:center}
+#membership-inner-circle header{margin:0 0 3vw;text-align:center;grid-template-columns:1fr;gap:0}
 #membership-inner-circle h2{font-size:3.7vw;line-height:1.2;font-weight:400;letter-spacing:-.1vw;margin:0 0 1vw}
 #membership-inner-circle header>p{font-size:1.8vw!important;line-height:1.3;font-weight:300;margin:0}
 #membership-inner-circle .barbwoo-inner-circle__plans{margin-top:0;margin-bottom:0}
@@ -640,7 +640,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #membership-inner-circle h3{font-size:2.2vw;line-height:1.3;font-weight:300;margin:0 0 1.5vw;letter-spacing:-.05vw;white-space:nowrap}
 #membership-inner-circle h3 small{font-size:.6vw!important;color:#aaa;margin-left:.2vw}
 #membership-inner-circle :where(.barbwoo-native-column) > article>p{font-size:1.05vw!important;line-height:1.6;margin:0 0 1.8vw;letter-spacing:0}
-#membership-inner-circle ul{display:grid;list-style:none;padding:2.7vw 0 0;margin:0 0 2.6vw;border-top:1px solid #555}
+#membership-inner-circle ul{display:grid;list-style:none;padding:2.7vw 0 0;margin:0 0 2.6vw;border-top:1px solid #555;grid-template-columns:1fr;gap:2.3vw;}
 #membership-inner-circle li{position:relative;font-size:1.05vw!important;line-height:1.4;padding-left:4.3vw;white-space:nowrap}
 #membership-inner-circle li::before{width:2.4vw;height:2.4vw;top:-.5vw;left:0;font-size:1vw;background:#fff;color:#333}
 #membership-inner-circle :where(.barbwoo-native-column) > article>button{display:block;width:100%;height:2.6vw;min-height:0;border:1px solid #ddd;border-radius:3vw;background:#fff;color:#111;font-size:1vw!important;margin:0;line-height:1}
@@ -748,7 +748,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #watch-video .barbwoo-video-showcase__play{position:static;width:6.2vw;height:6.2vw;min-height:0;border:.5vw solid #fa765b;border-radius:50%;background:#ff5b2e;color:#fff;font-size:1.6vw!important;transform:none;margin:0 0 2vw;padding:0}
 #watch-video h2{font-size:3.3vw;font-weight:400;line-height:1.1;margin:0;text-align:center;color:#fff}
 #watch-video h2 span{background:#ff5b2e;font-size:inherit;padding:0 .3vw}
-#watch-video nav{position:absolute;bottom:1.2vw;right:10.7vw;display:flex;margin:0}
+#watch-video nav{position:absolute;bottom:1.2vw;right:10.7vw;display:flex;margin:0;gap:.6vw;}
 #watch-video nav button{width:.7vw;height:.7vw;min-height:0;padding:0;background:#ddd;border:0;border-radius:50%}
 #watch-video nav button.is-active{width:1vw;height:1vw;background:#ff5b2e}
 #watch-video .barbwoo-video-showcase__next{right:3vw;bottom:.4vw;width:4vw;height:2vw;min-height:0;background:none;border:0;color:#ff7656;font-size:3vw!important}
@@ -809,10 +809,10 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #best-salon-gallery> :where(.container) > :where(.barbwoo-section-row) >header{position:relative;display:block;height:22.9vw;padding:5.6vw 0 0 9.1vw}
 #best-salon-gallery header>span{position:absolute;top:14.4vw;left:0;font-size:5.5vw!important;line-height:1;font-weight:800;writing-mode:vertical-rl;transform:rotate(180deg);text-transform:uppercase;white-space:nowrap}
 #best-salon-gallery header>span b{font-size:inherit!important;color:#f7c75f}
-#best-salon-gallery header>div{position:static;display:flex;flex-direction:column-reverse}
+#best-salon-gallery header>div{position:static;display:flex;flex-direction:column-reverse;gap:0;}
 #best-salon-gallery header p{position:absolute;top:5.5vw;left:.8vw;padding:1.2vw 2.1vw;border:1px solid #555;border-radius:3vw;background:#202024;color:#eee;font-family:Oswald,sans-serif!important;font-size:1.2vw!important;font-weight:600;line-height:1;text-transform:uppercase}
 #best-salon-gallery h2{font-family:Arial,sans-serif!important;font-size:1.7vw;line-height:1.4;letter-spacing:0;font-weight:400;margin:6.5vw 0 0;color:#fff}
-#best-salon-gallery header nav{position:absolute;top:5.6vw;right:1.4vw;display:flex}
+#best-salon-gallery header nav{position:absolute;top:5.6vw;right:1.4vw;display:flex;gap:.8vw;}
 #best-salon-gallery header button{width:4vw;height:4vw;padding:0;border:1px solid #aaa;border-radius:0;background:none;color:#fff;font-size:1.3vw!important}
 #best-salon-gallery header button+button{background:#f7c75f;color:#000;border-color:#f7c75f}
 #best-salon-gallery .barbwoo-best-salon-gallery__images{align-items:start;margin-top:0;margin-bottom:0;height:34vw}
@@ -820,7 +820,7 @@ body #hair-stylists :is(h2,h3){font-family:Oswald,sans-serif!important}
 #best-salon-gallery .barbwoo-best-salon-gallery__images> :where(.barbwoo-card-row) >:where(.barbwoo-native-column) > article{height:auto;margin-top:-8.1vw;margin-bottom:0;padding:0;background:none}
 #best-salon-gallery :where(.barbwoo-native-column) > article h3{font-size:1.6vw;line-height:1.3;font-weight:700;margin:0 0 1.8vw;color:#fff}
 #best-salon-gallery :where(.barbwoo-native-column) > article img{width:25vw;height:32.5vw;object-fit:cover;filter:none}
-#best-salon-gallery :where(.barbwoo-native-column) > article a{display:flex;align-items:center;justify-content:center;background:#f7c75f;color:#000;padding:1vw;font-size:1.7vw!important;font-weight:600;margin:1.7vw 0 0;height:4vw}
+#best-salon-gallery :where(.barbwoo-native-column) > article a{display:flex;align-items:center;justify-content:center;background:#f7c75f;color:#000;padding:1vw;font-size:1.7vw!important;font-weight:600;margin:1.7vw 0 0;height:4vw;gap:1vw;}
 
 /* Grooming booking banner. */
 #grooming-booking{--section-font:"Roboto Condensed",sans-serif;min-height:0;height:49.58vw;padding:0;background:#000;color:#eee}
@@ -980,7 +980,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
 #appointment-form aside>p:first-child,#appointment-form form h2{text-transform:capitalize;font-weight:700}
 #word-ribbon .barbwoo-word-ribbon__plane--top{position:absolute;font-family:Arial,sans-serif!important;font-size:4.5vw;line-height:10vw;color:#000;white-space:nowrap;top:20vw;left:-5vw}
 #word-ribbon> :where(.container) > :where(.barbwoo-section-row) >p{font-family:Arial,sans-serif!important}
-#product-showcase :is(header>span,footer>span){display:flex;align-items:center;justify-content:center}
+#product-showcase :is(header>span,footer>span){display:flex;align-items:center;justify-content:center;gap:.3vw;}
 #product-showcase :is(header>span,footer>span)::before,#product-showcase :is(header>span,footer>span)::after{content:"";width:6vw;height:1px;background:#ddd}
 #service-panels p{font-family:Arial,sans-serif!important;max-width:none;white-space:nowrap}
 #working-hours{margin:0;padding:0;width:100%;border:0}
@@ -1067,7 +1067,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #studio-milestones .barbwoo-stats__inner{height:auto}
 
   #studio-milestones .barbwoo-stats__item dt{font-size:34px!important}
-  #studio-milestones .barbwoo-stats__item dd{font-size:11px!important}
+  #studio-milestones .barbwoo-stats__item dd{font-size:11px!important;gap:8px;}
   #studio-milestones .barbwoo-stats__item dd span{font-size:18px!important}
   #style-finder{padding:240px 20px 40px}
   #style-finder .barbwoo-style-finder__panel{position:relative;inset:auto;width:100%}
@@ -1080,7 +1080,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
 
   #service-spectrum header>span{margin:22px auto}
   #service-spectrum .barbwoo-service-spectrum__cards{margin-top:30px}
-  #service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article{height:auto;padding:30px}
+  #service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article{height:auto;padding:30px;gap:0;}
   #service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) > article>i{font-size:36px;height:42px}
   #service-spectrum .barbwoo-service-spectrum__cards h3{margin:18px 0}
   #service-spectrum .barbwoo-service-spectrum__cards a{margin-top:22px}
@@ -1172,7 +1172,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #plan-gallery :where(.barbwoo-native-column) > article>p{font-size:12px!important;margin:10px 0}
   #plan-gallery :where(.barbwoo-native-column) > article>strong{font-size:38px}
   #plan-gallery :where(.barbwoo-native-column) > article ul{margin:20px 0}
-  #plan-gallery :where(.barbwoo-native-column) > article a{padding:12px 18px}
+  #plan-gallery :where(.barbwoo-native-column) > article a{padding:12px 18px;gap:16px;}
   #editorial-mosaic{padding:40px 20px}
   #editorial-mosaic .barbwoo-editorial-mosaic__grid{height:auto}
   #editorial-mosaic .barbwoo-editorial-mosaic__grid>article:nth-child(n){height:280px}
@@ -1183,7 +1183,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #gold-invitation{padding:20px}
   #gold-invitation> :where(.container) > :where(.barbwoo-section-row) >div{padding:45px 20px}
   #gold-invitation> :where(.container) > :where(.barbwoo-section-row) >div>p{max-width:none;margin:28px 0}
-  #gold-invitation nav{flex-direction:column}
+  #gold-invitation nav{flex-direction:column;gap:14px;}
   #gold-invitation nav a{height:44px;padding:10px}
   #service-menu :where(.barbwoo-native-column) > article{height:auto;padding:24px 12px}
   #service-menu :where(.barbwoo-native-column) > article>i{height:45px;font-size:32px}
@@ -1317,7 +1317,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #selected-work> :where(.container) > :where(.barbwoo-section-row) >header{margin-top:0;margin-bottom:35px}
   #selected-work> :where(.container) > :where(.barbwoo-section-row) >header> :where(.barbwoo-card-row) >p{text-align:left}
   #selected-work h2{font-size:35px!important}
-  #selected-work header a{margin-top:20px;padding:8px 10px}
+  #selected-work header a{margin-top:20px;padding:8px 10px;gap:12px;}
   #selected-work header a i{width:25px;height:25px}
   #selected-work .barbwoo-selected-work__track{padding-top:0;padding-bottom:0}
 
@@ -1347,7 +1347,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #booking-panel button[type=submit]{margin-top:25px;padding:12px 20px}
 
   #our-prices :where(.barbwoo-native-column) > .barbwoo-prices-testimonial__quote{height:300px;padding:28px;border-radius:20px}
-  #our-prices .barbwoo-prices-testimonial__markers{margin:30px 0 0 30%}
+  #our-prices .barbwoo-prices-testimonial__markers{margin:30px 0 0 30%;gap:10px;}
   #our-prices .barbwoo-prices-testimonial__markers button{width:28px;height:2px}
   #our-prices .barbwoo-prices-testimonial__markers button.is-active{width:40px}
   #our-prices :where(.barbwoo-native-column) > .barbwoo-prices-testimonial__quote footer{left:28px;right:28px;bottom:25px}
@@ -1371,14 +1371,14 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #appointment-studio .barbwoo-appointment-studio__booking header>button{top:20px;right:0;font-size:16px}
   #appointment-studio .barbwoo-appointment-studio__booking form{height:auto;margin-top:25px;padding:25px 18px;border-radius:25px}
 
-  #appointment-studio .barbwoo-appointment-studio__services :where(.barbwoo-native-column) > button{height:80px;padding:0 10px 0 0;border-radius:10px}
+  #appointment-studio .barbwoo-appointment-studio__services :where(.barbwoo-native-column) > button{height:80px;padding:0 10px 0 0;border-radius:10px;grid-template-columns:50px 1fr 65px;}
   #appointment-studio .barbwoo-appointment-studio__services :where(.barbwoo-native-column) > button>i{font-size:28px}
   #appointment-studio .barbwoo-appointment-studio__services span{padding-left:10px}
   #appointment-studio .barbwoo-appointment-studio__services b{font-size:12px!important}
   #appointment-studio .barbwoo-appointment-studio__services small{font-size:8px!important;margin-top:5px!important}
   #appointment-studio .barbwoo-appointment-studio__services strong{font-size:12px!important}
   #appointment-studio .barbwoo-appointment-studio__calendar,#appointment-studio .barbwoo-appointment-studio__times{margin-top:30px}
-  #appointment-studio .barbwoo-appointment-studio__calendar>div,#appointment-studio .barbwoo-appointment-studio__times>div{margin-top:25px}
+  #appointment-studio .barbwoo-appointment-studio__calendar>div,#appointment-studio .barbwoo-appointment-studio__times>div{margin-top:25px;gap:8px;}
   #appointment-studio .barbwoo-appointment-studio__calendar>button{font-size:12px!important}
   #appointment-studio .barbwoo-appointment-studio__calendar>div button{width:54px;height:54px}
   #appointment-studio .barbwoo-appointment-studio__calendar>div :is(b,span){font-size:12px!important}
@@ -1390,7 +1390,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
 
   #membership-inner-circle h3{margin-bottom:20px}
   #membership-inner-circle h3 small{font-size:10px!important}
-  #membership-inner-circle ul{padding-top:25px;margin-top:25px}
+  #membership-inner-circle ul{padding-top:25px;margin-top:25px;gap:24px;}
   #membership-inner-circle li{white-space:normal;padding-left:40px}
   #membership-inner-circle li::before{width:25px;height:25px;top:0;font-size:12px}
   #membership-inner-circle :where(.barbwoo-native-column) > article>button{height:44px;border-radius:30px;margin-top:25px}
@@ -1445,7 +1445,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #watch-video{padding:15px 0}
   #watch-video .barbwoo-video-showcase__stage{height:400px}
   #watch-video .barbwoo-video-showcase__play{width:65px;height:65px;font-size:22px!important;margin-bottom:25px}
-  #watch-video nav{bottom:20px;right:70px}
+  #watch-video nav{bottom:20px;right:70px;gap:8px;}
   #watch-video nav button{width:8px;height:8px}
   #watch-video nav button.is-active{width:10px;height:10px}
   #watch-video .barbwoo-video-showcase__next{right:20px;bottom:12px;height:30px;width:30px;font-size:25px!important}
@@ -1483,7 +1483,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #best-salon-gallery header p{top:0;left:0;padding:8px 15px;font-size:12px!important}
   #best-salon-gallery header h2{font-size:18px!important;margin-top:65px}
   #best-salon-gallery header>span{font-size:34px!important;left:0;top:100px}
-  #best-salon-gallery header nav{top:0;right:0}
+  #best-salon-gallery header nav{top:0;right:0;gap:8px;}
   #best-salon-gallery header button{width:35px;height:35px}
   #best-salon-gallery .barbwoo-best-salon-gallery__images{top:240px;left:60px;height:300px}
   #best-salon-gallery .barbwoo-best-salon-gallery__images> :where(.barbwoo-card-row) >:where(.barbwoo-native-column) > img{height:250px}
@@ -1521,3 +1521,9 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Cormorant Garamond",
   #urban-menu-dark dd{font-size:20px!important}
   #urban-menu-dark>img{height:420px;margin-top:0}
 }
+
+/* Custom spacing stays inside Bootstrap columns. */
+#service-panels a:where(.barbwoo-grid-column *){gap:1.5vw}
+#our-prices .barbwoo-prices-testimonial__quote nav{gap:.6vw}
+@media(max-width:600px){#service-panels a:where(.barbwoo-grid-column *){gap:16px}}
+@media(max-width:600px){#blog-stories article p{gap:12px}}
