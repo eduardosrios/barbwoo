@@ -758,13 +758,13 @@
   }
 
   function controlsMarkup(key, cropped, original, comparisonGroup) {
-    return '<div class="col-12 barbwoo-reference-controls" aria-label="Reference controls for section ' + key + '">' +
+    return '<div class="col-12 barbwoo-reference-controls" aria-label="Reference controls for section ' + key + '"><div class="barbwoo-column-content">' +
       '<a class="barbwoo-reference-controls__link" href="' + localReferenceUrl(cropped) + '" target="_blank" rel="noopener" aria-label="Open cropped reference for section ' + key + '">C</a>' +
       '<a class="barbwoo-reference-controls__link" href="' + localReferenceUrl(original) + '" target="_blank" rel="noopener" aria-label="Open original reference for section ' + key + '">O</a>' +
       '<button class="barbwoo-reference-controls__number" type="button" data-reference-key="' + key + '" aria-label="Copy section ' + key + '"><span>' + key + '</span><i class="fa-solid fa-check" aria-hidden="true"></i></button>' +
       '<button class="barbwoo-reference-controls__multi" type="button" aria-pressed="false" aria-label="Toggle multi-copy">C+</button>' +
       (comparisonGroup ? '<span class="barbwoo-reference-controls__group" aria-label="Comparison group ' + comparisonGroup + '" title="Comparison group ' + comparisonGroup + '">' + comparisonGroup + '</span>' : '') +
-    '</div>';
+    '</div></div>';
   }
 
   function mountControls(selector, key, asset) {

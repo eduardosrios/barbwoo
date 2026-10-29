@@ -11,14 +11,12 @@
 #style-finder [data-bs-layout="6-section"]{justify-content:flex-end}
 #style-finder .barbwoo-style-finder__tabs button{padding:0;text-align:center}
 #inner-circle .barbwoo-inner-circle__intro{align-items:start}
-#inner-circle .barbwoo-inner-circle__intro> :where(.barbwoo-card-row) >div>a{display:inline-block}
+#inner-circle .barbwoo-inner-circle__intro :where(.barbwoo-card-row):where(.barbwoo-inner-circle__intro>:where(.barbwoo-card-row),.barbwoo-inner-circle__intro>.barbwoo-column-content>:where(.barbwoo-card-row),.barbwoo-inner-circle__intro>.barbwoo-column-shell>.barbwoo-column-content>:where(.barbwoo-card-row)) div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)):where(:where(.barbwoo-card-row)>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-card-row)>.barbwoo-column-content>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-card-row)>.barbwoo-column-shell>.barbwoo-column-content>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell))) a:where(div:not(:where(.barbwoo-column-content,.barbwoo-column-shell))>a,div:not(:where(.barbwoo-column-content,.barbwoo-column-shell))>.barbwoo-column-content>a,div:not(:where(.barbwoo-column-content,.barbwoo-column-shell))>.barbwoo-column-shell>.barbwoo-column-content>a){display:inline-block}
 .barbwoo-working-hours__bar.row{align-items:center;justify-content:space-between}
 
-#working-hours .barbwoo-working-hours__panel,#working-hours .barbwoo-working-hours__bar,#dark-salon .barbwoo-section-row>header,#grooming-booking .barbwoo-grooming-booking__hero,.footer-section-2__top{position:relative;isolation:isolate;background:none}
-#working-hours .barbwoo-working-hours__panel::before,#working-hours .barbwoo-working-hours__bar::before,#dark-salon .barbwoo-section-row>header::before,#grooming-booking .barbwoo-grooming-booking__hero::before,.footer-section-2__top::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);pointer-events:none}
+#working-hours .barbwoo-working-hours__panel,#working-hours .barbwoo-working-hours__bar,#dark-salon .barbwoo-section-row>header,#grooming-booking .barbwoo-grooming-booking__hero,.footer-section-2__top{position:relative;isolation:isolate;background:none}#working-hours .barbwoo-working-hours__panel::before,#working-hours .barbwoo-working-hours__bar::before,#dark-salon .barbwoo-section-row header:where(.barbwoo-section-row>header,.barbwoo-section-row>.barbwoo-column-content>header,.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>header)::before,#grooming-booking .barbwoo-grooming-booking__hero::before,.footer-section-2__top::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);pointer-events:none}
 #working-hours .barbwoo-working-hours__panel::before{background:linear-gradient(#08080d66,#08080d66),url('../images/barber-tools-01.jpg') center/cover}
-#working-hours .barbwoo-working-hours__bar::before{background:#ba935a}
-#dark-salon .barbwoo-section-row>header::before{background:linear-gradient(#0008,#0008),url('../images/barber-portrait-01.jpg') center/cover}
+#working-hours .barbwoo-working-hours__bar::before{background:#ba935a}#dark-salon .barbwoo-section-row header:where(.barbwoo-section-row>header,.barbwoo-section-row>.barbwoo-column-content>header,.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>header)::before{background:linear-gradient(#0008,#0008),url('../images/barber-portrait-01.jpg') center/cover}
 
 #appointment-hero .barbwoo-section-row>div{position:relative;inset:auto;margin-top:50px;margin-bottom:60px}
 #appointment-hero .barbwoo-section-row>header{margin-top:0;margin-bottom:0}
@@ -33,7 +31,7 @@
 .barbwoo-footer-source__wordmark{font-size:clamp(40px,8vw,116px)!important;left:0;transform:none}
 .barbwoo-footer-source__brand{transform:none;padding-top:64px}
 .footer-section-2__top::before{background:#b89d65}
-.footer-section-2__top> :where(.barbwoo-card-row) >div{padding-left:0;padding-right:10%}
+.footer-section-2__top :where(.barbwoo-card-row):where(.footer-section-2__top>:where(.barbwoo-card-row),.footer-section-2__top>.barbwoo-column-content>:where(.barbwoo-card-row),.footer-section-2__top>.barbwoo-column-shell>.barbwoo-column-content>:where(.barbwoo-card-row)) div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)):where(:where(.barbwoo-card-row)>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-card-row)>.barbwoo-column-content>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-card-row)>.barbwoo-column-shell>.barbwoo-column-content>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell))){padding-left:0;padding-right:10%}
 
 .footer-section-2__bottom{align-items:center;justify-content:space-between}
 .footer-section-2{overflow:hidden}
@@ -49,25 +47,26 @@
 #team .complete-arrows{left:max(12px,calc((100vw - 1320px)/2 + 12px));right:max(12px,calc((100vw - 1320px)/2 + 12px));width:auto}
 #relaxation .complete-overlap-plans{right:max(12px,calc((100vw - 1320px)/2 + 12px))}
 #pricing-deals [data-bs-layout="94-1"]{transform:none}
-#tips-row h2{transform:rotate(180deg)}
-#tips-row :where(.barbwoo-native-column) > article>img{width:calc(100% - 20px)}
+:where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(#tips-row h2)){transform:rotate(180deg)}
+#tips-row :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) img:where(article>img,article>.barbwoo-column-content>img,article>.barbwoo-column-shell>.barbwoo-column-content>img){width:calc(100% - 20px)}
 
 #about-services article{padding-left:24px;padding-right:40px}
 
 /* Flex rows need explicit media heights where the former grid supplied tracks. */
-#appointment-mosaic [data-bs-layout="126-1"]>img,#appointment-mosaic [data-bs-layout="126-1"]>article{height:17.7vw}
+#appointment-mosaic [data-bs-layout="126-1"]>article{height:17.7vw}
+:where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(#appointment-mosaic [data-bs-layout="126-1"] img:where([data-bs-layout="126-1"]>img,[data-bs-layout="126-1"]>.barbwoo-column-content>img,[data-bs-layout="126-1"]>.barbwoo-column-shell>.barbwoo-column-content>img))){height:17.7vw}
 #appointment-mosaic{height:auto;padding-bottom:6.2vw}
 #about-services{height:auto}
 #about-services [data-bs-layout="131-1"]>a{height:32.895vw}
 #best-salon-gallery{height:auto;min-height:65.6vw}
 #best-salon-gallery .barbwoo-best-salon-gallery__images{margin-top:0}
-#best-salon-gallery :where(.barbwoo-native-column) > article img{width:100%}
+#best-salon-gallery :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) img{width:100%}
 #grooming-booking{height:auto;min-height:49.58vw;padding-bottom:20px}
 #selected-work{height:auto;padding-bottom:60px}
-#selected-work :where(.barbwoo-native-column) > article :is(h3,p){max-width:100%}
-#selected-work :where(.barbwoo-native-column) > article a{position:static;display:inline-block;margin-top:20px}
+#selected-work :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) :is(h3,p):not(:where(.barbwoo-column-content,.barbwoo-column-shell)){max-width:100%}
+#selected-work :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) a{position:static;display:inline-block;margin-top:20px}
 
-#explore-shop .barbwoo-explore-shop__spark{width:auto}
+:where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(#explore-shop .barbwoo-explore-shop__spark)){width:auto}
 .barbwoo-partner-ribbon .barbwoo-section-row{height:100%}
 #watch-video .barbwoo-video-showcase__stage{isolation:isolate;background:none;height:42.82vw}
 #watch-video .barbwoo-video-showcase__stage::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:linear-gradient(#0005,#0005),url('../images/barber-portrait-02.jpg') center/cover;pointer-events:none}
@@ -76,11 +75,13 @@
 #relaxation .complete-overlap-plans strong{display:block}
 #relaxation .complete-overlap-plans article{padding:2.1vw}
 /* Decorative ribbons deliberately extend beyond the content container. */
-#word-ribbon .barbwoo-positioned-content:not(h2),.barbwoo-service-ribbons .barbwoo-positioned-content{max-width:none}
+:where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(#word-ribbon .barbwoo-positioned-content:not(h2))){max-width:none}
+#word-ribbon .barbwoo-positioned-content:not(h2):not(:where(.barbwoo-column-component)){max-width:none}
+:where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(.barbwoo-service-ribbons .barbwoo-positioned-content)){max-width:none}
 /* These photo panels share a fixed visual height with the booking card. */
 #appointment-hero [data-bs-layout="96-1"]>article{height:27.1vw}
-#selected-work :where(.barbwoo-native-column) > article a{display:inline-flex;align-items:center;width:auto;white-space:nowrap}
-#selected-work :where(.barbwoo-native-column) > article a i{display:inline-block;width:auto}
+#selected-work :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) a{display:inline-flex;align-items:center;width:auto;white-space:nowrap}
+#selected-work :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) a i{display:inline-block;width:auto}
 
 
 /* Edge-to-edge photo bands retain their backgrounds outside the content grid. */
@@ -91,12 +92,19 @@
 @media(min-width:1200px){.barbwoo-grid-section{--barbwoo-edge:calc((100vw - 1140px)/2 + 12px)}}
 @media(min-width:1400px){.barbwoo-grid-section{--barbwoo-edge:calc((100vw - 1320px)/2 + 12px)}}
 :is(.barbwoo-service-panels,.barbwoo-dual-services,.barbwoo-dark-triad,.barbwoo-beauty-services) .barbwoo-section-row>:is(article,a){overflow:visible!important}
-:is(.barbwoo-service-panels,.barbwoo-dual-services,.barbwoo-dark-triad,.barbwoo-beauty-services) .barbwoo-section-row>:is(article,a):first-child>img{position:absolute;top:0;left:calc(-1*var(--barbwoo-edge));width:calc(100% + var(--barbwoo-edge))!important;max-width:none}
-:is(.barbwoo-service-panels,.barbwoo-dual-services,.barbwoo-dark-triad,.barbwoo-beauty-services) .barbwoo-section-row>:is(article,a):last-of-type>img{position:absolute;top:0;left:0;width:calc(100% + var(--barbwoo-edge))!important;max-width:none}
-.barbwoo-beauty-services .barbwoo-section-row>article:first-child::after{left:calc(-1*var(--barbwoo-edge))}
-.barbwoo-beauty-services .barbwoo-section-row>article:last-of-type::after{right:calc(-1*var(--barbwoo-edge))}
+:is(.barbwoo-service-panels,.barbwoo-dual-services,.barbwoo-dark-triad,.barbwoo-beauty-services) .barbwoo-section-row :is(article,a):is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)):not(:where(.barbwoo-column-content,.barbwoo-column-shell)):where(.barbwoo-section-row>:is(article,a):is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)):not(:where(.barbwoo-column-content,.barbwoo-column-shell)),.barbwoo-section-row>.barbwoo-column-content>:is(article,a):is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)):not(:where(.barbwoo-column-content,.barbwoo-column-shell)),.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>:is(article,a):is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)):not(:where(.barbwoo-column-content,.barbwoo-column-shell))) img:where(:is(article,a):is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)):not(:where(.barbwoo-column-content,.barbwoo-column-shell))>img,:is(article,a):is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)):not(:where(.barbwoo-column-content,.barbwoo-column-shell))>.barbwoo-column-content>img,:is(article,a):is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)):not(:where(.barbwoo-column-content,.barbwoo-column-shell))>.barbwoo-column-shell>.barbwoo-column-content>img){position:absolute;top:0;left:calc(-1*var(--barbwoo-edge));width:calc(100% + var(--barbwoo-edge))!important;max-width:none}
+:is(.barbwoo-service-panels,.barbwoo-dual-services,.barbwoo-dark-triad,.barbwoo-beauty-services) .barbwoo-section-row :is(article,a):last-of-type:not(:where(.barbwoo-column-content,.barbwoo-column-shell)):where(.barbwoo-section-row>:is(article,a):last-of-type:not(:where(.barbwoo-column-content,.barbwoo-column-shell)),.barbwoo-section-row>.barbwoo-column-content>:is(article,a):last-of-type:not(:where(.barbwoo-column-content,.barbwoo-column-shell)),.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>:is(article,a):last-of-type:not(:where(.barbwoo-column-content,.barbwoo-column-shell))) img:where(:is(article,a):last-of-type:not(:where(.barbwoo-column-content,.barbwoo-column-shell))>img,:is(article,a):last-of-type:not(:where(.barbwoo-column-content,.barbwoo-column-shell))>.barbwoo-column-content>img,:is(article,a):last-of-type:not(:where(.barbwoo-column-content,.barbwoo-column-shell))>.barbwoo-column-shell>.barbwoo-column-content>img){position:absolute;top:0;left:0;width:calc(100% + var(--barbwoo-edge))!important;max-width:none}.barbwoo-beauty-services .barbwoo-section-row article:is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)):where(.barbwoo-section-row>article:is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)),.barbwoo-section-row>.barbwoo-column-content>article:is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)),.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>article:is(:first-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:first-child>.barbwoo-column-content>.barbwoo-column-component)))::after{left:calc(-1*var(--barbwoo-edge))}.barbwoo-beauty-services .barbwoo-section-row article:last-of-type:where(.barbwoo-section-row>article:last-of-type,.barbwoo-section-row>.barbwoo-column-content>article:last-of-type,.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>article:last-of-type)::after{right:calc(-1*var(--barbwoo-edge))}
 
 /* Floating price panel overlaps the section boundary; its inner row stays native. */
 #relaxation .complete-overlap-plans{width:42.8vw}
 
 @media(max-width:991px){#relaxation .complete-overlap-plans{width:100%}}
+
+/* General content wrappers preserve each column's existing formatting context. */
+:where(.barbwoo-column-content){display:inherit;width:100%;min-width:0;height:100%;flex-direction:inherit;flex-wrap:inherit;align-items:inherit;align-content:inherit;justify-content:inherit;justify-items:inherit;grid-template-columns:inherit;grid-template-rows:inherit;grid-auto-flow:inherit;gap:inherit;grid-column:1/-1;grid-row:1/-1}
+:where(.barbwoo-column-shell)>.barbwoo-column-content{display:block}
+:where(.barbwoo-column-component){position:static;inset:auto;transform:none;translate:none;rotate:none;z-index:auto;display:block;width:100%;min-width:0;max-width:100%;height:100%;min-height:0;max-height:none;margin:0}
+.barbwoo-column-component,.barbwoo-column-definition{margin:0}
+:where(.barbwoo-column-shell:has(>.barbwoo-column-content>p)){margin-bottom:1rem}
+.barbwoo-tips-row .barbwoo-column-shell{writing-mode:vertical-rl}
+@media(max-width:580px){.barbwoo-tips-row .barbwoo-column-shell{writing-mode:initial}}
