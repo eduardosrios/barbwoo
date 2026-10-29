@@ -14,7 +14,7 @@
 .complete-arrows button { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid #777; border-radius: 50%; color: #fff; background: transparent; }
 #service-spectrum { background: #252525; padding: 6% 0 4%; }
 #service-spectrum header{margin-top:0;margin-bottom:3%;text-align: center}
-#service-spectrum h2, #about-panel h2 { font-family: Oswald, sans-serif !important; text-transform: uppercase; font-weight: 600; }
+#service-spectrum h2, #about-panel h2 { font-family: "Manrope",sans-serif !important; text-transform: uppercase; font-weight: 600; }
 #service-spectrum h2 strong { display: inline; font-family: inherit !important; }
 #service-spectrum header span:where(header>span,header>.barbwoo-column-content>span,header>.barbwoo-column-shell>.barbwoo-column-content>span){ display: block; width: 60px; height: 2px; background: #eee; margin: 24px auto; }
 #service-spectrum header p:where(header>p,header>.barbwoo-column-content>p,header>.barbwoo-column-shell>.barbwoo-column-content>p){ max-width: 720px; margin: 0 auto; color: #aaa; }
@@ -43,13 +43,13 @@
 #about-panel h2 { font-size: clamp(40px,4.8vw,72px); }
 #about-panel .barbwoo-about-panel__copy p:where(.barbwoo-about-panel__copy>p,.barbwoo-about-panel__copy>.barbwoo-column-content>p,.barbwoo-about-panel__copy>.barbwoo-column-shell>.barbwoo-column-content>p){ color: #bbb; }
 #about-panel ul { margin: 28px 0; }
-#about-panel li { margin: 0; padding: 18px 0; font-family: Oswald,sans-serif !important; font-size: 18px; letter-spacing: 0; }
+#about-panel li { margin: 0; padding: 18px 0; font-family: "Manrope",sans-serif !important; font-size: 18px; letter-spacing: 0; }
 #about-panel li::before { content: '\2713'; margin-right: 16px; }
 #about-panel .complete-outline { display: inline-block; padding: 12px 24px; border: 1px solid #ccc; text-transform: uppercase; text-decoration: none; }
 #about-panel .barbwoo-about-panel__services{align-self: stretch;min-height: 0}
 #about-panel .barbwoo-about-panel__services a { position: relative; display: block; aspect-ratio: auto; min-height: 250px; overflow: hidden; }
 #about-panel .barbwoo-about-panel__services img { width: 100%; height: 100%; }
-#about-panel .barbwoo-about-panel__services span { position: absolute; inset: 42% 0 auto; transform: none; text-align: center; font: 600 28px Oswald,sans-serif !important; text-shadow: 0 2px 10px #000; }
+#about-panel .barbwoo-about-panel__services span { position: absolute; inset: 42% 0 auto; transform: none; text-align: center; font: 600 28px "Manrope",sans-serif !important; text-shadow: 0 2px 10px #000; }
 .barbwoo-appointment-strip[data-complete-section] { display: block; padding: 3%; background: #777; color: #181817; }
 .barbwoo-appointment-strip[data-complete-section] .complete-style-collage a { min-width: 0; letter-spacing: 0; }
 .complete-style-collage{background: #ded6c5;padding: 6%;display: grid;align-items: start}
@@ -81,21 +81,21 @@
 .complete-overlap-plans{margin-top:0;margin-bottom:-18px}
 .complete-overlap-plans :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){background: #10151d80;border: 1px solid #272e37;padding-top:24px;padding-bottom:24px}
 .complete-overlap-plans :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){ min-height: clamp(100px,12.2vw,220px); }
-.complete-overlap-plans :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) h3{font-family: Georgia,serif !important}
-.complete-overlap-plans :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) strong{float: none;font-family: Georgia,serif !important}
+.complete-overlap-plans :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) h3{font-family: "Manrope",sans-serif !important}
+.complete-overlap-plans :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) strong{float: none;font-family: "Manrope",sans-serif !important}
 :where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(.complete-overlap-plans :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) ul)){margin-top:0;margin-bottom:0;align-self: center}
-.complete-overlap-plans h3 { display: inline-block; font-family: Georgia,serif !important; font-size: 24px; }
+.complete-overlap-plans h3 { display: inline-block; font-family: "Manrope",sans-serif !important; font-size: 24px; }
 .complete-overlap-plans strong { float: right; font-size: 26px; color: #c4a579; }
 .complete-overlap-plans li { color: #a4a8ae; font-size: 14px; }
 .complete-overlap-plans li::before { content: '\2713'; padding-right: 10px; color: #ba9d73; }
 #relaxation header { text-align: left; margin-bottom: 36px; }
 #relaxation header :where(.barbwoo-card-row):where(header>:where(.barbwoo-card-row),header>.barbwoo-column-content>:where(.barbwoo-card-row),header>.barbwoo-column-shell>.barbwoo-column-content>:where(.barbwoo-card-row)) p:where(:where(.barbwoo-card-row)>p,:where(.barbwoo-card-row)>.barbwoo-column-content>p,:where(.barbwoo-card-row)>.barbwoo-column-shell>.barbwoo-column-content>p){ color: #c1a37a; text-transform: uppercase; font-size: 13px}
-#relaxation h2 { font-family: Georgia,serif !important; font-size: clamp(28px,3vw,46px); text-transform: uppercase; }
+#relaxation h2 { font-family: "Manrope",sans-serif !important; font-size: clamp(28px,3vw,46px); text-transform: uppercase; }
 
 #relaxation .barbwoo-relaxation__cards { margin-top: 36px; }
 #relaxation .barbwoo-relaxation__cards :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){ padding: 28px; min-height: 0; text-align: left; background: #10151d; }
 #relaxation .barbwoo-relaxation__cards :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){ min-height: clamp(230px,24vw,460px); }
-#relaxation .barbwoo-relaxation__cards h3 { font-family: Georgia,serif !important; text-transform: uppercase; font-size: clamp(17px,1.5vw,24px); }
+#relaxation .barbwoo-relaxation__cards h3 { font-family: "Manrope",sans-serif !important; text-transform: uppercase; font-size: clamp(17px,1.5vw,24px); }
 #relaxation .barbwoo-relaxation__cards i { color: #b6c0cf; font-size: 38px; margin: 12px 0; }
 #relaxation .barbwoo-relaxation__cards p { color: #a2a7af; font-size: 14px; }
 #craft-pricing { padding: 8.5% 8.3% 10%; background: #fff; color: #111; }
@@ -103,29 +103,29 @@
 .complete-feature-photo { position: relative; }
 #craft-pricing .complete-feature-photo img { width: 100%; height: auto; aspect-ratio: .85; }
 .complete-photo-play { display: grid; place-items: center; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 58px; height: 58px; border-radius: 50%; background: white; color: #111 !important; text-decoration: none; z-index: 1; }
-#craft-pricing h2, .complete-experts-heading h2 { font-family: Oswald,sans-serif !important; text-transform: none; font-weight: 500; }
+#craft-pricing h2, .complete-experts-heading h2 { font-family: "Manrope",sans-serif !important; text-transform: none; font-weight: 500; }
 #craft-pricing h2 { font-size: clamp(30px,3.9vw,64px); color: #111; }
 #craft-pricing :where(p,span) { color: #777; }
 #craft-pricing .barbwoo-craft-pricing__intro ul{display: grid;margin-top: 40px}
 #craft-pricing .barbwoo-craft-pricing__intro li { display: block; }
 #craft-pricing .barbwoo-craft-pricing__intro li > i { display: block; color: #777; font-size: 42px; margin-bottom: 18px; }
-#craft-pricing .barbwoo-craft-pricing__intro li > b { display: block; font: 400 22px Oswald,sans-serif !important; color: #111; }
+#craft-pricing .barbwoo-craft-pricing__intro li > b { display: block; font: 400 22px "Manrope",sans-serif !important; color: #111; }
 #craft-pricing .barbwoo-craft-pricing__intro li > span { display: block; margin-top: 12px; color: #888; }
 #craft-pricing > header { text-align: center; margin: 15% 0 8%; }
-#craft-pricing > header > p { color: #777; text-transform: uppercase; font: 400 24px Oswald,sans-serif !important; }
+#craft-pricing > header > p { color: #777; text-transform: uppercase; font: 400 24px "Manrope",sans-serif !important; }
 #craft-pricing .barbwoo-craft-pricing__plans{display: grid;align-items: stretch}
 #craft-pricing .barbwoo-craft-pricing__plans article { padding: 38px 32px; background: #fff; border: 1px solid #dfcbcb; display: flex; flex-direction: column; min-height: 0; }
-#craft-pricing .barbwoo-craft-pricing__plans h3 { font: 500 30px Oswald,sans-serif !important; color: #777; }
+#craft-pricing .barbwoo-craft-pricing__plans h3 { font: 500 30px "Manrope",sans-serif !important; color: #777; }
 #craft-pricing .barbwoo-craft-pricing__plans article.is-featured { background: #ffb12a; border-color: #ffb12a; color: #fff; transform: none; margin: -50px 0; padding-top: 88px; padding-bottom: 88px; }
 #craft-pricing .barbwoo-craft-pricing__plans article.is-featured :where(p,h3) { color: #fff; }
 #craft-pricing .barbwoo-craft-pricing__plans strong { font-size: clamp(26px,2.8vw,44px); margin: 18px 0; }
-#craft-pricing .barbwoo-craft-pricing__plans strong { font-family: Oswald,sans-serif !important; }
+#craft-pricing .barbwoo-craft-pricing__plans strong { font-family: "Manrope",sans-serif !important; }
 #craft-pricing .barbwoo-craft-pricing__plans p { padding: 28px 0 0; border-top: 1px solid #ddd; border-bottom: none; min-height: 5em; }
 #craft-pricing .complete-plan-benefits { display: block; padding: 16px 0 28px; margin: 0; }
 #craft-pricing .complete-plan-benefits li { margin: 14px 0; font-size: 15px; }
 #craft-pricing .complete-plan-benefits i { margin-right: 8px; font-size: 14px; color: inherit; }
 #craft-pricing .complete-plan-benefits { border-bottom: 1px solid #ddd; margin-bottom: 32px; }
-#craft-pricing .barbwoo-craft-pricing__plans a { margin: auto auto 0; align-self: center; border: 0; text-align: center; padding: 10px 28px; background: #000; color: #fff; font: 400 18px Oswald,sans-serif !important; }
+#craft-pricing .barbwoo-craft-pricing__plans a { margin: auto auto 0; align-self: center; border: 0; text-align: center; padding: 10px 28px; background: #000; color: #fff; font: 400 18px "Manrope",sans-serif !important; }
 #craft-pricing .is-featured a { background: #fff; color: #111; }
 #service-panels{padding: 0}
 #service-panels > :where(.container) > :where(.barbwoo-section-row) > article { position: relative; min-height: 0; height: clamp(280px,23.55vw,452px); overflow: hidden; }
@@ -155,10 +155,10 @@
 #contact-booking dt { color: #777; margin-bottom: 8px; font-weight: 400; }
 #contact-booking dd { margin: 0; }
 #contact-booking form{display: flex;flex-direction: column;margin: 0;padding: 0}
-#contact-booking h2 { font: 700 clamp(32px,4vw,64px) Oswald,sans-serif !important; text-transform: uppercase; margin-bottom: 44px; }
+#contact-booking h2 { font: 700 clamp(32px,4vw,64px) "Manrope",sans-serif !important; text-transform: uppercase; margin-bottom: 44px; }
 #contact-booking label { display: block; }
 #contact-booking input { width: 100%; background: transparent; border: none; border-bottom: 1px solid #777; color: #fff; padding: 16px; }
-#contact-booking button { background: #0865b4; padding: 12px 16px; border: none; color: white; align-self: start; font-family: Oswald,sans-serif !important; }
+#contact-booking button { background: #0865b4; padding: 12px 16px; border: none; color: white; align-self: start; font-family: "Manrope",sans-serif !important; }
 #team-strip, #talent-cards { display: block; padding: 8% 2.5%; background: #fff; color: #111; }
 .complete-experts-heading{text-align: center;margin-top:0;margin-bottom:40px}
 .complete-experts-heading h2 { font-size: clamp(32px,3.5vw,60px); text-transform: uppercase; }
@@ -211,12 +211,12 @@
 #inner-circle footer p{display: flex;color: #fff;margin: 0;gap: 4px;}
 #glass-appointment { padding: 6% 6.5% 6%; background: #fff; color: #111; }
 #glass-appointment > header { text-align: center; max-width: 680px; margin: 0 auto 4%; }
-#glass-appointment > header h2 { font: 38px Georgia,serif !important; }
+#glass-appointment > header h2 { font: 38px "Manrope",sans-serif !important; }
 #glass-appointment > header p { color: #111; font-size: 16px; }
 #glass-appointment > div:not(.barbwoo-reference-controls) { display: block; padding: 7%; background: url('../images/barber-portrait-01.jpg') center/cover; min-height: 0; border: 0; border-radius: 6px; }
 #glass-appointment form{margin: 0;width: 56%;max-width: none;background: #66512ab0;backdrop-filter: blur(8px);padding: 40px;display: grid;border: 1px solid #a18b6c;border-radius: 6px}
 
-#glass-appointment form h2 { font: 32px Georgia,serif !important; margin-bottom: 0; }
+#glass-appointment form h2 { font: 32px "Manrope",sans-serif !important; margin-bottom: 0; }
 #glass-appointment form p { color: #ddd; }
 #glass-appointment form label { margin: 0; display: block; }
 #glass-appointment :where(input,textarea) { width: 100%; background: #ffffff0a; border: 1px solid #ad9a81; padding: 14px; color: #fff; }
@@ -254,16 +254,16 @@
 [data-complete-section] > .barbwoo-reference-controls > button > span { color: #fff !important; font: inherit !important; margin: 0 !important; padding: 0 !important; }
 #service-spectrum h2 *, #about-panel h2 * { font-family: inherit !important; }
 #service-spectrum .barbwoo-service-spectrum__cards :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) a:where(article>a,article>.barbwoo-column-content>a,article>.barbwoo-column-shell>.barbwoo-column-content>a) i:where(a>i,a>.barbwoo-column-content>i,a>.barbwoo-column-shell>.barbwoo-column-content>i){ font-size: 12px; margin-left: 8px; color: #aaa; }
-#service-spectrum .barbwoo-service-spectrum__cards h3 { font-family: Oswald,sans-serif !important; font-size: 24px; }
-#top .complete-style-collage :where(h2,h3,p,a,figcaption,strong), #team-strip .complete-experts-heading h2 { font-family: Oswald,sans-serif !important; }
-#relaxation .complete-overlap-plans :where(h3,strong) { font-family: Georgia,serif !important; }
+#service-spectrum .barbwoo-service-spectrum__cards h3 { font-family: "Manrope",sans-serif !important; font-size: 24px; }
+#top .complete-style-collage :where(h2,h3,p,a,figcaption,strong), #team-strip .complete-experts-heading h2 { font-family: "Manrope",sans-serif !important; }
+#relaxation .complete-overlap-plans :where(h3,strong) { font-family: "Manrope",sans-serif !important; }
 #talent-cards .complete-experts-heading h2 { font-family: Manrope,sans-serif !important; font-weight: 800; }
 #glass-appointment > div:not(.barbwoo-reference-controls) { justify-items: start; }
 #glass-appointment form { justify-self: start; }
 @media (min-width: 601px) {
   .barbwoo-appointment-strip[data-complete-section] { padding: 0 5%; background: #282828; }
   .complete-style-collage { display: block; position: relative; padding: 0; width: 100%; aspect-ratio: 1.02; background: #c2b3a3; }
-  .complete-style-collage :where(h2,h3,p,a,figcaption,strong) { font-family: Oswald,sans-serif !important; }
+  .complete-style-collage :where(h2,h3,p,a,figcaption,strong) { font-family: "Manrope",sans-serif !important; }
   .complete-style-collage > header { position: absolute; top: 6.5%; left: 8%; width: 27%; }
   .complete-style-collage h2 { font-size: 6.8vw; line-height: 1; letter-spacing: -.04em; font-weight: 700; }
   .complete-style-collage__barber { position: absolute; inset: 17% auto auto 36%; width: 29%; padding: 0; }

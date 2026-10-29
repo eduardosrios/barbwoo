@@ -1,4 +1,6 @@
 :root {
+  --bs-font-sans-serif: "Manrope", sans-serif;
+  --bs-font-monospace: "Manrope", sans-serif;
   --barbwoo-green: #016450;
   --barbwoo-orange: #B89D65;
   --barbwoo-yellow: #B89D65;
