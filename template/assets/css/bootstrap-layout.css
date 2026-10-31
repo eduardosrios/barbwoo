@@ -82,6 +82,7 @@
 #appointment-hero [data-bs-layout="96-1"]>article{height:27.1vw}
 #selected-work :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) a{display:inline-flex;align-items:center;width:auto;white-space:nowrap}
 #selected-work :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) a i{display:inline-block;width:auto}
+#selected-work header a{width:max-content;max-width:100%;white-space:nowrap}
 
 
 /* Edge-to-edge photo bands retain their backgrounds outside the content grid. */
