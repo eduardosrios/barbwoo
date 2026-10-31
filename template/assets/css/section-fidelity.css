@@ -44,7 +44,7 @@ body [data-fidelity="H1"] #hero-title{font-family:"Manrope",sans-serif!important
 #studio-milestones .barbwoo-stats__veil{background:#645a4055}
 #studio-milestones .barbwoo-stats__inner{position:relative;padding:0;height:100%;display:grid;place-items:center}
 #studio-milestones .barbwoo-stats__list{margin-top:0;margin-bottom:0}
-#studio-milestones .barbwoo-stats__item dt{font:700 max(16px, 4vw)/1.2 "Manrope",sans-serif!important;letter-spacing:0.02em}
+#studio-milestones .barbwoo-stats__item dt{font:700 max(16px, 4vw)/1.2 "Manrope",sans-serif!important;line-height:1.8!important;letter-spacing:0.02em}
 #studio-milestones .barbwoo-stats__item dd{display:flex;flex-direction:column;font-size:max(16px, 1vw)!important;font-weight:400;letter-spacing:0.02em;margin:0;text-transform:uppercase;gap:1vw;}
 #studio-milestones .barbwoo-stats__item dd span{display:block;color:#b7a159;font-size:max(16px, 1.4vw)!important;margin:.5vw 0 0}
 
@@ -168,7 +168,7 @@ body #relaxation :is(h2,h3){font-family:"Manrope",sans-serif!important;font-weig
 #relaxation h2{font-size:max(16px, 3.7vw);line-height:1.15;text-transform:uppercase}
 :where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(#relaxation h2)){margin-top:0;margin-bottom:0}
 #relaxation .barbwoo-relaxation__cards{margin-top:0;margin-bottom:0}
-#relaxation .barbwoo-relaxation__cards :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){height:28vw;padding:3vw;background:#10131a;min-height:0}
+#relaxation .barbwoo-relaxation__cards :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){height:auto;padding:3vw;background:#10131a;min-height:28vw}
 #relaxation .barbwoo-relaxation__cards h3{font-size:max(16px, 2.3vw);line-height:1.2;margin:0 0 3vw}
 #relaxation .barbwoo-relaxation__cards i{font-size:5vw;line-height:1;color:#a18f57;display:block;margin:0 0 3vw}
 #relaxation .barbwoo-relaxation__cards p{font-size:max(16px, 1.15vw);line-height:1.6;margin:0;color:#bbb}
@@ -218,7 +218,7 @@ body #partner-booking :is(header>p,h2,footer>span){font-family:"Manrope",sans-se
 #partner-booking>article{display:flex;align-items:center;justify-content:space-between;padding:7vw 7.8vw 0}
 #partner-booking h2{font-size:max(16px, 3vw);line-height:1;margin:0 0 1.4vw}
 #partner-booking article p{font-size:max(16px, 1.3vw)!important;line-height:1.5;max-width:32vw;margin:0}
-#partner-booking article>a{font:700 max(16px, 1.1vw) "Manrope",sans-serif!important;letter-spacing:0.02em;color:#ac8240;border:1px solid #ac8240;padding:1.2vw 1.5vw;text-transform:uppercase}
+#partner-booking article>a{font:700 max(16px, 1.1vw) "Manrope",sans-serif!important;line-height:1.8!important;letter-spacing:0.02em;color:#ac8240;border:1px solid #ac8240;padding:1.2vw 1.5vw;text-transform:uppercase}
 #partner-booking footer{display:grid;padding:4.2vw 8vw 0;text-align:center}
 #partner-booking footer span{font-size:max(16px, 1.5vw)!important;font-weight:700}
 
@@ -232,15 +232,15 @@ body #partner-booking :is(header>p,h2,footer>span){font-family:"Manrope",sans-se
 #appointment-form[data-fidelity]> :where(.container) > :where(.barbwoo-section-row) >form{padding:2.2vw 3.3vw;background:#fdfdfd;color:#303030}
 #appointment-form[data-fidelity]> :where(.container) > :where(.barbwoo-section-row) >form h2{font-size:max(16px, 2.6vw);line-height:1.2;margin:0 0 2.7vw}
 
-#appointment-form[data-fidelity] :is(input,select){min-height:0;height:3.4vw;padding:0 1vw;border:1px solid #ccc;background-color:transparent;color:#888;font:500 max(16px, .95vw) Manrope,sans-serif!important}
-#appointment-form[data-fidelity] button[type=submit]{margin-top:2.7vw;padding:1vw 1.5vw;border:0;border-radius:.2vw;background:#292929;color:#fff;font:700 max(16px, 1.3vw) Manrope,sans-serif!important;text-transform:uppercase}
+#appointment-form[data-fidelity] :is(input,select){min-height:0;height:3.4vw;padding:0 1vw;border:1px solid #ccc;background-color:transparent;color:#888;font:500 max(16px, .95vw) Manrope,sans-serif!important;line-height:1.8!important}
+#appointment-form[data-fidelity] button[type=submit]{margin-top:2.7vw;padding:1vw 1.5vw;border:0;border-radius:.2vw;background:#292929;color:#fff;font:700 max(16px, 1.3vw) Manrope,sans-serif!important;line-height:1.8!important;text-transform:uppercase}
 
 /* Pricing plan gallery. */
-#plan-gallery{--section-font:"Manrope",sans-serif;height:54.95vw;min-height:0;padding:6.7vw 19.5vw 5vw;background:#000}
+#plan-gallery{--section-font:"Manrope",sans-serif;height:auto;min-height:54.95vw;padding:6.7vw 19.5vw 5vw;background:#000}
 #plan-gallery header{margin-top:0;margin-bottom:1.6vw;text-align:center}
 #plan-gallery header p{font-size:max(16px, .7vw);letter-spacing:0.02em;margin:0 0 1vw;color:#888;text-transform:uppercase}
 #plan-gallery h2{font-size:max(16px, 2.6vw);line-height:1.2;text-transform:uppercase;margin:0;font-weight:600}
-#plan-gallery :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){display:block;height:31.7vw;padding:2vw 1.3vw;border:1px solid #aaa;background:transparent;text-align:center;position:relative}
+#plan-gallery :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){display:block;height:auto;min-height:31.7vw;padding:2vw 1.3vw;border:1px solid #aaa;background:transparent;text-align:center;position:relative}
 #plan-gallery .barbwoo-native-column:is(:last-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:last-child>.barbwoo-column-content>.barbwoo-column-component)) article:where(.barbwoo-native-column:is(:last-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:last-child>.barbwoo-column-content>.barbwoo-column-component))>article,.barbwoo-native-column:is(:last-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:last-child>.barbwoo-column-content>.barbwoo-column-component))>.barbwoo-column-content>article,.barbwoo-native-column:is(:last-child:not(:where(.barbwoo-column-component)),:where(.barbwoo-column-shell:last-child>.barbwoo-column-content>.barbwoo-column-component))>.barbwoo-column-shell>.barbwoo-column-content>article){background:#222}
 #plan-gallery :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) img:where(article>img,article>.barbwoo-column-content>img,article>.barbwoo-column-shell>.barbwoo-column-content>img){display:block;position:static;width:9vw;height:10vw;object-fit:cover;filter:grayscale(1) brightness(.3);margin:0 auto .3vw;opacity:1;border-radius:0}
 #plan-gallery :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article) p:where(article>p,article>.barbwoo-column-content>p,article>.barbwoo-column-shell>.barbwoo-column-content>p){font-size:max(16px, .7vw);letter-spacing:0.02em;line-height:1;margin:0 0 .6vw;color:#aaa;text-transform:uppercase}
@@ -294,11 +294,11 @@ body #gold-invitation :is(h2,h2 span){font-family:"Manrope",sans-serif!important
 
 /* Weekly appointment hours. */
 #working-hours{--section-font:"Manrope",sans-serif;border-bottom:1.2vw solid #292929;min-height:0}
-#working-hours .barbwoo-working-hours__panel{min-height:0;height:50.5vw;padding:6.6vw 0 0;background:linear-gradient(#08080d66,#08080d66),url('../images/barber-tools-01.jpg') center/cover}
+#working-hours .barbwoo-working-hours__panel{min-height:50.5vw;height:auto;padding:6.6vw 0 4vw;background:linear-gradient(#08080d66,#08080d66),url('../images/barber-tools-01.jpg') center/cover}
 #working-hours header h2{font-size:max(16px, 3vw);line-height:1;font-weight:400;letter-spacing:0.02em;margin:0}
 #working-hours header p{font-size:max(16px, 3vw)!important;line-height:1;margin:4vw 0 0;font-weight:400}
 #working-hours .barbwoo-working-hours__days{margin-top:4.6vw;margin-bottom:4.7vw}
-#working-hours .barbwoo-working-hours__days li{height:9.6vw;min-height:0;padding:2.8vw .3vw 0;background:#292929df;border:2px solid #b09465;border-radius:.5vw}
+#working-hours .barbwoo-working-hours__days li{height:auto;min-height:9.6vw;padding:2.8vw .3vw;background:#292929df;border:2px solid #b09465;border-radius:.5vw}
 #working-hours .barbwoo-working-hours__days strong{font-size:max(16px, 2.2vw);font-weight:400}
 #working-hours .barbwoo-working-hours__days span{font-family:Manrope,sans-serif!important;font-size:max(16px, .9vw)!important;margin-top:1.6vw;font-weight:400}
 #working-hours .barbwoo-working-hours__closed{font-size:max(16px, 2.7vw);font-weight:400;line-height:1}
@@ -552,7 +552,7 @@ body #hair-stylists :is(h2,h3){font-family:"Manrope",sans-serif!important}
 #barber-profiles article>p{font-size:max(16px, 1.2vw)!important;line-height:1.3;margin:0;color:#ccc}
 
 /* Three service boards. */
-#service-board{min-height:0;height:43.54vw;padding:5vw 5.2vw 0;background:#191919;color:#eee}
+#service-board{min-height:43.54vw;height:auto;padding:5vw 5.2vw;background:#191919;color:#eee}
 #service-board :where(.container):where(#service-board>:where(.container),#service-board>.barbwoo-column-content>:where(.container),#service-board>.barbwoo-column-shell>.barbwoo-column-content>:where(.container)) :where(.barbwoo-section-row):where(:where(.container)>:where(.barbwoo-section-row),:where(.container)>.barbwoo-column-content>:where(.barbwoo-section-row),:where(.container)>.barbwoo-column-shell>.barbwoo-column-content>:where(.barbwoo-section-row)) h2:where(:where(.barbwoo-section-row)>h2,:where(.barbwoo-section-row)>.barbwoo-column-content>h2,:where(.barbwoo-section-row)>.barbwoo-column-shell>.barbwoo-column-content>h2){font-family:"Manrope",sans-serif!important;font-size:max(16px, 4.2vw);line-height:1.1;font-weight:700}
 :where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(#service-board :where(.container):where(#service-board>:where(.container),#service-board>.barbwoo-column-content>:where(.container),#service-board>.barbwoo-column-shell>.barbwoo-column-content>:where(.container)) :where(.barbwoo-section-row):where(:where(.container)>:where(.barbwoo-section-row),:where(.container)>.barbwoo-column-content>:where(.barbwoo-section-row),:where(.container)>.barbwoo-column-shell>.barbwoo-column-content>:where(.barbwoo-section-row)) h2:where(:where(.barbwoo-section-row)>h2,:where(.barbwoo-section-row)>.barbwoo-column-content>h2,:where(.barbwoo-section-row)>.barbwoo-column-shell>.barbwoo-column-content>h2))){margin-top:0;margin-bottom:6vw}
 #service-board :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){height:27.3vw;padding:2.2vw 2vw;border:1px solid #444;background:#292929}
@@ -953,7 +953,7 @@ body [data-fidelity="H1"] #hero-title{font-size:max(16px, 6.6vw);line-height:1.1
 #selected-work .barbwoo-selected-work__track :where(.barbwoo-card-row):where(.barbwoo-selected-work__track>:where(.barbwoo-card-row),.barbwoo-selected-work__track>.barbwoo-column-content>:where(.barbwoo-card-row),.barbwoo-selected-work__track>.barbwoo-column-shell>.barbwoo-column-content>:where(.barbwoo-card-row)) :where(.barbwoo-native-column):where(:where(.barbwoo-card-row)>:where(.barbwoo-native-column),:where(.barbwoo-card-row)>.barbwoo-column-content>:where(.barbwoo-native-column),:where(.barbwoo-card-row)>.barbwoo-column-shell>.barbwoo-column-content>:where(.barbwoo-native-column)) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){padding:0;margin-top:0;margin-bottom:0}
 #barber-profiles{--section-font:"Manrope",sans-serif}
 #service-board{--section-font:"Manrope",sans-serif}
-#service-board :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){height:24vw}
+#service-board :where(.barbwoo-native-column) article:where(:where(.barbwoo-native-column)>article,:where(.barbwoo-native-column)>.barbwoo-column-content>article,:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>article){height:auto;min-height:24vw}
 #booking-panel label span{left:1.5vw;top:1.3vw}
 #booking-panel label input{padding:1.5vw 0}
 #our-prices .barbwoo-prices-testimonial__list li{text-transform:uppercase;font-family:"Manrope",sans-serif!important;letter-spacing:0.02em}
@@ -1065,10 +1065,10 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Manrope",sans-serif!
   [data-fidelity]{height:auto!important;min-height:0!important}
   :is(#responsive-sections,[data-fidelity]){padding:48px 20px}
 
-  [data-fidelity][data-fidelity] h2{font-size:30px!important;line-height:1.25!important}
+  [data-fidelity][data-fidelity] h2{font-size:30px!important;line-height:1.2!important}
   [data-fidelity][data-fidelity] h3{font-size:21px!important;line-height:1.3!important}
-  :is(#responsive-sections,[data-fidelity])[data-fidelity][data-fidelity] :is(p,li,address,label,input,select,textarea){font-size:16px!important;line-height:1.6!important}
-  :is(#responsive-sections,[data-fidelity])[data-fidelity][data-fidelity]:not([data-fidelity="1"]):not([data-fidelity="78"]) :is(dt,dd){font-size:16px!important;line-height:1.6!important}
+  :is(#responsive-sections,[data-fidelity])[data-fidelity][data-fidelity] :is(p,li,address,label,input,select,textarea){font-size:16px!important;line-height:1.8!important}
+  :is(#responsive-sections,[data-fidelity])[data-fidelity][data-fidelity]:not([data-fidelity="1"]):not([data-fidelity="78"]) :is(dt,dd){font-size:16px!important;line-height:1.8!important}
   :is(#responsive-sections,[data-fidelity])[data-fidelity][data-fidelity] :where(.barbwoo-native-column) :is(a,button):not(:where(.barbwoo-column-content,.barbwoo-column-shell)):where(:where(.barbwoo-native-column)>:is(a,button):not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-native-column)>.barbwoo-column-content>:is(a,button):not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>:is(a,button):not(:where(.barbwoo-column-content,.barbwoo-column-shell))){font-size:16px!important;line-height:1.4}
   [data-fidelity] .fa-brands{font-size:16px}
   [data-fidelity] p br{display:initial!important}
