@@ -146,7 +146,7 @@
 #hair-styling-feature .repair-styling-copy {padding: 4vw 24px 0;}
 #hair-styling-feature h2 {font-size: clamp(32px,2.7vw,48px); font-weight: 800; text-transform: uppercase;}
 #hair-styling-feature .repair-styling-copy p {margin-top: 24px; font-weight: 600;}
-#hair-styling-feature .repair-styling-copy a {display: inline-block; margin-top: 32px; padding: 10px 30px; border: 2px solid #fff; border-radius: 30px; color: #fff; font-weight: 700; text-transform: uppercase; text-decoration: none;}
+#hair-styling-feature .repair-styling-copy a {display: inline-block; margin-top: 32px; padding: 10px 30px; border: 2px solid #fff; border-radius: 0; color: #fff; font-weight: 700; text-transform: uppercase; text-decoration: none;}
 
 #product-showcase {padding-top: 80px; padding-bottom: 30px; background: #fff; color: #292929;}
 #product-showcase .repair-shop-heading {text-align: center;}
@@ -171,7 +171,7 @@
 #working-hours h2 {font-size: 38px; font-weight: 600; text-transform: uppercase;}
 #working-hours header p {margin-top: 34px; margin-bottom: 50px; font-size: 34px; text-transform: uppercase;}
 #working-hours header a {color: inherit; font-size: inherit; text-decoration: none;}
-#working-hours .repair-hours-card {display: flex; flex-direction: column; justify-content: center; height: 100%; padding: 25px 8px; border: 2px solid #b89d65; border-radius: 7px; background: #242424d9;}
+#working-hours .repair-hours-card {display: flex; flex-direction: column; justify-content: center; height: 100%; padding: 25px 8px; border: 2px solid #b89d65; border-radius: 0; background: #242424d9;}
 #working-hours .repair-hours-card strong {display: block; font-size: 27px; font-weight: 600; text-transform: uppercase;}
 #working-hours .repair-hours-card span {display: block; margin-top: 8px; font-size: 16px;}
 #working-hours .repair-closed {margin-top: 50px; font-size: 30px; text-transform: uppercase;}
@@ -208,7 +208,7 @@
 #selected-work .repair-project-caption .repair-cta {margin-top: 0;}
 
 #our-prices {padding-top: 7vw; padding-bottom: 7vw; background: #eee4cc; color: #090909;}
-#our-prices .repair-quote {display: flex; flex-direction: column; min-height: 400px; padding: 44px; border-radius: 24px; background: #ffac59;}
+#our-prices .repair-quote {display: flex; flex-direction: column; min-height: 400px; padding: 44px; border-radius: 0; background: #ffac59;}
 #our-prices .repair-quote > p {font-size: 18px;}
 #our-prices .repair-testimonial-markers {display: flex; justify-content: center; gap: 12px; margin: 24px 0 38px;}
 #our-prices .repair-testimonial-markers button {width: 44px; height: 24px; background: linear-gradient(transparent 11px,#bd8844 11px,#bd8844 14px,transparent 14px); opacity: .65;}
