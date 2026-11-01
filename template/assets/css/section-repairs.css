@@ -91,7 +91,9 @@
 #appointment-hero .repair-booking-card button {width: 100%; margin-top: auto; padding: 12px; background: #b89d00; color: #fff; text-transform: uppercase;}
 
 #grooming-booking {padding-top: 0; padding-bottom: 60px; background: #000;}
-#grooming-booking .repair-booking-hero {min-height: 43vw; padding-top: 13vw; padding-bottom: 100px; background: linear-gradient(90deg,rgba(0,0,0,.45),rgba(0,0,0,.15)),url('../images/barber-portrait-04.jpg') center 42%/cover; filter: grayscale(1);}
+#style-finder .barbwoo-style-finder__image {position: relative; left: 50%; width: 100vw; max-width: none; transform: translateX(-50%);}
+#grooming-booking .repair-booking-hero {position: relative; isolation: isolate; min-height: 43vw; padding-top: 13vw; padding-bottom: 100px; background: none; filter: grayscale(1);}
+#grooming-booking .repair-booking-hero::before {content: ''; position: absolute; z-index: -1; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background: linear-gradient(90deg,rgba(0,0,0,.45),rgba(0,0,0,.15)),url('../images/barber-portrait-04.jpg') center 42%/cover; pointer-events: none;}
 #grooming-booking .repair-eyebrow {margin-bottom: 18px; color: #fff; font-weight: 700; text-transform: uppercase;}
 #grooming-booking h2 {color: #999; font-size: clamp(32px,3.25vw,62px); font-weight: 800; text-transform: uppercase;}
 #grooming-booking h2 :is(span,b) {display: block; font: inherit;}
