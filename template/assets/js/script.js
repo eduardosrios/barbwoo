@@ -135,6 +135,13 @@ $(function () {
     var added = $button.toggleClass('is-added').hasClass('is-added');
     $button.text(added ? 'Added' : 'Add to Cart').attr('aria-pressed', String(added)).attr('aria-label', added ? 'Remove product from cart' : 'Add product to cart');
   });
+  $('#product-showcase [data-product-direction]').on('click', function () {
+    var $section = $(this).closest('#product-showcase');
+    var $track = $section.find('.repair-product-track');
+    if ($(this).data('product-direction') === 'next') $track.children().first().appendTo($track);
+    else $track.children().last().prependTo($track);
+  });
+
   $('.barbwoo-grooming-booking form').on('submit', function (event) {
     event.preventDefault();
     $(this).find('button[type="submit"]').addClass('is-booked').text('Appointment Requested');
