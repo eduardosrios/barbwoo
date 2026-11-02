@@ -1,12 +1,10 @@
 /* Independent section geometry and typography. */
-@font-face{font-family:"Barbwoo Social Icons";font-style:normal;font-weight:400;font-display:block;src:url("../vendor/fontawesome/webfonts/fa-brands-400.woff2") format("woff2")}
-@font-face{font-family:"Barbwoo Outline Icons";font-style:normal;font-weight:400;font-display:block;src:url("../vendor/fontawesome/webfonts/fa-regular-400.woff2") format("woff2")}
-[data-fidelity] .fa-brands{font-family:"Barbwoo Social Icons"!important;font-weight:400}
+[data-fidelity] .fa-brands{font-family:var(--fa-family-brands)!important;font-weight:400}
 [data-fidelity] .fa-twitter::before{content:"\f099"}
 [data-fidelity] .fa-facebook-f::before{content:"\f39e"}
 [data-fidelity] .fa-linkedin-in::before{content:"\f0e1"}
 [data-fidelity] .fa-whatsapp::before{content:"\f232"}
-[data-fidelity] .fa-regular{font-family:"Barbwoo Outline Icons"!important;font-weight:400}
+[data-fidelity] .fa-regular{font-family:var(--fa-family-classic)!important;font-weight:400}
 [data-fidelity]{container-type:inline-size;box-sizing:border-box}
 [data-fidelity][data-fidelity] :where(div:not(.barbwoo-reference-controls):not(:where(.barbwoo-column-content,.barbwoo-column-shell)),header,article,aside,figure,form,nav):not(.barbwoo-grid-column):not(.barbwoo-grid-row):not(.barbwoo-section-container){margin:0;padding:0}
 [data-fidelity][data-fidelity] :is(h1,h2,h3,h4,p,a,span,li,label,button,time,small,cite,dt,dd,figcaption,strong,b,address){letter-spacing:0.02em}
@@ -1052,7 +1050,7 @@ body #relaxation .barbwoo-relaxation__cards h3{font-family:"Manrope",sans-serif!
 #watch-video h2{position:static;inset:auto}
 #about-services> :where(.container) > :where(.barbwoo-section-row) >div> :where(.barbwoo-card-row) >a{text-decoration:none}
 #hair-stylists nav a{display:grid;place-items:center}
-#hair-stylists nav a::before{font-family:"Barbwoo Social Icons";font-size:max(16px, .8vw);color:#fff}
+#hair-stylists nav a::before{font-family:var(--fa-family-brands);font-size:max(16px, .8vw);color:#fff}
 #hair-stylists nav a[aria-label="Facebook"]::before{content:"\f39e"}
 #hair-stylists nav a[aria-label="Twitter"]::before{content:"\f099"}
 #hair-stylists nav a[aria-label="Google profile"]::before{content:"\f0d5"}
