@@ -54,7 +54,7 @@
   gap: 12px;
   padding: 5px 5px 5px 18px;
   background: #0C0C0C;
-  color: #B89D65;
+  color: #DDD;
   font-size: 16px;
   font-weight: 800;
   text-transform: uppercase;
@@ -66,7 +66,7 @@
   justify-content: center;
   width: 36px;
   height: 36px;
-  background: #B89D65;
+  background: #DDD;
   color: #0C0C0C;
 }
 
@@ -75,20 +75,20 @@
 #appointment-hero .repair-intro {margin-bottom: 54px; color: #FFFFFF;}
 #appointment-hero .repair-intro h2 {font-size: clamp(36px,3.5vw,60px); font-weight: 800; text-transform: uppercase;}
 #appointment-hero .repair-intro p {max-width: 620px; margin-top: 24px;}
-#appointment-hero .repair-learn {display: inline-flex; align-items: center; gap: 24px; margin-top: 26px; padding: 14px 24px; background: #B89D65;color:#111111; text-decoration: none; text-transform: uppercase;}
+#appointment-hero .repair-learn {display: inline-flex; align-items: center; gap: 24px; margin-top: 26px; padding: 14px 24px; background: #DDD;color:#111111; text-decoration: none; text-transform: uppercase;}
 #appointment-hero .repair-photo-card {position: relative; height: 100%; min-height: 480px; overflow: hidden; background: #111111; color: #FFFFFF;}
 #appointment-hero .repair-photo-card > img {width: 100%; height: 100%; object-fit: cover;}
 #appointment-hero .repair-photo-card::after {content: ''; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent,rgba(12,12,12,0.8)); pointer-events: none;}
 #appointment-hero .repair-photo-copy {position: absolute; inset: auto 24px 28px; z-index: 1;}
 #appointment-hero .repair-photo-copy h3 {font-size: 22px; font-weight: 800; text-transform: uppercase;}
 #appointment-hero .repair-photo-copy p {margin: 12px 0;}
-#appointment-hero .repair-photo-copy a {display: inline-block; color: #B89D65; text-decoration: none; text-transform: uppercase;}
+#appointment-hero .repair-photo-copy a {display: inline-block; color: #DDD; text-decoration: none; text-transform: uppercase;}
 #appointment-hero .repair-booking-card {display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 28px; background: #FFFFFF; color: #111111;}
 #appointment-hero .repair-booking-card h3 {font-size: 22px; font-weight: 800;}
 #appointment-hero .repair-booking-card p {margin: 8px 0 12px;}
 #appointment-hero .repair-booking-card label {display: block;}
 #appointment-hero .repair-booking-card input {width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #DDD; background: #FFFFFF; color: #111111;}
-#appointment-hero .repair-booking-card button {width: 100%; margin-top: auto; padding: 12px; background: #B89D65;color:#111111; text-transform: uppercase;}
+#appointment-hero .repair-booking-card button {width: 100%; margin-top: auto; padding: 12px; background: #DDD;color:#111111; text-transform: uppercase;}
 
 #grooming-booking {padding-top: 0; padding-bottom: 60px; background: #0C0C0C;}
 #style-finder .barbwoo-style-finder__image {position: relative; left: 50%; width: 100vw; max-width: none; transform: translateX(-50%);}
@@ -109,29 +109,29 @@
 #grooming-booking .repair-service-form button {width: 100%; min-height: 48px; padding: 10px; border: 1px solid #DDD; color: #FFFFFF; font-weight: 600;}
 #grooming-booking .repair-service-form small {display: block; margin-top: 20px; color: #DDD;}
 
-#manifesto {padding-top: 80px; padding-bottom: 80px; background: #0C0C0C; color: #B89D65;}
+#manifesto {padding-top: 80px; padding-bottom: 80px; background: #0C0C0C; color: #DDD;}
 #manifesto .repair-manifesto-brand {display: flex; flex-direction: column; justify-content: space-between; height: 100%; padding-right: 32px;}
-#manifesto .repair-stat > span {display: block; height: 2px; margin: 0 0 24px; background: linear-gradient(to right,#B89D65 25%,#111111 25%);}
+#manifesto .repair-stat > span {display: block; height: 2px; margin: 0 0 24px; background: linear-gradient(to right,#DDD 25%,#111111 25%);}
 #manifesto .repair-stat strong {display: block; font-size: 54px; font-weight: 800;}
 #manifesto .repair-stat p {font-weight: 700; text-transform: uppercase;}
 #manifesto .repair-wordmark {margin-top: 40px; font-size: clamp(48px,5vw,100px); font-weight: 800;}
 #manifesto .repair-eyebrow {padding-top: 7px; font-weight: 700; text-transform: uppercase;}
 #manifesto h2 {font-size: clamp(34px,3.4vw,60px); font-weight: 800; text-transform: uppercase;}
 #manifesto .repair-manifesto-copy > p {margin: 24px 0; text-transform: uppercase;}
-#manifesto .repair-body .repair-cta {background: #B89D65; color: #0C0C0C;}
+#manifesto .repair-body .repair-cta {background: #DDD; color: #0C0C0C;}
 #manifesto .repair-cta i {border: 1px solid #0C0C0C;}
 
 #relaxation {padding-top: 12vw; padding-bottom: 7vw; background: linear-gradient(#111111 0 35%,#111111 35%); color: #DDD;}
 #relaxation .repair-price-panel {height: 100%; padding: 28px; border: 1px solid #111111;}
 #relaxation .repair-price-panel h3 {font-size: 24px; font-weight: 400;}
-#relaxation .repair-price-panel strong {display: block; margin-top: 10px; color: #B89D65; font-size: 40px; font-weight: 500;}
+#relaxation .repair-price-panel strong {display: block; margin-top: 10px; color: #DDD; font-size: 40px; font-weight: 500;}
 #relaxation .repair-price-panel ul {padding-left: 20px; list-style: disc;}
 #relaxation .repair-relaxation-heading {margin-top: 38px; margin-bottom: 58px;}
 #relaxation .repair-eyebrow {padding-top: 10px; font-weight: 600; text-transform: uppercase;}
 #relaxation h2 {font-size: clamp(32px,3.6vw,64px); font-weight: 400; text-transform: uppercase;}
 #relaxation .repair-feature-card {display: flex; flex-direction: column; height: 100%; min-height: 28vw; padding: 32px; background: #111111;}
 #relaxation .repair-feature-card h3 {min-height: 94px; font-size: clamp(24px,2.1vw,34px); font-weight: 400;}
-#relaxation .repair-feature-card i {display: block; margin: 22px 0 36px; color: #B89D65; font-size: 72px;}
+#relaxation .repair-feature-card i {display: block; margin: 22px 0 36px; color: #DDD; font-size: 72px;}
 #relaxation .repair-feature-card p {margin-top: auto;}
 
 #benefits {padding-top: 55px; padding-bottom: 55px; background: #FFFFFF;}
@@ -140,7 +140,7 @@
 #benefits .repair-benefit h2 {font-size: 18px; font-weight: 800; color: #111111;}
 #benefits .repair-benefit p {margin-top: 12px; color: #111111;}
 
-#hair-styling-feature {padding-top: 5vw; padding-bottom: 4vw; background: linear-gradient(#B89D65 0 81%,#FFFFFF 81%); color: #FFFFFF;}
+#hair-styling-feature {padding-top: 5vw; padding-bottom: 4vw; background: linear-gradient(#DDD 0 81%,#FFFFFF 81%); color: #FFFFFF;}
 #hair-styling-feature .repair-mosaic {display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0; width: 100%; aspect-ratio: 1;}
 #hair-styling-feature .repair-mosaic img {width: 100%; height: 100%; min-height: 0; object-fit: cover; aspect-ratio: 1;}
 #hair-styling-feature .repair-styling-copy {padding: 4vw 24px 0;}
@@ -151,33 +151,33 @@
 #product-showcase {padding-top: 80px; padding-bottom: 30px; background: #FFFFFF; color: #111111;}
 #product-showcase .repair-shop-heading {text-align: center;}
 #product-showcase .repair-shop-heading h2 {font-size: 40px; font-weight: 800; text-transform: uppercase;}
-#product-showcase .repair-shop-heading p {margin-top: 16px; color: #B89D65; text-transform: uppercase;}
+#product-showcase .repair-shop-heading p {margin-top: 16px; color: #DDD; text-transform: uppercase;}
 #product-showcase .repair-scissor-rule {display: flex; align-items: center; justify-content: center; gap: 12px; width: 200px; margin: 16px auto 34px; color: #DDD;}
 #product-showcase .repair-scissor-rule::before,#product-showcase .repair-scissor-rule::after {content: ''; flex: 1; height: 1px; background: #DDD;color:#111111;}
 #product-showcase .repair-product-card {height: 100%; padding: 32px; border: 1px solid #DDD; text-align: center;}
 #product-showcase .repair-product-card img {width: 70%; height: auto; margin-inline: auto; aspect-ratio: .82; object-fit: contain;}
 #product-showcase .repair-product-card h3 {margin-top: 24px; font-size: 24px; font-weight: 800;}
-#product-showcase .repair-product-card p {margin-top: 8px; color: #B89D65; font-weight: 700;}
+#product-showcase .repair-product-card p {margin-top: 8px; color: #DDD; font-weight: 700;}
 #product-showcase .repair-product-card del {color: #DDD;}
 #product-showcase .repair-product-arrow {display: flex; justify-content: center;}
 #product-showcase .repair-product-arrow button {display: flex; align-items: center; justify-content: center; flex: 0 0 56px; width: 56px; height: 56px; border-radius: 50%; background: #FFFFFF; color: #111111; box-shadow: 0 2px 5px #DDD;}
-#product-showcase .repair-product-arrow [data-product-direction="next"] {background: #B89D65;color:#111111;}
+#product-showcase .repair-product-arrow [data-product-direction="next"] {background: #DDD;color:#111111;}
 #product-showcase .repair-product-dots {display: flex; justify-content: center; gap: 8px; margin: 18px 0 55px;}
 #product-showcase .repair-product-dots i {width: 4px; height: 4px; border-radius: 50%; background: #DDD;color:#111111;}
-#product-showcase .repair-product-dots .is-active {background: #B89D65;color:#111111;}
+#product-showcase .repair-product-dots .is-active {background: #DDD;color:#111111;}
 
 #working-hours {padding-top: 0; padding-bottom: 0; background: linear-gradient(#0C0C0C88,#0C0C0C88),url('../images/barber-tools-01.jpg') center/cover; color: #FFFFFF;}
 #working-hours .repair-hours-panel {padding-top: 6vw; padding-bottom: 6vw; text-align: center;}
 #working-hours h2 {font-size: 38px; font-weight: 600; text-transform: uppercase;}
 #working-hours header p {margin-top: 34px; margin-bottom: 50px; font-size: 34px; text-transform: uppercase;}
 #working-hours header a {color: inherit; font-size: inherit; text-decoration: none;}
-#working-hours .repair-hours-card {display: flex; flex-direction: column; justify-content: center; height: 100%; padding: 25px 8px; border: 2px solid #B89D65; border-radius: 0; background: #111111D9;}
+#working-hours .repair-hours-card {display: flex; flex-direction: column; justify-content: center; height: 100%; padding: 25px 8px; border: 2px solid #DDD; border-radius: 0; background: #111111D9;}
 #working-hours .repair-hours-card strong {display: block; font-size: 27px; font-weight: 600; text-transform: uppercase;}
 #working-hours .repair-hours-card span {display: block; margin-top: 8px; font-size: 16px;}
 #working-hours .repair-closed {margin-top: 50px; font-size: 30px; text-transform: uppercase;}
 #working-hours .repair-offer {margin-top: 26px; font-size: 28px; text-transform: uppercase;}
-#working-hours .repair-hours-bar {position: relative; padding: 28px 0; background: #B89D65;color:#111111;}
-#working-hours .repair-hours-bar::before {content: ''; position: absolute; z-index: 0; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background: #B89D65; pointer-events: none;color:#111111;}
+#working-hours .repair-hours-bar {position: relative; padding: 28px 0; background: #DDD;color:#111111;}
+#working-hours .repair-hours-bar::before {content: ''; position: absolute; z-index: 0; inset: 0 auto 0 50%; width: 100vw; transform: translateX(-50%); background: #DDD; pointer-events: none;color:#111111;}
 #working-hours .repair-hours-bar > .row {position: relative;}
 #working-hours .repair-hours-bar p {font-size: 20px; text-transform: uppercase;}
 #working-hours .repair-hours-bar a {display: block; padding: 14px 12px; background: #111111; color: #FFFFFF; font-size: 16px; font-weight: 700; text-transform: uppercase; text-align: center; text-decoration: none;}
@@ -188,16 +188,16 @@
 #open-hours .repair-double-rule {width: 125px; height: 5px; margin: 30px auto; border-top: 1px solid #DDD; border-bottom: 1px solid #DDD;}
 #open-hours .repair-open-heading p {color: #DDD;}
 #open-hours .repair-day-circle {display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1; border: 1px solid #DDD; border-radius: 50%; background: #FFFFFF; text-align: center;}
-#open-hours .repair-day-circle dt {color: #B89D65; font-size: 34px; font-weight: 600; text-transform: uppercase;}
+#open-hours .repair-day-circle dt {color: #DDD; font-size: 34px; font-weight: 600; text-transform: uppercase;}
 #open-hours .repair-day-circle dd {margin-top: 0; color: #111111; font-size: 16px;}
-#open-hours .repair-day-circle.is-closed {border-color: #B89D65; background: #B89D65;color:#111111;}
+#open-hours .repair-day-circle.is-closed {border-color: #DDD; background: #DDD;color:#111111;}
 #open-hours .is-closed dt {color: #FFFFFF;}
 
-#selected-work {padding-top: 90px; padding-bottom: 70px; background: #B89D65; color: #0C0C0C;}
+#selected-work {padding-top: 90px; padding-bottom: 70px; background: #DDD; color: #0C0C0C;}
 #selected-work .repair-eyebrow {padding-top: 5px; text-align: right; font-weight: 700; text-transform: uppercase;}
 #selected-work h2 {font-size: clamp(36px,4.2vw,72px); font-weight: 800; text-transform: uppercase;}
-#selected-work .repair-body .repair-cta {margin-top: 26px; color: #B89D65;}
-#selected-work .repair-cta i {background: #B89D65;color:#111111;}
+#selected-work .repair-body .repair-cta {margin-top: 26px; color: #DDD;}
+#selected-work .repair-cta i {background: #DDD;color:#111111;}
 #selected-work .repair-project-region {margin-top: 70px;}
 #selected-work .repair-project-window {overflow-x: auto; overflow-y: hidden; scrollbar-width: none;}
 #selected-work .repair-project-window::-webkit-scrollbar {display: none;}
@@ -208,10 +208,10 @@
 #selected-work .repair-project-caption .repair-cta {margin-top: 0;}
 
 #our-prices {padding-top: 7vw; padding-bottom: 7vw; background: #DDD; color: #0C0C0C;}
-#our-prices .repair-quote {display: flex; flex-direction: column; min-height: 400px; padding: 44px; border-radius: 0; background: #B89D65;color:#111111;}
+#our-prices .repair-quote {display: flex; flex-direction: column; min-height: 400px; padding: 44px; border-radius: 0; background: #DDD;color:#111111;}
 #our-prices .repair-quote > p {font-size: 18px;}
 #our-prices .repair-testimonial-markers {display: flex; justify-content: center; gap: 12px; margin: 24px 0 38px;}
-#our-prices .repair-testimonial-markers button {width: 44px; height: 24px; background: linear-gradient(transparent 11px,#B89D65 11px,#B89D65 14px,transparent 14px); opacity: .65;}
+#our-prices .repair-testimonial-markers button {width: 44px; height: 24px; background: linear-gradient(transparent 11px,#DDD 11px,#DDD 14px,transparent 14px); opacity: .65;}
 #our-prices .repair-testimonial-markers button.is-active {background: linear-gradient(transparent 11px,#111111 11px,#111111 14px,transparent 14px); opacity: 1;}
 #our-prices .repair-quote footer {display: flex; align-items: center; justify-content: space-between; margin-top: auto;}
 #our-prices .repair-quote footer strong {font-size: 20px; font-weight: 600; font-style: italic;}
@@ -223,7 +223,7 @@
 #our-prices .repair-prices li:last-child {border-bottom: 0;}
 #our-prices .repair-prices li :is(span,b) {font-size: inherit; font-weight: 400;}
 
-#contact-footer {padding-top: 85px; padding-bottom: 70px; background: #B89D65; color: #0C0C0C;}
+#contact-footer {padding-top: 85px; padding-bottom: 70px; background: #DDD; color: #0C0C0C;}
 #contact-footer .repair-contact-form label {display: block;}
 #contact-footer .repair-contact-form input {display: block; width: 100%; min-height: 64px; padding: 0 0 10px; border: 0; border-bottom: 3px solid #0C0C0C; background: transparent; color: #0C0C0C; font-size: 30px!important; font-weight: 800!important; text-transform: uppercase;}
 #contact-footer .repair-contact-form input::placeholder {color: #0C0C0C; opacity: 1;}

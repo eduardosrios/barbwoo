@@ -4,19 +4,19 @@
   color-scheme: light;
   --barbwoo-ink: #111111;
   --barbwoo-paper: #FFFFFF;
-  --barbwoo-accent: #B89D65;
+  --barbwoo-accent: #DDD;
   --barbwoo-muted: #DDD;
   --barbwoo-deep: #0C0C0C;
-  --bs-blue: #B89D65;
-  --bs-indigo: #B89D65;
-  --bs-purple: #B89D65;
-  --bs-pink: #B89D65;
-  --bs-red: #B89D65;
-  --bs-orange: #B89D65;
-  --bs-yellow: #B89D65;
-  --bs-green: #B89D65;
-  --bs-teal: #B89D65;
-  --bs-cyan: #B89D65;
+  --bs-blue: #DDD;
+  --bs-indigo: #DDD;
+  --bs-purple: #DDD;
+  --bs-pink: #DDD;
+  --bs-red: #DDD;
+  --bs-orange: #DDD;
+  --bs-yellow: #DDD;
+  --bs-green: #DDD;
+  --bs-teal: #DDD;
+  --bs-cyan: #DDD;
   --bs-black: #0C0C0C;
   --bs-white: #FFFFFF;
   --bs-gray: #DDD;
@@ -30,20 +30,20 @@
   --bs-gray-700: #111111;
   --bs-gray-800: #111111;
   --bs-gray-900: #0C0C0C;
-  --bs-primary: #B89D65;
+  --bs-primary: #DDD;
   --bs-secondary: #DDD;
-  --bs-success: #B89D65;
-  --bs-info: #B89D65;
-  --bs-warning: #B89D65;
-  --bs-danger: #B89D65;
+  --bs-success: #DDD;
+  --bs-info: #DDD;
+  --bs-warning: #DDD;
+  --bs-danger: #DDD;
   --bs-light: #FFFFFF;
   --bs-dark: #111111;
-  --bs-primary-rgb: 184, 157, 101;
+  --bs-primary-rgb: 221, 221, 221;
   --bs-secondary-rgb: 221,221,221;
-  --bs-success-rgb: 184, 157, 101;
-  --bs-info-rgb: 184, 157, 101;
-  --bs-warning-rgb: 184, 157, 101;
-  --bs-danger-rgb: 184, 157, 101;
+  --bs-success-rgb: 221, 221, 221;
+  --bs-info-rgb: 221, 221, 221;
+  --bs-warning-rgb: 221, 221, 221;
+  --bs-danger-rgb: 221, 221, 221;
   --bs-light-rgb: 255, 255, 255;
   --bs-dark-rgb: 17, 17, 17;
   --bs-white-rgb: 255, 255, 255;
@@ -62,31 +62,31 @@
   --bs-tertiary-color-rgb: 221,221,221;
   --bs-tertiary-bg: #FFFFFF;
   --bs-tertiary-bg-rgb: 255, 255, 255;
-  --bs-link-color: #B89D65;
-  --bs-link-color-rgb: 184, 157, 101;
+  --bs-link-color: #DDD;
+  --bs-link-color-rgb: 221, 221, 221;
   --bs-link-hover-color: #111111;
   --bs-link-hover-color-rgb: 17, 17, 17;
-  --bs-code-color: #B89D65;
+  --bs-code-color: #DDD;
   --bs-highlight-color: #111111;
-  --bs-highlight-bg: #B89D65;
+  --bs-highlight-bg: #DDD;
   --bs-border-color: #DDD;
   --bs-border-color-translucent: rgba(221,221,221, .25);
-  --bs-focus-ring-color: rgba(184, 157, 101, .4);
-  --bs-form-valid-color: #B89D65;
-  --bs-form-valid-border-color: #B89D65;
-  --bs-form-invalid-color: #B89D65;
-  --bs-form-invalid-border-color: #B89D65;
+  --bs-focus-ring-color: rgba(221, 221, 221, .4);
+  --bs-form-valid-color: #DDD;
+  --bs-form-valid-border-color: #DDD;
+  --bs-form-invalid-color: #DDD;
+  --bs-form-invalid-border-color: #DDD;
 }
 
 input,
 select,
 textarea,
 button {
-  accent-color: #B89D65;
+  accent-color: #DDD;
 }
 
 ::selection {
-  background: #B89D65;
+  background: #DDD;
   color: #111111;
 }
 
@@ -103,8 +103,8 @@ button {
 .btn-danger,
 .btn-light {
   --bs-btn-color: #111111;
-  --bs-btn-bg: #B89D65;
-  --bs-btn-border-color: #B89D65;
+  --bs-btn-bg: #DDD;
+  --bs-btn-border-color: #DDD;
   --bs-btn-hover-color: #FFFFFF;
   --bs-btn-hover-bg: #111111;
   --bs-btn-hover-border-color: #111111;
@@ -114,23 +114,23 @@ button {
   --bs-btn-disabled-color: #111111;
   --bs-btn-disabled-bg: #DDD;
   --bs-btn-disabled-border-color: #DDD;
-  --bs-btn-focus-shadow-rgb: 184, 157, 101;
+  --bs-btn-focus-shadow-rgb: 221, 221, 221;
 }
 
 .form-control:focus,
 .form-select:focus,
 .form-check-input:focus {
-  border-color: #B89D65;
-  box-shadow: 0 0 0 .25rem rgba(184, 157, 101, .25);
+  border-color: #DDD;
+  box-shadow: 0 0 0 .25rem rgba(221, 221, 221, .25);
 }
 
 .form-check-input:checked {
-  background-color: #B89D65;
-  border-color: #B89D65;
+  background-color: #DDD;
+  border-color: #DDD;
 }
 
 :focus-visible {
-  outline-color: #B89D65;
+  outline-color: #DDD;
 }
 
 ::placeholder {
@@ -161,7 +161,7 @@ button {
 }
 
 #groom-section-75 .lumiere-hero-section__trending--discount {
-  color: #B89D65;
+  color: #DDD;
 }
 
 #studio-section-187 .transformation-editorial-187__treatments a.is-active {
