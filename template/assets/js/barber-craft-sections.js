@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const serratedCards = [...document.querySelectorAll('#craft-section-136za .body-section-136__metrics article')];
+  const serratedCards = [...document.querySelectorAll(':is(#craft-section-136za, #craft-section-136zb) .body-section-136__metrics article')];
   const sizeSerrations = (card, height) => {
     if (height <= 0) return;
     const count = Math.max(1, Math.round(height / 18));
