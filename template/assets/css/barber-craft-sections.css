@@ -1241,6 +1241,7 @@
 :is(body .body-section-126 .body-section-126__media a):where(.craft-import,.craft-import *)::before{content: none;}
 :is(body .body-section-126 .body-section-126__media a i):where(.craft-import,.craft-import *){width: 48px; height: 48px; margin-left: 0px; background: transparent; color: #111111; border: 1px solid #DDD; border-radius: 0px; transition: background-color 300ms, color 300ms, border-color 300ms, border-radius 300ms !important;}
 :is(body .body-section-126 .body-section-126__media a.is-active i):where(.craft-import,.craft-import *){background: #111111; color: #FFFFFF; border: 1px solid transparent; border-radius: 50px;}
+#craft-section-126 .body-section-126__media a i { border-radius: 0; }
 :is(body .body-section-126 .body-section-126__media a span):where(.craft-import,.craft-import *){padding-left: 0px; overflow-wrap: anywhere; color: #111111; text-transform: capitalize; font-size: 18px !important; transition: color 300ms !important;}
 :is(body .body-section-126 .body-section-126__media a.is-active span):where(.craft-import,.craft-import *){color: #111111;}
 @media (max-width: 575.98px) {
