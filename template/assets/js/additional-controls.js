@@ -21,11 +21,15 @@
     controls.style.left = '0px';
     controls.style.transform = 'none';
 
-    var parentBox = parent.getBoundingClientRect();
+    var parentRect = parent.getBoundingClientRect();
+    var parentBox = { left: parentRect.left + parent.clientLeft, top: parentRect.top + parent.clientTop,
+      width: parent.clientWidth, height: parent.clientHeight };
     var controlBox = controls.getBoundingClientRect();
     var width = controlBox.width;
     var height = controlBox.height;
     var inset = 16;
+    if (parent.classList.contains('studio-import') && window.innerWidth <= 700 &&
+        (parent.dataset.sourceLayout === '225' || parent.dataset.sourceLayout === '127')) inset = 4;
     // Its tablet-height strip has only a shallow clear band above the title.
     if (parent.classList.contains('newsletter-strip-120') &&
         controls.classList.contains('reference-controls--compact') && parentBox.height < 120) inset = 4;
@@ -33,17 +37,30 @@
     var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
     var maxX = Math.max(inset, parentBox.width - width - inset);
     var maxY = Math.max(inset, parentBox.height - height - inset);
-    var protectedSelector = parent.classList.contains('section-repair') || parent.classList.contains('barber-import') || controls.classList.contains('reference-controls--grouped')
+    var protectedSelector = parent.classList.contains('section-repair') || parent.classList.contains('barber-import') || parent.classList.contains('studio-import') || controls.classList.contains('reference-controls--grouped')
       ? 'a, button, input, select, textarea, summary, h1, h2, h3, p, label, .faq-panel-137__answer, .design-process-178__top, .garden-stats-147__metric, .brand-rail-119__logo'
       : 'a, button, input, select, textarea, summary';
     if (parent.id === 'smart-solutions-163') protectedSelector += ', .smart-solutions-163__card > div';
     if (parent.id === 'smart-solutions-163b') protectedSelector += ', .smart-solutions-163b__card > div, .smart-solutions-163b__metrics .template-column__inner';
     if (parent.id === 'eco-transition-2b') protectedSelector += ', .eco-stat';
     if (parent.id === 'innovation-panel-81') protectedSelector += ', .innovation-panel-81__stats article';
-    if (parent.classList.contains('barber-import')) protectedSelector += ', figcaption, .video-circle-straight-label';
+    if (parent.matches('.barber-import,.studio-import')) protectedSelector += ', figcaption, .video-circle-straight-label';
+    if (parent.classList.contains('studio-import')) protectedSelector += ', h4, h5, h6, cite, blockquote, li, small, strong, span, .parent-testimonials__stars, i.fa-solid, i.card-image-mask';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
       .map(function (node) { return { box: node.getBoundingClientRect(), weight: node.matches('a, button, input, select, textarea, summary') ? 1000 : 1 }; });
+    if (parent.classList.contains('studio-import')) {
+      var textWalker = document.createTreeWalker(parent, NodeFilter.SHOW_TEXT);
+      var textNode;
+      while ((textNode = textWalker.nextNode())) {
+        if (!textNode.textContent.trim() || textNode.parentElement.closest('.reference-controls,script,style') || !visible(textNode.parentElement)) continue;
+        var textRange = document.createRange();
+        textRange.selectNodeContents(textNode);
+        Array.prototype.forEach.call(textRange.getClientRects(), function (box) {
+          if (box.width && box.height) actions.push({ box: box, weight: 1 });
+        });
+      }
+    }
     var candidates = [];
 
     function add(x, y) {
@@ -90,7 +107,7 @@
       return collisions === 0;
     });
 
-    if (lowest > 0 && (controls.classList.contains('reference-controls--grouped') || parent.classList.contains('barber-import')) &&
+    if (lowest > 0 && (controls.classList.contains('reference-controls--grouped') || parent.matches('.barber-import,.studio-import')) &&
         !controls.classList.contains('reference-controls--compact') && !compactAttempt) {
       controls.classList.add('reference-controls--compact');
       controls.style.setProperty('--comparison-control-size', '36px');
