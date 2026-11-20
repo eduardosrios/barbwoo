@@ -1330,6 +1330,21 @@
 :is(body .body-section-140__benefits):where(.craft-import,.craft-import *){position: static; display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 24px; width: 100%; padding: 0px; border: 0px;}
 :is(body .body-section-140__benefits li):where(.craft-import,.craft-import *){height: auto; min-height: 100px; gap: 24px; padding: 12px 0px;}
 :is(body .body-section-140__benefits li:nth-child(n+3)):where(.craft-import,.craft-import *){border-bottom: 0px;}
+#craft-section-140 .body-section-140__benefits li:nth-child(-n+2) {
+  position: relative;
+  border-bottom: 0;
+}
+#craft-section-140 .body-section-140__benefits li:nth-child(-n+2)::after {
+  content: "";
+  position: absolute;
+  top: calc(100% - 1px);
+  left: 0;
+  width: 100%;
+  height: var(--separator-depth, 8px);
+  background: #DDD;
+  clip-path: var(--separator-path, polygon(0 0, 50% 100%, 100% 0));
+  pointer-events: none;
+}
 :is(body .body-section-140__benefits img):where(.craft-import,.craft-import *){flex: 0 0 49px; width: 49px;}
 @media (max-width: 1000px) {
 :is(body .body-section-140__copy):where(.craft-import,.craft-import *){position: static; width: 100%;}

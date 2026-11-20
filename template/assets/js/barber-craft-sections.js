@@ -2,6 +2,24 @@
 (() => {
   'use strict';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const triangleSeparators = [...document.querySelectorAll('#craft-section-140 .body-section-140__benefits li:nth-child(-n+2)')];
+  const sizeSeparator = (item, width) => {
+    if (width <= 0) return;
+    const count = Math.max(1, Math.round(width / 10));
+    const points = ['0 0'];
+    for (let tooth = 0; tooth < count; tooth++) {
+      points.push(`${(tooth + .5) / count * 100}% 100%`, `${(tooth + 1) / count * 100}% 0`);
+    }
+    item.style.setProperty('--separator-depth', `${width / count * Math.sqrt(3) / 2}px`);
+    item.style.setProperty('--separator-path', `polygon(${points.join(', ')})`);
+  };
+  triangleSeparators.forEach(item => sizeSeparator(item, item.getBoundingClientRect().width));
+  if (triangleSeparators.length && 'ResizeObserver' in window) {
+    const separatorObserver = new ResizeObserver(entries => entries.forEach(entry => {
+      sizeSeparator(entry.target, entry.borderBoxSize?.[0]?.inlineSize ?? entry.target.getBoundingClientRect().width);
+    }));
+    triangleSeparators.forEach(item => separatorObserver.observe(item, { box: 'border-box' }));
+  }
   const serratedCards = [...document.querySelectorAll(':is(#craft-section-136za, #craft-section-136zb) .body-section-136__metrics article')];
   const sizeSerrations = (card, height) => {
     if (height <= 0) return;
