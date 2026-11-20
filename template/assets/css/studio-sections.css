@@ -2318,6 +2318,7 @@
 .studio-import .reference-control:focus-visible{outline:3px solid #DDD;outline-offset:3px;}
 .studio-import [hidden]{display:none!important;}
 .studio-import .transformation-editorial-187__treatments a:not(.is-active){color:#111111;}
+.studio-import .transformation-editorial-187__treatments[data-active] a:first-child:not(.is-active){background:#DDD;color:#111111;}
 @media (min-width:992px){
  .studio-import .parent-progress__panel.is-open>.parent-progress__open-badge{opacity:1;visibility:visible;transition-delay:0s;}
  .studio-import .parent-progress__panel.is-open>.parent-progress__open-badge::before{transform:rotate(0deg);}

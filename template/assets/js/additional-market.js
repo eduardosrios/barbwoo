@@ -7,11 +7,22 @@
   var previous = root.querySelector('.farm-market-165__arrow--previous');
   var next = root.querySelector('.farm-market-165__arrow--next');
   if (!rail || !previous || !next) return;
+  var locked = false;
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  rail.classList.add('stage-five-rail');
 
   function rotate(forward) {
-    if (rail.children.length < 2) return;
-    if (forward) rail.appendChild(rail.firstElementChild);
-    else rail.insertBefore(rail.lastElementChild, rail.firstElementChild);
+    if (locked || rail.children.length < 2) return;
+    locked = true;
+    rail.classList.add('is-shifting');
+    window.setTimeout(function () {
+      if (forward) rail.appendChild(rail.firstElementChild);
+      else rail.insertBefore(rail.lastElementChild, rail.firstElementChild);
+      window.requestAnimationFrame(function () {
+        rail.classList.remove('is-shifting');
+        locked = false;
+      });
+    }, reducedMotion.matches ? 0 : 170);
   }
 
   previous.addEventListener('click', function () { rotate(false); });

@@ -1700,9 +1700,18 @@
 :is(#section-53b .body-section-53-book-circle > i):where(.barber-import, .barber-import *){display: grid; flex: 0 0 52px; place-items: center; width: 52px; height: 52px; background: #DDD;color:#111111; font-size: 20px; border-radius: 50% !important;}
 :is(#section-53b .body-section-53-book-circle:hover):where(.barber-import, .barber-import *){color: #0C0C0C;}
 :is(#section-53b .body-section-53-book-circle:focus-visible):where(.barber-import, .barber-import *){outline: #0C0C0C solid 3px; outline-offset: 3px;}
-:is(*):where(.barber-import, .barber-import *){animation: auto ease 0s 1 normal none running none !important; transition: none !important; caret-color: transparent !important;}
 
 /* Barbwoo typography and permanent navigation states. */
+@keyframes barbwoo-service-card-in {
+  from { opacity:.7; transform:translateX(8px); }
+  to { opacity:1; transform:translateX(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #section-100 .body-section-100-gallery.is-rotating > *,
+  #section-138 .body-section-138-departments > div.is-rotating > * {
+    animation:barbwoo-service-card-in .24s ease-out both;
+  }
+}
 .barber-import{font-family:Manrope,sans-serif;--bs-font-sans-serif:Manrope,sans-serif;--bs-body-font-family:Manrope,sans-serif;--stage04-blue:#DDD;--stage04-dark:#0C0C0C;--stage04-green:#DDD;}
 .barber-import .reference-control-multi.is-active{background:#DDD!important;border-color:#DDD!important;color:#111111!important;}
 #section-181.barber-import .reference-control-multi.is-active{background:#DDD!important;border-color:#DDD!important;color:#111111!important;}

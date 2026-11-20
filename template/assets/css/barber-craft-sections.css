@@ -1427,6 +1427,10 @@
 }
 
 /* Barbwoo foundations and permanent navigation. */
+@media (prefers-reduced-motion: no-preference) {
+  .craft-import > .craft-section-reveal { opacity:0; transform:translateY(22px); transition:opacity .5s ease-out,transform .5s ease-out; }
+  .craft-import > .craft-section-reveal.is-revealed { opacity:1; transform:translateY(0); }
+}
 .craft-import.body-section-76 .body-section-76__partner-grid b{color:#DDD!important}
 .craft-import.body-section-76 .body-section-76__partner-grid cite{color:#DDD!important}
 .craft-import.body-section-135 .body-section-135__cta h2 span{display:block;color:#DDD}

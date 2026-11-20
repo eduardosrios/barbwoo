@@ -197,6 +197,9 @@ html body main :is(#expert-testimonial-136,#faq-panel-137).agro-import.section-r
 :is(.faq-panel-137__answer):where(.agro-import, .agro-import *){}
 
 :is(.stage-five-rail):where(.agro-import, .agro-import *){transition: opacity 170ms, transform 170ms;}
+@media (prefers-reduced-motion: no-preference) {
+  .agro-import .stage-five-rail.is-shifting { opacity:.62; transform:translateX(-6px) scale(.992); transition:opacity 170ms ease,transform 170ms ease; }
+}
 
 :is(html body main :is(p, a, span, strong, small, b, label, li, blockquote, summary, button, input, select, textarea, option):not(#stage-four-never)):where(.agro-import, .agro-import *){font-family: Manrope, sans-serif;}
 :is(html body main :is(button, input, select, textarea):not(#stage-four-never)):where(.agro-import, .agro-import *){min-height: 48px !important;}

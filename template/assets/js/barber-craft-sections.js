@@ -2,6 +2,19 @@
 (() => {
   'use strict';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  if (!reduced.matches) {
+    const targets = [...document.querySelectorAll('.craft-import > .section-container')];
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, revealObserver) => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-revealed');
+          revealObserver.unobserve(entry.target);
+        });
+      }, { rootMargin: '0px 0px -10%', threshold: .03 });
+      targets.forEach(target => { target.classList.add('craft-section-reveal'); observer.observe(target); });
+    }
+  }
   document.querySelectorAll('.craft-import button[data-button-href]').forEach(button => {
     button.addEventListener('click', () => {
       const target = document.getElementById(button.dataset.buttonHref.slice(1));
@@ -40,18 +53,34 @@
     const links = [...section.querySelectorAll('.body-section-126__media a')];
     const images = [...section.querySelectorAll('.body-section-126__preview')];
     let revision = 0;
+    let current = images.find(image => image.classList.contains('is-current')) || images[0];
+    let fading = Promise.resolve();
     links.forEach((link, index) => {
       const select = async () => {
         const request = ++revision;
-        const next = images.find(image => !image.classList.contains('is-current'));
-        next.src = `assets/images/${previewPhotos[index]}`;
-        await next.decode().catch(() => {});
-        if (request !== revision) return;
         links.forEach((item, i) => { item.classList.toggle('is-active', i === index); if (i === index) item.setAttribute('aria-current', 'true'); else item.removeAttribute('aria-current'); });
-        images.forEach(image => {
-          const active = image === next;
-          image.classList.toggle('is-current', active); image.alt = active ? `${link.textContent.trim()} at Barbwoo` : '';
-          if (active) image.removeAttribute('aria-hidden'); else image.setAttribute('aria-hidden', 'true');
+        const source = new URL(`assets/images/${previewPhotos[index]}`, document.baseURI).href;
+        if (current.src === source) return;
+        const preload = new Image();
+        preload.src = source;
+        try { await preload.decode(); } catch (_) { return; }
+        await fading;
+        if (request !== revision) return;
+        const next = images.find(image => image !== current);
+        next.src = source;
+        try { await next.decode(); } catch (_) { return; }
+        if (request !== revision) return;
+        getComputedStyle(next).opacity;
+        requestAnimationFrame(() => {
+          if (request !== revision) return;
+          images.forEach(image => {
+            const active = image === next;
+            image.classList.toggle('is-current', active);
+            image.alt = active ? `${link.textContent.trim()} at Barbwoo` : '';
+            if (active) image.removeAttribute('aria-hidden'); else image.setAttribute('aria-hidden', 'true');
+          });
+          current = next;
+          fading = Promise.all(next.getAnimations().map(animation => animation.finished.catch(() => {})));
         });
       };
       link.addEventListener('pointerenter', event => { if (event.pointerType !== 'touch') select(); });

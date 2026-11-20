@@ -56,12 +56,21 @@
     });
   }
 
+  function animateCardRotation(rail) {
+    rail.classList.remove('is-rotating');
+    window.requestAnimationFrame(function () {
+      rail.classList.add('is-rotating');
+      window.setTimeout(function () { rail.classList.remove('is-rotating'); }, 240);
+    });
+  }
   var gallery = document.querySelector('#section-100 .body-section-100-gallery');
   if (gallery) {
+    gallery.setAttribute('aria-live', 'polite');
     document.querySelectorAll('#section-100 header button').forEach(function (button, index) {
       button.addEventListener('click', function () {
         if (index) gallery.appendChild(gallery.firstElementChild);
         else gallery.prepend(gallery.lastElementChild);
+        animateCardRotation(gallery);
       });
     });
   }
@@ -85,6 +94,8 @@
   var specialties = document.querySelector('#section-138 .body-section-138-departments');
   if (specialties) {
     var choices = Array.from(specialties.querySelectorAll('a'));
+    var specialtyRail = specialties.querySelector(':scope > div');
+    specialtyRail.setAttribute('aria-live', 'polite');
     choices.forEach(function (choice) {
       choice.addEventListener('click', function (event) {
         event.preventDefault();
@@ -93,13 +104,14 @@
     });
     document.querySelectorAll('#section-138 button[aria-label="Previous services"], #section-138 button[aria-label="Next services"]').forEach(function (button, index) {
       button.addEventListener('click', function () {
-        var active = choices.findIndex(function (choice) { return choice.classList.contains('is-active'); });
-        choices[(active + (index ? 1 : -1) + choices.length) % choices.length].click();
+        if (index) specialtyRail.appendChild(specialtyRail.firstElementChild);
+        else specialtyRail.prepend(specialtyRail.lastElementChild);
+        animateCardRotation(specialtyRail);
       });
     });
   }
 
-  // Reuse the initialized card markup; keep one accessible original per service.
+  // Rebuild neighboring cycles from the existing Barbwoo service cards.
   var section = document.getElementById('section-153');
   var viewport = section && section.querySelector('.body-section-153-viewport');
   var track = viewport && viewport.querySelector('.body-section-153-track');
@@ -110,41 +122,118 @@
     if (seen.has(key)) card.remove();
     else seen.add(key);
   });
-  var cards = Array.from(track.children);
-  var count = 0;
-  function position() {
-    var container = section.querySelector('.section-container');
-    count = Math.max(1, Math.ceil(viewport.clientWidth / (container.clientWidth / 5)));
-    var step = viewport.clientWidth / count;
-    var style = getComputedStyle(cards[0]);
-    var gutter = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
-    track.style.setProperty('--department-card-width', step - gutter + 'px');
-    track.style.setProperty('--department-slot-width', step + 'px');
-    track.style.transform = 'translateX(0px)';
-    cards = Array.from(track.children);
-    cards.forEach(function (card, index) {
-      var visible = index < count;
-      card.inert = !visible;
-      if (visible) card.removeAttribute('aria-hidden');
-      else card.setAttribute('aria-hidden', 'true');
+  track.classList.remove('is-carousel-ready');
+  var originals = Array.from(track.children);
+  var container = section.querySelector('.section-container');
+  var containerRatio = 1 / 5;
+  var initialStep = container.clientWidth * containerRatio;
+  var columnStyle = getComputedStyle(originals[0]);
+  var gutter = parseFloat(columnStyle.paddingLeft) + parseFloat(columnStyle.paddingRight);
+  var cycles = Math.ceil(viewport.clientWidth / (initialStep * originals.length)) + 1;
+  var before = document.createDocumentFragment();
+  var after = document.createDocumentFragment();
+  for (var cycle = 0; cycle < cycles; cycle++) {
+    originals.forEach(function (column) {
+      before.appendChild(column.cloneNode(true));
+      after.appendChild(column.cloneNode(true));
     });
   }
-  section.querySelectorAll('nav button').forEach(function (button, index) {
-    button.addEventListener('click', function () {
-      if (index) track.appendChild(track.firstElementChild);
-      else track.prepend(track.lastElementChild);
-      position();
+  track.prepend(before);
+  track.append(after);
+  track.querySelectorAll('a').forEach(function (card) {
+    var description = card.querySelector('.department-card-description');
+    var collapseTimer;
+    function finishCollapse() {
+      if (card.matches(':hover, :focus-visible')) return;
+      window.clearTimeout(collapseTimer);
+      card.classList.remove('is-description-collapsing');
+    }
+    function collapseDescription() {
+      if (card.matches(':hover, :focus-visible')) return;
+      card.classList.add('is-description-collapsing');
+      window.clearTimeout(collapseTimer);
+      collapseTimer = window.setTimeout(finishCollapse, 350);
+    }
+    function expandDescription() {
+      window.clearTimeout(collapseTimer);
+      card.classList.remove('is-description-collapsing');
+    }
+    card.addEventListener('pointerleave', collapseDescription);
+    card.addEventListener('blur', collapseDescription);
+    card.addEventListener('pointerenter', expandDescription);
+    card.addEventListener('focus', expandDescription);
+    description.addEventListener('transitionend', function (event) {
+      if (event.target === description && event.propertyName === 'max-height') finishCollapse();
     });
+  });
+  var count = 0;
+  var step = 0;
+  var first = 0;
+  var direction = 0;
+  var timer;
+  var lastWidth = 0;
+  viewport.setAttribute('role', 'region');
+  viewport.setAttribute('aria-roledescription', 'carousel');
+  viewport.setAttribute('aria-label', 'Barbwoo grooming services');
+  viewport.tabIndex = 0;
+  track.classList.add('is-carousel-ready');
+  function position() {
+    var offset = (viewport.clientWidth - count * step) / 2;
+    track.style.transform = 'translateX(' + (offset - first * step) + 'px)';
+    Array.from(track.children).forEach(function (column, index) {
+      var visible = index >= first && index < first + count;
+      column.toggleAttribute('inert', !visible);
+      if (visible) column.removeAttribute('aria-hidden');
+      else column.setAttribute('aria-hidden', 'true');
+    });
+  }
+  function settle() {
+    if (!direction) return;
+    window.clearTimeout(timer);
+    track.classList.add('is-resetting');
+    if (direction > 0) { track.appendChild(track.firstElementChild); first--; }
+    else { track.prepend(track.lastElementChild); first++; }
+    direction = 0;
+    position();
+    void track.offsetWidth;
+    track.classList.remove('is-resetting');
+  }
+  function move(nextDirection) {
+    if (direction) return;
+    direction = nextDirection;
+    first += direction;
+    position();
+    timer = window.setTimeout(settle, 700);
+  }
+  function resize() {
+    if (viewport.clientWidth === lastWidth) return;
+    lastWidth = viewport.clientWidth;
+    settle();
+    var columns = Array.from(track.children);
+    var selected = count ? columns[first + Math.floor(count / 2)] : null;
+    count = Math.max(1, Math.ceil(viewport.clientWidth / (container.clientWidth * containerRatio)));
+    step = viewport.clientWidth / count;
+    track.style.setProperty('--department-card-width', step - gutter + 'px');
+    track.style.setProperty('--department-slot-width', step + 'px');
+    first = selected ? columns.indexOf(selected) - Math.floor(count / 2) : cycles * originals.length + 3 - Math.floor(count / 2);
+    track.classList.add('is-resetting');
+    position();
+    void track.offsetWidth;
+    track.classList.remove('is-resetting');
+  }
+  track.addEventListener('transitionend', function (event) {
+    if (event.target === track && event.propertyName === 'transform') settle();
+  });
+  section.querySelectorAll('nav button').forEach(function (button, index) {
+    button.addEventListener('click', function () { move(index === 0 ? -1 : 1); });
   });
   viewport.addEventListener('keydown', function (event) {
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     event.preventDefault();
-    section.querySelectorAll('nav button')[event.key === 'ArrowRight' ? 1 : 0].click();
+    move(event.key === 'ArrowRight' ? 1 : -1);
   });
-  // Start with the first service in the visible card sequence.
-  while (track.firstElementChild.dataset.departmentIndex !== '0') track.appendChild(track.firstElementChild);
-  new ResizeObserver(position).observe(viewport);
-  position();
+  new ResizeObserver(resize).observe(viewport);
+  resize();
 })();
 
 (function () {
