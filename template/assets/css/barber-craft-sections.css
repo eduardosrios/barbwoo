@@ -780,7 +780,7 @@
 :is(.body-section-140__cta text):where(.craft-import,.craft-import *),:is(.body-section-140__cta textpath):where(.craft-import,.craft-import *){fill: #FFFFFF; font-family:Manrope,sans-serif; font-size: 15px; font-weight: 600; letter-spacing: 5px;}
 :is(.body-section-140__cta-arrow):where(.craft-import,.craft-import *){fill: none; stroke: #DDD; stroke-width: 1.5;}
 :is(.body-section-140__media):where(.craft-import,.craft-import *){position: absolute; z-index: 2; top: calc(95 * var(--section-unit)); right: 0px; width: 50vw; height: calc(540 * var(--section-unit));}
-:is(.body-section-140__media-image):where(.craft-import,.craft-import *){position: absolute; inset: 0px; background: url("../images/barber-shop-interior-01.jpg") 75% center / cover no-repeat; pointer-events: none; border-left: 12px solid #DDD;}
+:is(.body-section-140__media-image):where(.craft-import,.craft-import *){position: absolute; inset: 0px; background: url("../images/barber-shop-interior-01.jpg") 75% center / cover no-repeat; pointer-events: none;}
 :is(.body-section-140__media > .body-section-140__cta):where(.craft-import,.craft-import *){position: absolute; top: 50%; right: auto; left: 0px; margin: 0px; transform: translate(-50%, -50%);}
 @media (max-width: 1000px) {
 :is(.body-section-140__media):where(.craft-import,.craft-import *){position: relative; top: auto; right: auto; width: 100%; height: min(65vw, 320px);}
@@ -1292,7 +1292,8 @@
 }
 @media (min-width: 1001px) {
 :is(body main > section.body-section-140.layout-section[data-reference-id="140"] > .section-container > .section-row > .section-column > .section-content):where(.craft-import,.craft-import *){height: calc(540 * var(--section-unit)) !important; min-height: calc(540 * var(--section-unit)) !important;}
-:is(body .body-section-140[data-reference-id="140"] .body-section-140__copy):where(.craft-import,.craft-import *),:is(body .body-section-140[data-reference-id="140"] .body-section-140__media):where(.craft-import,.craft-import *){top: 0px;}
+:is(body .body-section-140[data-reference-id="140"] .body-section-140__copy):where(.craft-import,.craft-import *){top: 50%; transform: translateY(-50%);}
+:is(body .body-section-140[data-reference-id="140"] .body-section-140__media):where(.craft-import,.craft-import *){top: 0px;}
 }
 :is(body .body-section-135__cta):where(.craft-import,.craft-import *){--bs-gutter-x: 1.5rem; --bs-gutter-y: 0; height: auto; min-height: 0px; margin-inline: 0px; padding: 3rem 2.25rem; row-gap: 1.5rem;}
 :is(body .body-section-135__cta > .layout-column:last-child):where(.craft-import,.craft-import *){display: flex; justify-content: flex-end;}
