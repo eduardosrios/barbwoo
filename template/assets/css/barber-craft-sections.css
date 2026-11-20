@@ -1153,28 +1153,30 @@
 }
 #craft-section-136zb .body-section-136__metrics { margin-top: calc(-1 * var(--bs-gutter-y)); }
 #craft-section-136zb .body-section-136__metrics article {
-  height: calc(204 * var(--metric-card-unit));
+  height: auto;
   min-height: 0;
-  padding: calc(10 * var(--metric-card-unit)) calc(36 * var(--metric-card-unit)) calc(10 * var(--metric-card-unit)) calc(130 * var(--metric-card-unit));
   background: #111111 url("../images/barber-portrait-02.jpg") center / cover no-repeat;
 }
 #craft-section-136zb .body-section-136__metrics article::before { background: #FFFFFF; }
 #craft-section-136zb .body-section-136__metrics article > div {
-  height: 100%;
+  width: 184px;
+  max-width: 100%;
+  height: auto;
   min-height: 0;
-  padding: calc(23 * var(--metric-card-unit)) calc(20 * var(--metric-card-unit)) calc(25 * var(--metric-card-unit));
+  flex: 0 0 auto;
   border-left: calc(10 * var(--metric-card-unit)) solid #FFFFFF;
   background: rgba(12, 12, 12, .94);
   color: #FFFFFF;
 }
 #craft-section-136zb .body-section-136__metrics strong {
+  margin: 0;
   color: #FFFFFF;
   font-size: calc(40 * var(--metric-card-unit));
   line-height: 1.3;
   white-space: nowrap;
 }
 #craft-section-136zb .body-section-136__metrics p {
-  margin-top: calc(24 * var(--metric-card-unit));
+  margin: 0;
   font-size: max(16px, calc(16 * var(--metric-card-unit)));
   color: #FFFFFF;
   overflow-wrap: normal;
