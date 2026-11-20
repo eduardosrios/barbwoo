@@ -718,38 +718,36 @@
     '#footer-section-2': { key: 'F2', cropped: 'referencias/references-used/footer/cutted-section/cutted-02.jpg', original: 'referencias/final-references/top 20/top 5/footer/cutted-02.jpg' }
   });
   var copiedSelections = [];
+  var multiSelector = '.barbwoo-reference-controls__multi, .agro-import .reference-controls__button--multi';
+  var numberSelector = '.barbwoo-reference-controls__number, .agro-import .reference-controls__button--number';
+  var multiActive = false;
 
   function localReferenceUrl(relativePath) {
     return encodeURI('http://localhost/templates/barber/' + relativePath);
   }
 
   function copyText(value) {
-    var complete = function () {};
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(value).then(complete).catch(function () {
-        var helper = document.createElement('textarea');
-        helper.value = value;
-        helper.setAttribute('readonly', '');
-        helper.style.position = 'fixed';
-        helper.style.opacity = '0';
-        document.body.appendChild(helper);
-        helper.select();
-        document.execCommand('copy');
-        helper.remove();
-        complete();
-      });
-      return;
+    function fallbackCopy() {
+      var previousFocus = document.activeElement;
+      var fallback = document.createElement('textarea');
+      fallback.value = value;
+      fallback.setAttribute('readonly', '');
+      fallback.style.position = 'fixed';
+      fallback.style.opacity = '0';
+      document.body.appendChild(fallback);
+      fallback.select();
+      var success;
+      try { success = document.execCommand('copy'); }
+      finally {
+        fallback.remove();
+        if (previousFocus && previousFocus.focus) previousFocus.focus({ preventScroll: true });
+      }
+      if (!success) throw new Error('Clipboard copy failed');
     }
-    var fallback = document.createElement('textarea');
-    fallback.value = value;
-    fallback.setAttribute('readonly', '');
-    fallback.style.position = 'fixed';
-    fallback.style.opacity = '0';
-    document.body.appendChild(fallback);
-    fallback.select();
-    document.execCommand('copy');
-    fallback.remove();
-    complete();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(value).catch(fallbackCopy);
+    }
+    return Promise.resolve().then(fallbackCopy);
   }
 
   function numberFeedback($button) {
@@ -786,23 +784,23 @@
       mountControls(selector, asset.key, asset);
     });
 
-    $(document).on('click', '.barbwoo-reference-controls__multi', function () {
-      var active = !$('.barbwoo-reference-controls__multi').first().hasClass('is-active');
-      copiedSelections = active ? copiedSelections : [];
-      $('.barbwoo-reference-controls__multi').toggleClass('is-active', active).attr('aria-pressed', String(active));
+    $(document).on('click', multiSelector, function () {
+      multiActive = !multiActive;
+      if (!multiActive) copiedSelections = [];
+      $(multiSelector).toggleClass('is-active', multiActive).toggleClass('is-enabled', multiActive).attr('aria-pressed', String(multiActive));
     });
 
-    $(document).on('click', '.barbwoo-reference-controls__number', function () {
+    $(document).on('click', numberSelector, function () {
       var $button = $(this);
       var key = String($button.data('reference-key'));
-      var multiActive = $('.barbwoo-reference-controls__multi').first().hasClass('is-active');
+      var value = key;
       if (multiActive) {
         if (copiedSelections.indexOf(key) === -1) copiedSelections.push(key);
-        copyText(copiedSelections.join(','));
-      } else {
-        copyText(key);
+        value = copiedSelections.join(',');
       }
-      numberFeedback($button);
+      copyText(value).then(function () { numberFeedback($button); }).catch(function () {
+        $button.attr('aria-label', 'Copy failed for section ' + key);
+      });
     });
   });
 })(jQuery);
