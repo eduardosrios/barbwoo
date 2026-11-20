@@ -216,7 +216,7 @@ $(function () {
   var genericTextScales = [16, 18, 20, 24, 28];
   $('body').find('p,a,span,li,label,button,input,select,textarea,time,small,cite,dt,dd,figcaption,strong,b,address').each(function () {
     var $element = $(this);
-    if ($element.closest('[data-complete-section],[data-fidelity],.agro-import,.barber-import,.studio-import,.groom-import').length || !$element.text().trim() || $element.closest('h1,h2,h3,h4,h5,h6').length || $element.is('.fa,.fa-solid,.fa-regular,.fa-brands')) return;
+    if ($element.closest('[data-complete-section],[data-fidelity],.agro-import,.barber-import,.studio-import,.groom-import,.craft-import').length || !$element.text().trim() || $element.closest('h1,h2,h3,h4,h5,h6').length || $element.is('.fa,.fa-solid,.fa-regular,.fa-brands')) return;
     var currentSize = parseFloat(window.getComputedStyle(this).fontSize);
     if (!Number.isFinite(currentSize) || currentSize > 28) return;
     var normalizedSize = genericTextScales.reduce(function (closest, candidate) {
@@ -233,7 +233,7 @@ $(function () {
   });
 
   $('a[href],button').each(function () {
-    if ($(this).closest('.agro-import,.barber-import,.studio-import,.groom-import').length) return;
+    if ($(this).closest('.agro-import,.barber-import,.studio-import,.groom-import,.craft-import').length) return;
     var box = this.getBoundingClientRect();
     if (box.width > 0 && box.height > 0 && (box.width < 48 || box.height < 48)) $(this).addClass('barbwoo-hit-target');
   });

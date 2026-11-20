@@ -76,10 +76,10 @@ body {
 body * { letter-spacing: 0.02em; }
 
 /* Shared text rhythm overrides section typography and font shorthands. */
-body, body :where(*:not(i, svg, svg *, .groom-import, .groom-import *)) { line-height: 1.8 !important; }
-body :where(h1, h1 *):not(:where(.groom-import *)) { line-height: 1.1 !important; }
-body :where(h2, h2 *):not(:where(.groom-import *)) { line-height: 1.2 !important; }
-body :where(h3, h3 *):not(:where(.groom-import *)) { line-height: 1.3 !important; }
+body, body :where(*:not(i, svg, svg *, .groom-import, .groom-import *, .craft-import, .craft-import *)) { line-height: 1.8 !important; }
+body :where(h1, h1 *):not(:where(.groom-import *,.craft-import *)) { line-height: 1.1 !important; }
+body :where(h2, h2 *):not(:where(.groom-import *,.craft-import *)) { line-height: 1.2 !important; }
+body :where(h3, h3 *):not(:where(.groom-import *,.craft-import *)) { line-height: 1.3 !important; }
 
 .hero-section {
   position: relative;
@@ -1695,7 +1695,7 @@ html,body{overflow-x:hidden}
 body{font-family:"Manrope",sans-serif;color:var(--barbwoo-ink);line-height:1.5}
 body :where(.barbwoo-native-column) :where(*:not(:where(.barbwoo-column-content,.barbwoo-column-shell))):not(.fa):not(.fa-solid):not(.fa-regular):not(.fa-brands):where(:where(.barbwoo-native-column)>:where(*:not(:where(.barbwoo-column-content,.barbwoo-column-shell))):not(.fa):not(.fa-solid):not(.fa-regular):not(.fa-brands),:where(.barbwoo-native-column)>.barbwoo-column-content>:where(*:not(:where(.barbwoo-column-content,.barbwoo-column-shell))):not(.fa):not(.fa-solid):not(.fa-regular):not(.fa-brands),:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>:where(*:not(:where(.barbwoo-column-content,.barbwoo-column-shell))):not(.fa):not(.fa-solid):not(.fa-regular):not(.fa-brands)){font-family:"Manrope",sans-serif!important}
 body :where(.barbwoo-native-column) :where(p,a,span,li,label,button,input,select,textarea,time,small,cite,dt,dd,figcaption,strong,b):not(:where(.barbwoo-column-content,.barbwoo-column-shell)):where(:where(.barbwoo-native-column)>:where(p,a,span,li,label,button,input,select,textarea,time,small,cite,dt,dd,figcaption,strong,b):not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-native-column)>.barbwoo-column-content>:where(p,a,span,li,label,button,input,select,textarea,time,small,cite,dt,dd,figcaption,strong,b):not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-native-column)>.barbwoo-column-shell>.barbwoo-column-content>:where(p,a,span,li,label,button,input,select,textarea,time,small,cite,dt,dd,figcaption,strong,b):not(:where(.barbwoo-column-content,.barbwoo-column-shell))){font-size:1rem}
-body :where(input,select,textarea):not(:where(.groom-import *)){min-height:48px;border-radius:0;font:500 1rem/1.5 "Manrope",sans-serif!important;line-height:1.8!important}
+body :where(input,select,textarea):not(:where(.groom-import *,.craft-import *)){min-height:48px;border-radius:0;font:500 1rem/1.5 "Manrope",sans-serif!important;line-height:1.8!important}
 body :where(select){appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 19px) 52%,calc(100% - 13px) 52%;background-repeat:no-repeat;background-size:6px 6px,6px 6px;padding-right:42px}
 body :where(input:focus,select:focus,textarea:focus){outline:3px solid var(--barbwoo-gold);outline-offset:2px}
 body select{background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%)!important;background-position:calc(100% - 19px) 52%,calc(100% - 13px) 52%!important;background-repeat:no-repeat!important;background-size:6px 6px,6px 6px!important;padding-right:42px!important}
