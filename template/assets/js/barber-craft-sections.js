@@ -23,12 +23,13 @@
   const serratedCards = [...document.querySelectorAll(':is(#craft-section-136za, #craft-section-136zb) .body-section-136__metrics article')];
   const sizeSerrations = (card, height) => {
     if (height <= 0) return;
-    const count = Math.max(1, Math.round(height / 18));
+    const depthCount = Math.max(1, Math.round(height / 18));
+    const count = Math.max(1, Math.round(height / 23));
     const points = ['0 0'];
     for (let tooth = 0; tooth < count; tooth++) {
       points.push(`100% ${(tooth + .5) / count * 100}%`, `0 ${(tooth + 1) / count * 100}%`);
     }
-    card.style.setProperty('--serration-width', `${height / count * Math.sqrt(3) / 2}px`);
+    card.style.setProperty('--serration-width', `${height / depthCount * Math.sqrt(3) / 2}px`);
     card.style.setProperty('--serration-path', `polygon(${points.join(', ')})`);
   };
   serratedCards.forEach(card => sizeSerrations(card, card.getBoundingClientRect().height));
