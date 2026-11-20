@@ -240,7 +240,7 @@
         Object.assign(flight.style, {
           position: 'fixed', left: `${from.left}px`, top: `${from.top}px`,
           width: `${from.width}px`, height: `${from.height}px`, margin: '0',
-          zIndex: '10000', pointerEvents: 'none', border: '0', background: '#171c1a'
+          zIndex: '10000', pointerEvents: 'none', border: '0', background: '#111111'
         });
         matchFlightTypography(flight, left.querySelector('.editorial-testimonial-195__identity'));
         document.body.append(flight);
@@ -282,7 +282,7 @@
     Object.assign(hold.style, {
       position: 'fixed', left: `${rect.left}px`, top: `${rect.top}px`,
       width: `${rect.width}px`, height: `${rect.height}px`, margin: '0',
-      zIndex: '10000', pointerEvents: 'none', border: '0', background: '#171c1a'
+      zIndex: '10000', pointerEvents: 'none', border: '0', background: '#111111'
     });
     matchFlightTypography(hold, node);
     document.body.append(hold);

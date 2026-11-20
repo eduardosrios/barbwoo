@@ -1,0 +1,255 @@
+/* Barbwoo's shared palette, including framework and browser controls. */
+:root,
+[data-bs-theme="dark"] {
+  color-scheme: light;
+  --barbwoo-ink: #111111;
+  --barbwoo-paper: #FFFFFF;
+  --barbwoo-accent: #B89D65;
+  --barbwoo-muted: #AAAAAA;
+  --barbwoo-deep: #0C0C0C;
+  --bs-blue: #B89D65;
+  --bs-indigo: #B89D65;
+  --bs-purple: #B89D65;
+  --bs-pink: #B89D65;
+  --bs-red: #B89D65;
+  --bs-orange: #B89D65;
+  --bs-yellow: #B89D65;
+  --bs-green: #B89D65;
+  --bs-teal: #B89D65;
+  --bs-cyan: #B89D65;
+  --bs-black: #0C0C0C;
+  --bs-white: #FFFFFF;
+  --bs-gray: #AAAAAA;
+  --bs-gray-dark: #111111;
+  --bs-gray-100: #FFFFFF;
+  --bs-gray-200: #FFFFFF;
+  --bs-gray-300: #AAAAAA;
+  --bs-gray-400: #AAAAAA;
+  --bs-gray-500: #AAAAAA;
+  --bs-gray-600: #111111;
+  --bs-gray-700: #111111;
+  --bs-gray-800: #111111;
+  --bs-gray-900: #0C0C0C;
+  --bs-primary: #B89D65;
+  --bs-secondary: #AAAAAA;
+  --bs-success: #B89D65;
+  --bs-info: #B89D65;
+  --bs-warning: #B89D65;
+  --bs-danger: #B89D65;
+  --bs-light: #FFFFFF;
+  --bs-dark: #111111;
+  --bs-primary-rgb: 184, 157, 101;
+  --bs-secondary-rgb: 170, 170, 170;
+  --bs-success-rgb: 184, 157, 101;
+  --bs-info-rgb: 184, 157, 101;
+  --bs-warning-rgb: 184, 157, 101;
+  --bs-danger-rgb: 184, 157, 101;
+  --bs-light-rgb: 255, 255, 255;
+  --bs-dark-rgb: 17, 17, 17;
+  --bs-white-rgb: 255, 255, 255;
+  --bs-black-rgb: 12, 12, 12;
+  --bs-body-color: #111111;
+  --bs-body-color-rgb: 17, 17, 17;
+  --bs-body-bg: #FFFFFF;
+  --bs-body-bg-rgb: 255, 255, 255;
+  --bs-emphasis-color: #111111;
+  --bs-emphasis-color-rgb: 17, 17, 17;
+  --bs-secondary-color: #AAAAAA;
+  --bs-secondary-color-rgb: 170, 170, 170;
+  --bs-secondary-bg: #FFFFFF;
+  --bs-secondary-bg-rgb: 255, 255, 255;
+  --bs-tertiary-color: #AAAAAA;
+  --bs-tertiary-color-rgb: 170, 170, 170;
+  --bs-tertiary-bg: #FFFFFF;
+  --bs-tertiary-bg-rgb: 255, 255, 255;
+  --bs-link-color: #B89D65;
+  --bs-link-color-rgb: 184, 157, 101;
+  --bs-link-hover-color: #111111;
+  --bs-link-hover-color-rgb: 17, 17, 17;
+  --bs-code-color: #B89D65;
+  --bs-highlight-color: #111111;
+  --bs-highlight-bg: #B89D65;
+  --bs-border-color: #AAAAAA;
+  --bs-border-color-translucent: rgba(170, 170, 170, .25);
+  --bs-focus-ring-color: rgba(184, 157, 101, .4);
+  --bs-form-valid-color: #B89D65;
+  --bs-form-valid-border-color: #B89D65;
+  --bs-form-invalid-color: #B89D65;
+  --bs-form-invalid-border-color: #B89D65;
+}
+
+input,
+select,
+textarea,
+button {
+  accent-color: #B89D65;
+}
+
+::selection {
+  background: #B89D65;
+  color: #111111;
+}
+
+/* Keep accent details visible against the opening panel. */
+.hero-section {
+  background-color: #111111;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-success,
+.btn-info,
+.btn-warning,
+.btn-danger,
+.btn-light {
+  --bs-btn-color: #111111;
+  --bs-btn-bg: #B89D65;
+  --bs-btn-border-color: #B89D65;
+  --bs-btn-hover-color: #FFFFFF;
+  --bs-btn-hover-bg: #111111;
+  --bs-btn-hover-border-color: #111111;
+  --bs-btn-active-color: #FFFFFF;
+  --bs-btn-active-bg: #0C0C0C;
+  --bs-btn-active-border-color: #0C0C0C;
+  --bs-btn-disabled-color: #111111;
+  --bs-btn-disabled-bg: #AAAAAA;
+  --bs-btn-disabled-border-color: #AAAAAA;
+  --bs-btn-focus-shadow-rgb: 184, 157, 101;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: #B89D65;
+  box-shadow: 0 0 0 .25rem rgba(184, 157, 101, .25);
+}
+
+.form-check-input:checked {
+  background-color: #B89D65;
+  border-color: #B89D65;
+}
+
+:focus-visible {
+  outline-color: #B89D65;
+}
+
+::placeholder {
+  color: #AAAAAA;
+}
+
+/* Contrast for components whose previous tones shared the same palette slot. */
+.hero-section .barbwoo-logo-lockup,
+.hero-section .barbwoo-logo-lockup span,
+#style-finder-title,
+#studio-section-187 .transformation-editorial-187__treatments a.is-active {
+  color: #FFFFFF;
+}
+
+#studio-milestones {
+  background-color: #111111;
+  color: #FFFFFF;
+}
+
+#about-services p,
+#groom-section-178 :is(b, a, p) {
+  color: #AAAAAA !important;
+}
+
+#smart-solutions-163b .smart-solutions-163b__cta--shop,
+#farm-market-165-title {
+  color: #111111;
+}
+
+#groom-section-75 .lumiere-hero-section__trending--discount {
+  color: #B89D65;
+}
+
+#studio-section-187 .transformation-editorial-187__treatments a.is-active {
+  color: #FFFFFF !important;
+}
+
+#section-158,
+#section-208 :is(.body-section-208-info, .p-4),
+#studio-section-220,
+#studio-section-154 .family-trust-panel {
+  background-color: #111111 !important;
+  color: #FFFFFF;
+}
+
+#studio-section-39 .bootstrap-column:first-child > .column-content > article,
+#studio-section-89c :is(.program-overview__junior, .program-overview__senior) {
+  background-color: #111111 !important;
+}
+
+.studio-import .site-button__text {
+  color: inherit;
+}
+
+#studio-section-89c .program-overview__toddler,
+#studio-section-178b .consultation-circle span {
+  color: #111111;
+}
+
+svg {
+  fill: currentColor;
+}
+
+#team-carousel p,
+#pricing-deals p,
+#open-hours dt,
+#section-138 small,
+#studio-section-170 :is(.recent-update__day, .recent-update__month, .recent-update__year),
+#studio-section-100 :is(.quiz-promo__experience strong, .quiz-promo__experience-caption),
+#craft-section-123 .template-action--39,
+#craft-section-158 .body-section-158__button--outline {
+  color: #111111;
+}
+
+#premium-range article > span,
+#premium-range .barbwoo-premium-range__partners span,
+#plan-gallery p {
+  color: #AAAAAA !important;
+}
+
+#section-208 :is(h5, p, li, li span, li b) {
+  color: #FFFFFF !important;
+}
+
+#studio-section-100 h2 {
+  color: #FFFFFF;
+}
+
+#studio-section-100 p {
+  color: #AAAAAA;
+}
+
+#studio-section-225 {
+  background-color: #111111 !important;
+}
+
+#studio-section-192 i.card-image-mask::before {
+  background-color: #111111;
+}
+
+#studio-section-139c .montessori-wave__card,
+#studio-section-139c .montessori-wave__card :is(p, span, strong) {
+  color: #111111 !important;
+}
+
+#studio-section-100 .quiz-promo__experience :is(strong, span) {
+  color: #FFFFFF;
+}
+
+#studio-section-91 .daily-learning__creative h3,
+#studio-section-39 .bootstrap-column:nth-child(2) > .column-content > article :is(h2, a),
+#studio-section-87b .section-pretitle,
+#studio-section-107c .section-pretitle,
+#studio-section-81 .parent-testimonials__stars {
+  color: #111111;
+}
+
+#studio-section-74 i.card-image-mask::before,
+#studio-section-176 i.card-image-mask::before,
+#studio-section-176b i.card-image-mask::before {
+  background-color: #111111;
+}

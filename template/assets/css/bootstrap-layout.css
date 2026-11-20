@@ -15,8 +15,8 @@
 .barbwoo-working-hours__bar.row{align-items:center;justify-content:space-between}
 
 #working-hours .barbwoo-working-hours__panel,#working-hours .barbwoo-working-hours__bar,#dark-salon .barbwoo-section-row>header,#grooming-booking .barbwoo-grooming-booking__hero,.footer-section-2__top{position:relative;isolation:isolate;background:none}#working-hours .barbwoo-working-hours__panel::before,#working-hours .barbwoo-working-hours__bar::before,#dark-salon .barbwoo-section-row header:where(.barbwoo-section-row>header,.barbwoo-section-row>.barbwoo-column-content>header,.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>header)::before,#grooming-booking .barbwoo-grooming-booking__hero::before,.footer-section-2__top::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);pointer-events:none}
-#working-hours .barbwoo-working-hours__panel::before{background:linear-gradient(#08080d66,#08080d66),url('../images/barber-tools-01.jpg') center/cover}
-#working-hours .barbwoo-working-hours__bar::before{background:#ba935a}#dark-salon .barbwoo-section-row header:where(.barbwoo-section-row>header,.barbwoo-section-row>.barbwoo-column-content>header,.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>header)::before{background:linear-gradient(#0008,#0008),url('../images/barber-portrait-01.jpg') center/cover}
+#working-hours .barbwoo-working-hours__panel::before{background:linear-gradient(#0C0C0C66,#0C0C0C66),url('../images/barber-tools-01.jpg') center/cover}
+#working-hours .barbwoo-working-hours__bar::before{background:#B89D65;color:#111111;}#dark-salon .barbwoo-section-row header:where(.barbwoo-section-row>header,.barbwoo-section-row>.barbwoo-column-content>header,.barbwoo-section-row>.barbwoo-column-shell>.barbwoo-column-content>header)::before{background:linear-gradient(#0C0C0C88,#0C0C0C88),url('../images/barber-portrait-01.jpg') center/cover}
 
 #appointment-hero .barbwoo-section-row>div{position:relative;inset:auto;margin-top:50px;margin-bottom:60px}
 #appointment-hero .barbwoo-section-row>header{margin-top:0;margin-bottom:0}
@@ -24,13 +24,13 @@
 #best-salon-gallery .barbwoo-best-salon-gallery__images{position:relative;inset:auto;height:auto;margin-top:200px;margin-bottom:80px}
 
 
-#grooming-booking .barbwoo-grooming-booking__hero::before{background:linear-gradient(#0004,#000a),url('../images/barber-portrait-04.jpg') center/cover}
+#grooming-booking .barbwoo-grooming-booking__hero::before{background:linear-gradient(#0C0C0C44,#0C0C0CAA),url('../images/barber-portrait-04.jpg') center/cover}
 #grooming-booking form{position:relative;inset:auto;margin-top:-220px;margin-bottom:40px;height:auto;padding-bottom:40px}
 
 
 .barbwoo-footer-source__wordmark{font-size:clamp(40px,8vw,116px)!important;left:0;transform:none}
 .barbwoo-footer-source__brand{transform:none;padding-top:64px}
-.footer-section-2__top::before{background:#b89d65}
+.footer-section-2__top::before{background:#B89D65;color:#111111;}
 .footer-section-2__top :where(.barbwoo-card-row):where(.footer-section-2__top>:where(.barbwoo-card-row),.footer-section-2__top>.barbwoo-column-content>:where(.barbwoo-card-row),.footer-section-2__top>.barbwoo-column-shell>.barbwoo-column-content>:where(.barbwoo-card-row)) div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)):where(:where(.barbwoo-card-row)>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-card-row)>.barbwoo-column-content>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell)),:where(.barbwoo-card-row)>.barbwoo-column-shell>.barbwoo-column-content>div:not(:where(.barbwoo-column-content,.barbwoo-column-shell))){padding-left:0;padding-right:10%}
 
 .footer-section-2__bottom{align-items:center;justify-content:space-between}
@@ -69,7 +69,7 @@
 :where(.barbwoo-column-shell):has(>:where(.barbwoo-column-content)>:is(#explore-shop .barbwoo-explore-shop__spark)){width:auto}
 .barbwoo-partner-ribbon .barbwoo-section-row{height:100%}
 #watch-video .barbwoo-video-showcase__stage{isolation:isolate;background:none;height:42.82vw}
-#watch-video .barbwoo-video-showcase__stage::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:linear-gradient(#0005,#0005),url('../images/barber-portrait-02.jpg') center/cover;pointer-events:none}
+#watch-video .barbwoo-video-showcase__stage::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:linear-gradient(#0C0C0C55,#0C0C0C55),url('../images/barber-portrait-02.jpg') center/cover;pointer-events:none}
 #watch-video .barbwoo-video-showcase__stage{overflow:visible}
 .barbwoo-partner-ribbon .barbwoo-section-row{min-height:148px;align-items:center}
 #relaxation .complete-overlap-plans strong{display:block}
