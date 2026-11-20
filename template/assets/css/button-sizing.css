@@ -1,0 +1,85 @@
+/* Important layer overrides imported sizing without changing button treatments. */
+@layer button-sizing {
+  :is(
+    button,
+    input[type="button"],
+    input[type="submit"],
+    input[type="reset"],
+    [role="button"],
+    a[class*="button"],
+    a[class*="btn"],
+    a[class*="cta"],
+    a.barbwoo-hit-target:not([href^="mailto:"]):not([href^="tel:"]),
+    a.repair-learn,
+    #team-carousel a[href="#appointment-form"],
+    #pricing-deals a[href="#pricing-deals"],
+    #working-hours a[href="#appointment-form"],
+    .diniz-profile__cta a,
+    a[href="#groom-section-101"],
+    .reference-controls a,
+    .barbwoo-reference-controls a
+  ) {
+    min-height: 60px !important;
+  }
+
+  button,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    min-width: 60px !important;
+  }
+
+  #section-159 button.body-section-159-pill,
+  #groom-section-137 button[aria-pressed]:not(.reference-control) {
+    min-height: 78px !important;
+  }
+
+  #studio-section-222 a.btn {
+    min-height: 72px !important;
+  }
+
+  :is(.reference-controls, .barbwoo-reference-controls) {
+    width: max-content !important;
+    height: auto !important;
+    grid-template-columns: repeat(var(--reference-control-columns, 2), 60px) !important;
+    grid-template-rows: none !important;
+    grid-auto-rows: minmax(60px, auto) !important;
+  }
+
+  :is(.reference-controls, .barbwoo-reference-controls) :is(a, button, .reference-control--group, .reference-controls__group, .barbwoo-reference-controls__group) {
+    width: 60px !important;
+    min-width: 60px !important;
+    height: 60px !important;
+    min-height: 60px !important;
+  }
+
+  :is(#smart-solutions-163b, #expert-testimonial-136, #story-ribbon-143, #faq-panel-137, #farm-solutions-149, #groom-section-217, #craft-section-26a, #craft-section-135, #craft-section-142, #craft-section-151, #craft-section-153, #craft-section-158, #craft-section-159, #craft-section-161) {
+    --reference-control-columns: 3;
+  }
+
+  #groom-section-202b {
+    --reference-control-columns: 4;
+  }
+
+  :is(#farm-market-165, #section-165, #studio-section-100, #studio-section-232, #groom-section-91, #groom-section-158, #craft-section-53, #craft-section-157, #craft-section-136, #craft-section-152) {
+    --reference-control-columns: 5;
+  }
+
+  #craft-section-151 .body-section-151__input--price {
+    height: auto !important;
+    min-height: 84px !important;
+  }
+
+  #craft-section-151 .body-section-151__price-steps {
+    flex: 0 0 120px !important;
+    flex-direction: row !important;
+  }
+
+  #craft-section-151 .body-section-151__input input[type="number"] {
+    padding-right: calc(120px + 3rem) !important;
+  }
+
+  #craft-section-138 .body-section-138__cards article {
+    padding-bottom: 112px !important;
+  }
+}

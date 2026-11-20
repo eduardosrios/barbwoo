@@ -14,6 +14,7 @@
   function place(controls, compactAttempt) {
     var parent = controls.parentElement;
     if (!parent || !visible(parent)) return;
+    if (controls.dataset.controlPlacement === 'flow') return;
 
     controls.style.top = '0px';
     controls.style.right = 'auto';
@@ -110,21 +111,31 @@
     if (lowest > 0 && (controls.classList.contains('reference-controls--grouped') || parent.matches('.barber-import,.studio-import,.groom-import,.craft-import')) &&
         !controls.classList.contains('reference-controls--compact') && !compactAttempt) {
       controls.classList.add('reference-controls--compact');
-      controls.style.setProperty('--comparison-control-size', '36px');
-      controls.style.setProperty('grid-template-columns', 'repeat(5,36px)', 'important');
-      controls.style.setProperty('grid-template-rows', '36px', 'important');
+      controls.style.setProperty('--comparison-control-size', '60px');
+      controls.style.setProperty('grid-template-columns', 'repeat(5,60px)', 'important');
+      controls.style.setProperty('grid-template-rows', '60px', 'important');
       Array.prototype.forEach.call(controls.children, function (button) {
-        ['width', 'height', 'min-width', 'min-height'].forEach(function (property) { button.style.setProperty(property, '36px', 'important'); });
+        ['width', 'height', 'min-width', 'min-height'].forEach(function (property) { button.style.setProperty(property, '60px', 'important'); });
       });
       return place(controls, true);
     }
 
     if (lowest >= 1000 && controls.classList.contains('reference-controls--compact') && compactAttempt !== 2) {
-      // A narrow gap between links can fit the small two-row arrangement.
+      // A two-row arrangement keeps the minimum button size in narrower gaps.
       controls.classList.remove('reference-controls--compact');
-      controls.style.setProperty('grid-template-columns', 'repeat(3,36px)', 'important');
-      controls.style.setProperty('grid-template-rows', 'repeat(2,36px)', 'important');
+      controls.style.setProperty('grid-template-columns', 'repeat(3,60px)', 'important');
+      controls.style.setProperty('grid-template-rows', 'repeat(2,60px)', 'important');
       return place(controls, 2);
+    }
+
+    if (lowest > 0) {
+      // Larger buttons need their own row when no clear overlay position fits.
+      controls.style.setProperty('position', 'relative', 'important');
+      ['top', 'right', 'bottom', 'left'].forEach(function (property) { controls.style.setProperty(property, 'auto', 'important'); });
+      controls.style.setProperty('margin', '24px 16px 16px auto', 'important');
+      controls.style.setProperty('grid-column', '1 / -1', 'important');
+      controls.dataset.controlPlacement = 'flow';
+      return;
     }
 
     controls.style.top = Math.round(best.top - parentBox.top) + 'px';
