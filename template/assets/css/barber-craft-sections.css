@@ -1132,6 +1132,16 @@
 :is(body main > section.layout-section:is(.body-section-136, .body-section-137) > .section-container > .section-row > .section-column > .section-content):where(.craft-import,.craft-import *){height: auto !important; padding-inline: 0px !important; padding-bottom: 3rem !important;}
 :is(body .body-section-136__metrics article):where(.craft-import,.craft-import *){height: auto; min-height: calc(111 * var(--section-unit));}
 :is(body .body-section-136__metrics article > div):where(.craft-import,.craft-import *){height: auto; min-height: 100%;}
+#craft-section-136za .body-section-136__metrics article { position: relative; }
+#craft-section-136za .body-section-136__metrics article::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--serration-width, 15px);
+  background: #111111;
+  clip-path: var(--serration-path, polygon(0 0, 100% 50%, 0 100%));
+  pointer-events: none;
+}
 :is(body .body-section-123__cards > .layout-column):where(.craft-import,.craft-import *){height: auto !important;}
 :is(body .body-section-123__cards article):where(.craft-import,.craft-import *){height: calc(240 * var(--reference-unit)) !important;}
 :is(body .body-section-123__cards img):where(.craft-import,.craft-import *){position: absolute; inset: 0px;}

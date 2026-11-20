@@ -2,6 +2,24 @@
 (() => {
   'use strict';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const serratedCards = [...document.querySelectorAll('#craft-section-136za .body-section-136__metrics article')];
+  const sizeSerrations = (card, height) => {
+    if (height <= 0) return;
+    const count = Math.max(1, Math.round(height / 18));
+    const points = ['0 0'];
+    for (let tooth = 0; tooth < count; tooth++) {
+      points.push(`100% ${(tooth + .5) / count * 100}%`, `0 ${(tooth + 1) / count * 100}%`);
+    }
+    card.style.setProperty('--serration-width', `${height / count * Math.sqrt(3) / 2}px`);
+    card.style.setProperty('--serration-path', `polygon(${points.join(', ')})`);
+  };
+  serratedCards.forEach(card => sizeSerrations(card, card.getBoundingClientRect().height));
+  if (serratedCards.length && 'ResizeObserver' in window) {
+    const serrationObserver = new ResizeObserver(entries => entries.forEach(entry => {
+      sizeSerrations(entry.target, entry.borderBoxSize?.[0]?.blockSize ?? entry.target.getBoundingClientRect().height);
+    }));
+    serratedCards.forEach(card => serrationObserver.observe(card, { box: 'border-box' }));
+  }
   if (!reduced.matches) {
     const targets = [...document.querySelectorAll('.craft-import > .section-container')];
     if ('IntersectionObserver' in window) {
