@@ -33,13 +33,14 @@
     var viewportMaxX = Math.max(viewportInset, document.documentElement.clientWidth - width - viewportInset);
     var maxX = Math.max(inset, parentBox.width - width - inset);
     var maxY = Math.max(inset, parentBox.height - height - inset);
-    var protectedSelector = parent.classList.contains('section-repair') || controls.classList.contains('reference-controls--grouped')
+    var protectedSelector = parent.classList.contains('section-repair') || parent.classList.contains('barber-import') || controls.classList.contains('reference-controls--grouped')
       ? 'a, button, input, select, textarea, summary, h1, h2, h3, p, label, .faq-panel-137__answer, .design-process-178__top, .garden-stats-147__metric, .brand-rail-119__logo'
       : 'a, button, input, select, textarea, summary';
     if (parent.id === 'smart-solutions-163') protectedSelector += ', .smart-solutions-163__card > div';
     if (parent.id === 'smart-solutions-163b') protectedSelector += ', .smart-solutions-163b__card > div, .smart-solutions-163b__metrics .template-column__inner';
     if (parent.id === 'eco-transition-2b') protectedSelector += ', .eco-stat';
     if (parent.id === 'innovation-panel-81') protectedSelector += ', .innovation-panel-81__stats article';
+    if (parent.classList.contains('barber-import')) protectedSelector += ', figcaption, .video-circle-straight-label';
     var actions = Array.prototype.slice.call(parent.querySelectorAll(protectedSelector))
       .filter(function (node) { return !node.closest('.reference-controls') && visible(node); })
       .map(function (node) { return { box: node.getBoundingClientRect(), weight: node.matches('a, button, input, select, textarea, summary') ? 1000 : 1 }; });
@@ -89,7 +90,7 @@
       return collisions === 0;
     });
 
-    if (lowest > 0 && controls.classList.contains('reference-controls--grouped') &&
+    if (lowest > 0 && (controls.classList.contains('reference-controls--grouped') || parent.classList.contains('barber-import')) &&
         !controls.classList.contains('reference-controls--compact') && !compactAttempt) {
       controls.classList.add('reference-controls--compact');
       controls.style.setProperty('--comparison-control-size', '36px');

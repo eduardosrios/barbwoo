@@ -718,8 +718,8 @@
     '#footer-section-2': { key: 'F2', cropped: 'referencias/references-used/footer/cutted-section/cutted-02.jpg', original: 'referencias/final-references/top 20/top 5/footer/cutted-02.jpg' }
   });
   var copiedSelections = [];
-  var multiSelector = '.barbwoo-reference-controls__multi, .agro-import .reference-controls__button--multi';
-  var numberSelector = '.barbwoo-reference-controls__number, .agro-import .reference-controls__button--number';
+  var multiSelector = '.barbwoo-reference-controls__multi, .agro-import .reference-controls__button--multi, .barber-import .reference-control-multi';
+  var numberSelector = '.barbwoo-reference-controls__number, .agro-import .reference-controls__button--number, .barber-import .reference-control-number';
   var multiActive = false;
 
   function localReferenceUrl(relativePath) {
