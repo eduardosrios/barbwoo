@@ -109,3 +109,31 @@
 :where(.barbwoo-column-shell:has(>.barbwoo-column-content>p)){margin-bottom:1rem}
 .barbwoo-tips-row .barbwoo-column-shell{writing-mode:vertical-rl}
 @media(max-width:580px){.barbwoo-tips-row .barbwoo-column-shell{writing-mode:initial}}
+
+/* Keep service photos flush across Bootstrap column gutters. */
+#beauty-services .barbwoo-section-row > article:not(:first-child):not(:last-of-type) > .barbwoo-column-content > img {
+  left: 0;
+}
+#beauty-services a.barbwoo-beauty-services__button {
+  width: max-content;
+  height: 60px;
+  gap: 24px;
+  padding: 12px 12px 12px 24px;
+  background: #0C0C0C;
+  color: #DDD;
+  font-weight: 800;
+}
+#beauty-services .barbwoo-beauty-services__button > i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  background: #DDD;
+  color: #0C0C0C;
+}
+#beauty-services .barbwoo-beauty-services__button:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 4px;
+}
