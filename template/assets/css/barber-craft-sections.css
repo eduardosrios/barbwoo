@@ -1510,3 +1510,22 @@
 #craft-section-53 .body-section-53__cards article {
   box-shadow: 0 8px 24px rgba(17, 17, 17, 0.08);
 }
+
+/* Keep the intro action on the image edge with Bootstrap's paragraph gap. */
+#craft-section-123 .body-section-123__intro > .layout-column:last-child {
+  display: flex;
+  align-items: flex-end;
+}
+#craft-section-123 .body-section-123__intro > .layout-column:last-child > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--bs-gutter-y);
+  margin-bottom: -30px;
+}
+#craft-section-123 .body-section-123__intro p { margin: 0; }
+#craft-section-123 .body-section-123__intro .body-section-123__cta {
+  position: relative;
+  bottom: auto;
+  transform: none;
+}
