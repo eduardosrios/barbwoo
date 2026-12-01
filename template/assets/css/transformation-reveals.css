@@ -1,0 +1,123 @@
+/* Image reveal stays aligned while the divider follows the pointer. */
+:is(#groom-section-110, #groom-section-110b) {
+  --transformation-spacing:var(--bs-gutter-x,1.5rem);
+  --transformation-marker-space:0px;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-tabs {
+  margin-bottom:calc(var(--transformation-spacing) + var(--transformation-marker-space));
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-grid .transformation-track {
+  margin:0;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-actions {
+  margin-top:calc(var(--transformation-spacing) + var(--transformation-marker-space));
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair {
+  display:block;
+  cursor:ew-resize;
+  touch-action:pan-y;
+  user-select:none;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair > .bootstrap-column-content {
+  position:relative;
+  display:block;
+  width:100%;
+  height:100%;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair :is(.transformation-before,.transformation-after) {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair .transformation-before {
+  z-index:1;
+  clip-path:inset(0 calc(100% - var(--transformation-split,50%)) 0 0);
+  transition:none !important;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair :is(.transformation-before,.transformation-after) img {
+  width:100%;
+  height:100%;
+  margin:0;
+  pointer-events:none;
+  -webkit-user-drag:none;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair > .bootstrap-column-content > span {
+  z-index:2;
+  left:var(--transformation-split,50%);
+  pointer-events:none;
+  transition:none !important;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair > .bootstrap-column-content > span i {
+  box-sizing:border-box;
+  width:48px;
+  height:48px;
+  border:2px solid #FFFFFF;
+  border-radius:50% !important;
+  background:#111111;
+  color:#FFFFFF;
+  font-size:18px;
+}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair:focus-visible {
+  outline:3px solid #111111;
+  outline-offset:4px;
+}
+
+/* Diagonal comparison with external markers and area-dependent image zoom. */
+#groom-section-110b {
+  --transformation-marker-space:34px;
+}
+#groom-section-110b .transformation-pair {
+  overflow:visible;
+  cursor:ns-resize;
+}
+#groom-section-110b .transformation-pair > .bootstrap-column-content {
+  overflow:hidden;
+}
+#groom-section-110b .transformation-pair .transformation-before {
+  clip-path:polygon(0 0,100% 0,100% calc(var(--transformation-split,50%) - 50%),0 calc(var(--transformation-split,50%) + 50%));
+}
+#groom-section-110b .transformation-pair > .bootstrap-column-content > span {
+  top:calc(var(--transformation-split,50%) + 50%);
+  bottom:auto;
+  left:0;
+  width:var(--transformation-diagonal-length);
+  height:1px;
+  transform:translateY(-.5px) rotate(var(--transformation-diagonal-angle));
+  transform-origin:left center;
+}
+#groom-section-110b .transformation-pair > .bootstrap-column-content > span i {
+  transform:translate(-50%,-50%) rotate(calc(-1 * var(--transformation-diagonal-angle)));
+}
+#groom-section-110b .transformation-pair[data-variant="1"] {--transformation-image-flip:-1;}
+#groom-section-110b .transformation-pair .transformation-before img {
+  transform:scaleX(var(--transformation-image-flip,1)) scale(var(--transformation-before-scale,1.04));
+}
+#groom-section-110b .transformation-pair .transformation-after img {
+  transform:scaleX(var(--transformation-image-flip,1)) scale(var(--transformation-after-scale,1.04));
+}
+#groom-section-110b .transformation-reveal__label {
+  position:absolute;
+  z-index:4;
+  padding:5px 12px;
+  background:#111111;
+  color:#FFFFFF;
+  font-size:16px;
+  line-height:24px !important;
+  pointer-events:none;
+}
+#groom-section-110b .transformation-reveal__label--before {top:-34px;left:0;}
+#groom-section-110b .transformation-reveal__label--after {right:0;bottom:-34px;}
+
+:is(#groom-section-110, #groom-section-110b) .transformation-tabs {margin-top:24px;}
+:is(#groom-section-110, #groom-section-110b) .transformation-actions {gap:24px;flex-wrap:wrap;}
+:is(#groom-section-110, #groom-section-110b) .transformation-navigation {margin:0;}
+:is(#groom-section-110, #groom-section-110b) .transformation-pair {border-radius:0 !important;}
+@layer barbwoo-contrast {
+  :is(#groom-section-110, #groom-section-110b) .transformation-tabs button.is-active {
+    background:#111111 !important;
+    color:#FFFFFF !important;
+  }
+  #groom-section-110b .transformation-navigation button:disabled {border-color:#111111 !important;}
+}
