@@ -1,4 +1,15 @@
 /* Section backgrounds remain full width; Bootstrap owns containers, rows and columns. */
+/* Section 130: the g-4 row supplies the heading and field spacing. */
+#section-130 form.bootstrap-row-1321 {
+  padding-block: var(--bs-gutter-y, 1.5rem);
+}
+#section-130 form.bootstrap-row-1321 > .bootstrap-cell:first-child {
+  margin-top: 0;
+}
+#section-130 form.bootstrap-row-1321 h2 {
+  margin: 0;
+}
+
 .barbwoo-grid-section{padding-left:0!important;padding-right:0!important}
 /* Foreground panels stay in the grid; decorative layers retain their full bleed. */
 [data-bs-layout="nav-section"]{align-items:center;justify-content:space-between}
