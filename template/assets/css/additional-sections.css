@@ -431,3 +431,10 @@ html body main :is(#expert-testimonial-136,#faq-panel-137).agro-import.section-r
 @media (max-width: 991.98px) {
 :is(#smart-solutions-163b .smart-solutions-163b__metrics-row > div + div):where(.agro-import, .agro-import *)::before{content: none;}
 }
+
+@layer barbwoo-contrast {
+  html body main :is(#farm-market-165, #farm-market-165b).farm-market-165.agro-import .farm-market-165__card,
+  html body main :is(#farm-market-165, #farm-market-165b).farm-market-165.agro-import .farm-market-165__arrow { border-radius: 0 !important; }
+}
+:is(#farm-market-165, #farm-market-165b) .farm-market-165__carousel { overflow: hidden; }
+:is(#farm-market-165, #farm-market-165b) .farm-market-165__cards { position: relative; flex-wrap: nowrap; }
