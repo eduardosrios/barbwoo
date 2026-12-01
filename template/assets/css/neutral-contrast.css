@@ -19,18 +19,18 @@
 /* Section 87b: persistent selection and moving photo arcs. */
 @media (min-width: 992px) {
   #studio-section-87b#studio-section-87b .safe-space__grid article > i.card-image-mask::after {
-    background-color: #EEE !important;
+    background-color: #CCC !important;
     transition: background-color 550ms ease;
   }
   #studio-section-87b#studio-section-87b .safe-space__photo-pair::after {
     top: 10px !important;
     left: calc(100% - 194px) !important;
     transform: rotate(90deg) !important;
-    border-top-color: #EEE !important;
+    border-top-color: #CCC !important;
     transition: top 550ms cubic-bezier(.22,.61,.36,1), left 550ms cubic-bezier(.22,.61,.36,1), transform 550ms cubic-bezier(.22,.61,.36,1), border-top-color 550ms ease;
   }
   #studio-section-87b#studio-section-87b .safe-space__more {
-    background: #EEE !important;
+    background: #CCC !important;
     color: #111111 !important;
     transition: background-color 550ms ease;
   }
@@ -58,14 +58,6 @@
   }
   #studio-section-87b#studio-section-87b article.is-current .safe-space__photo-pair img + img {
     transform: translate(12px, -16px) !important;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    #studio-section-87b#studio-section-87b .safe-space__photo-pair img,
-    #studio-section-87b#studio-section-87b .safe-space__photo-pair::after,
-    #studio-section-87b#studio-section-87b .safe-space__grid article > i.card-image-mask::after,
-    #studio-section-87b#studio-section-87b .safe-space__more {
-      transition-duration: .01ms;
-    }
   }
 }
 /* The image collage occupies one column; copy sits on the gray panel. */
