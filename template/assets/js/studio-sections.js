@@ -5,6 +5,18 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   roots.forEach(section => {
+    if (section.dataset.sourceLayout === '87b') {
+      const cards = Array.from(section.querySelectorAll('.safe-space__grid article'));
+      const select = current => {
+        cards.forEach(card => card.classList.toggle('is-current', card === current));
+      };
+      select(cards.find(card => card.classList.contains('safe-space__focus')) || cards[0]);
+      cards.forEach(card => {
+        card.addEventListener('pointerenter', () => select(card));
+        card.addEventListener('focusin', () => select(card));
+      });
+    }
+
     const capabilities = /^(114b|114c)$/.test(section.dataset.sourceLayout) ? Array.from(section.querySelectorAll('article')) : [];
     if (capabilities.length) {
       function positionCapabilityIcons() {
