@@ -1,0 +1,10 @@
+#studio-section-81xc .parent-testimonials__card{height:100%;padding:24px;border-radius:0;justify-content:flex-start;gap:24px;}
+#studio-section-81xc blockquote{margin:0;}
+#studio-section-81xc :is(footer,.parent-testimonials__person){gap:24px;}
+#studio-section-81xc .parent-testimonials__person small{margin-top:8px;}
+#studio-section-81xc .parent-testimonials__stars{margin:-24px -24px 0;padding:24px;gap:24px;background:#111111;color:#FFFFFF;font-size:20px;line-height:1;align-items:center;flex-shrink:0;}
+#studio-section-81xc .parent-testimonials__stars > i{font-size:inherit;line-height:1;}
+#studio-section-81xc .parent-testimonials__card > footer{margin-top:auto;}
+#studio-section-81xc :is(.section-pretitle,.fa-quote-left,.fa-quote-left::before){color:#111111 !important;}
+#studio-section-81xc .parent-testimonials__stars{position:relative;isolation:isolate;background:#fff;}
+#studio-section-81xc .parent-testimonials__stars::before{content:'';position:absolute;inset:-36px 0 0;z-index:-1;background:#111111;clip-path:polygon(0 0,100% 100%,0 100%);pointer-events:none;}
