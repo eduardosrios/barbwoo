@@ -2356,5 +2356,5 @@ html body .studio-import[data-source-layout="220"] .bootstrap-column:nth-child(5
 #studio-section-F1 :is(.footer-section__stores, .footer-section__nav, .footer-section__bottom, .footer-section__bottom nav) {
   gap: var(--bs-gutter-x);
 }
-#studio-section-F1 .footer-section__nav { margin: 0; }
+#studio-section-F1 .footer-section__nav { margin: var(--bs-gutter-y) 0 0; }
 #studio-section-F1 .footer-section__bottom { padding-top: var(--bs-gutter-y); }
