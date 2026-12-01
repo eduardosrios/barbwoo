@@ -1,5 +1,20 @@
 /* Preserve contrast where former accent colors meet light surfaces. */
 
+/* Section 3: gray expanded panel and square card surfaces. */
+@layer barbwoo-contrast {
+  #section-3 .body-section-03-main-card > .column-inner {
+    background-color: #EEE !important;
+  }
+  #section-3 :is(.body-section-03-main-card, .body-section-03-side-card),
+  #section-3 :is(.body-section-03-main-card, .body-section-03-side-card) > .column-inner,
+  #section-3 :is(.body-section-03-main-card, .body-section-03-side-card) > .column-inner > img {
+    border-radius: 0 !important;
+  }
+  #section-3 .body-section-03-main-card > .column-inner > img {
+    mix-blend-mode: normal;
+  }
+}
+
 @layer barbwoo-contrast {
 /* The image collage occupies one column; copy sits on the gray panel. */
 #hair-styling-feature :is(h2, p, a) {
