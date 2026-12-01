@@ -105,3 +105,34 @@
     font-size: 16px !important;
   }
 }
+
+/* Section 101x uses the template appointment button pattern. */
+@layer button-sizing {
+  #groom-section-101 .bootstrap-column-content a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    height: 60px !important;
+    gap: 28px !important;
+    padding: 0 16px 0 24px !important;
+    border-radius: 0 !important;
+    background: #111111 !important;
+    color: #FFFFFF !important;
+    font: 600 1rem / 1.8 Manrope, sans-serif !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+  }
+
+  #groom-section-101 .bootstrap-column-content a > i {
+    display: grid !important;
+    flex: 0 0 32px !important;
+    width: 32px !important;
+    height: 32px !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    place-items: center !important;
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    font-size: 16px !important;
+  }
+}
