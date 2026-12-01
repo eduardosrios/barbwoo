@@ -277,6 +277,7 @@ img[src*="/service-icons/"] {
 /* studio-section-107c */
 #studio-section-107c .column-content a {
   background-color: #FFFFFF !important;
+  border-radius: 0 !important;
 }
 
 /* groom-section-118 */
