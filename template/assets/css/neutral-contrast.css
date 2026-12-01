@@ -102,8 +102,7 @@ img[src*="/service-icons/"] {
 #studio-section-75 .program-directory__icon,
 :is(#section-79, #section-138, #section-173) :is(.fa-brush, .fa-soap, .fa-user, .fa-scissors)::after,
 #studio-section-87b .safe-space__grid .bootstrap-column:first-child .card-image-mask::after,
-:is(#studio-section-231, #studio-section-231d) .learning-mosaic__track .column-content::before,
-:is(#studio-section-231b, #studio-section-231c) .learning-mosaic__instagram::before {
+:is(#studio-section-231, #studio-section-231d) .learning-mosaic__track .column-content::before {
   background-color: #111111 !important;
 }
 #about-services a.col-12:is(:hover, :focus-visible) {
