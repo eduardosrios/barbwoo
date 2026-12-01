@@ -707,7 +707,7 @@
 :is(body > main > section.recent-update[data-reference-section="170"] time > strong):where(.studio-import,.studio-import *){display: block; font-size: 24px; font-weight: 800; line-height: inherit;}
 }
 @media (min-width: 992px) {
-:is(body > main > section[data-reference-section="144"] .dedicated-staff__portrait):where(.studio-import,.studio-import *){position: relative; overflow: clip; border-radius: 18px; isolation: isolate;}
+:is(body > main > section[data-reference-section="144"] .dedicated-staff__portrait):where(.studio-import,.studio-import *){position: relative; overflow: clip; border-radius: 0; isolation: isolate;}
 :is(body > main > section[data-reference-section="144"] .dedicated-staff__portrait > img):where(.studio-import,.studio-import *){display: block; width: 100%; height: 385px; object-fit: cover;}
 :is(body > main > section[data-reference-section="144"] .dedicated-staff__portrait):where(.studio-import,.studio-import *)::after{position: absolute; inset: 35% 0px 0px; background: linear-gradient(to top, rgba(17,17,17,0.82), rgba(17,17,17,0.35) 45%, transparent); content: ""; pointer-events: none;}
 :is(body > main > section[data-reference-section="144"] .dedicated-staff__socials):where(.studio-import,.studio-import *){position: absolute; z-index: 1; bottom: 12px; left: 50%; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; width: 92px; margin: 0px; padding: 0px; transform: translateX(-50%);}
