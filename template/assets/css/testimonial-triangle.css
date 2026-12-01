@@ -8,3 +8,4 @@
 #studio-section-81xc :is(.section-pretitle,.fa-quote-left,.fa-quote-left::before){color:#111111 !important;}
 #studio-section-81xc .parent-testimonials__stars{position:relative;isolation:isolate;background:#fff;}
 #studio-section-81xc .parent-testimonials__stars::before{content:'';position:absolute;inset:-36px 0 0;z-index:-1;background:#111111;clip-path:polygon(0 0,100% 100%,0 100%);pointer-events:none;}
+:is(#studio-section-81, #studio-section-81xb, #studio-section-81xc) .parent-testimonials__stars{gap:20px;}
