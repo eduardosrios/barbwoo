@@ -1504,3 +1504,9 @@
 .craft-import{position:relative;font-family:Manrope,sans-serif;--bs-font-sans-serif:Manrope,sans-serif;--bs-body-font-family:Manrope,sans-serif;--font-body:Manrope,sans-serif;--font-heading:Manrope,sans-serif;}
 .craft-import :is(.fa-solid,.fa-regular){font-family:"Font Awesome 7 Free"!important}.craft-import .fa-solid{font-weight:900!important}.craft-import .fa-brands{font-family:"Font Awesome 7 Brands"!important;font-weight:400!important}
 .craft-import .reference-controls{position:absolute;z-index:2147483640;display:grid;grid-template-columns:repeat(2,48px);gap:6px;width:max-content;transform:none}.craft-import .reference-control{display:grid;place-items:center;box-sizing:border-box;width:48px;height:48px;min-width:48px;min-height:48px;margin:0!important;padding:0;border:3px solid #FFFFFF;border-radius:50%;background:#111111;color:#FFFFFF;box-shadow:0 3px 9px #0C0C0C33;font:800 15px/1 Manrope,sans-serif;text-decoration:none}.craft-import .reference-control--number{background:#FFFFFF;color:#111111}.craft-import .reference-control--multi.is-active{background:#DDD!important;border-color:#DDD!important;color:#111111!important}.craft-import .reference-control--number.is-copied{font-size:0!important}.craft-import .reference-control--number.is-copied .reference-controls__number-value{visibility:hidden}.craft-import .reference-control--number.is-copied::after{content:"\2713";position:absolute;font:800 22px/1 Manrope,sans-serif}.craft-import .reference-control:focus-visible{outline:3px solid #DDD;outline-offset:3px}.craft-import [hidden]{display:none!important}
+
+/* Give the catalog cards a light background and subtle depth. */
+#craft-section-53 { background: #F6F7F6; }
+#craft-section-53 .body-section-53__cards article {
+  box-shadow: 0 8px 24px rgba(17, 17, 17, 0.08);
+}
