@@ -82,4 +82,26 @@
   #craft-section-138 .body-section-138__cards article {
     padding-bottom: 112px !important;
   }
+
+  /* Keep text and trailing icons centered after the shared 60px minimum. */
+  #groom-section-88 a[href="#groom-section-101"] {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 28px !important;
+    padding: 0 16px 0 24px !important;
+    border-radius: 0 !important;
+    font-weight: 600 !important;
+  }
+
+  #groom-section-88 a[href="#groom-section-101"] > i {
+    display: grid !important;
+    flex: 0 0 32px !important;
+    width: 32px !important;
+    height: 32px !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    place-items: center !important;
+    font-size: 16px !important;
+  }
 }
