@@ -1511,6 +1511,18 @@
   box-shadow: 0 8px 24px rgba(17, 17, 17, 0.08);
 }
 
+/* Keep catalog headings compact and separate the lists from their actions. */
+@layer barbwoo-contrast {
+  #craft-section-53 { --barbwoo-catalog-inset: 24px !important; }
+  #craft-section-53 .body-section-53__cards article { padding-top: 24px !important; }
+  #craft-section-53 .body-section-53__cards h2 {
+    margin-bottom: 12px !important;
+    padding-bottom: 24px !important;
+    line-height: 1.2 !important;
+  }
+  #craft-section-53 .body-section-53__cards ul { padding-bottom: 24px !important; }
+}
+
 /* Keep the intro action on the image edge with Bootstrap's paragraph gap. */
 #craft-section-123 .body-section-123__intro > .layout-column:last-child {
   display: flex;
