@@ -121,3 +121,31 @@
   }
   #groom-section-110b .transformation-navigation button:disabled {border-color:#111111 !important;}
 }
+
+/* Match the template appointment button and its right-hand icon tile. */
+@layer button-sizing {
+  :is(#groom-section-110, #groom-section-110b) .transformation-cta {
+    display:inline-flex !important;
+    align-items:center !important;
+    justify-content:space-between !important;
+    gap:28px !important;
+    padding:0 16px 0 24px !important;
+    border-radius:0 !important;
+    font-weight:600 !important;
+    border-color:#111111 !important;
+    background:#111111 !important;
+    color:#FFFFFF !important;
+  }
+  :is(#groom-section-110, #groom-section-110b) .transformation-cta > i {
+    display:grid !important;
+    flex:0 0 32px !important;
+    width:32px !important;
+    height:32px !important;
+    margin:0 !important;
+    border-radius:0 !important;
+    place-items:center !important;
+    background:#FFFFFF !important;
+    color:#111111 !important;
+    font-size:16px !important;
+  }
+}
