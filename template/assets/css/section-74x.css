@@ -1,9 +1,24 @@
 /* Consultation panel and overlapping action circles. */
+#craft-section-74 > .section-container {
+  width: 100%;
+  max-width: none;
+}
+
 #craft-section-74 > .section-container > .section-row > .section-column > .section-content {
   padding-inline: 0;
 }
 
+#craft-section-74 > .section-container,
+#craft-section-74 > .section-container > .section-row > .section-column {
+  padding-inline: 0;
+}
+
+#craft-section-74 > .section-container > .section-row {
+  margin-inline: 0;
+}
+
 #craft-section-74 .body-section-74__panel {
+  display: block;
   border-top: 12px solid #DDD;
   padding: 48px 24px;
   margin: 0;
@@ -136,7 +151,7 @@
 @media (min-width: 992px) {
   #craft-section-74 .body-section-74__panel {
     min-height: 0;
-    padding-inline: 36px;
+    padding-inline: 0;
   }
 
   #craft-section-74 .body-section-74__circles {
