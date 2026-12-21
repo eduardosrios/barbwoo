@@ -49,7 +49,7 @@
   flex-basis: var(--cta-circle-small-size);
   width: var(--cta-circle-small-size);
   height: var(--cta-circle-small-size);
-  background: #DDD;
+  background: #ececec;
   color: #111111;
 }
 
@@ -100,7 +100,7 @@
   flex-basis: var(--cta-circle-small-size);
   width: var(--cta-circle-small-size);
   height: var(--cta-circle-small-size);
-  background: #DDD;
+  background: #ececec;
   color: #111111;
 }
 
