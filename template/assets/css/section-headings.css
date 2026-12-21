@@ -21,12 +21,12 @@
   text-transform: none;
 }
 
-:is(#groom-section-80, #craft-section-126, #discount-products-248b) .barbwoo-product-section-heading p {
+:is(#groom-section-80, #craft-section-126, #square-products-247b, #featured-catalog-244, #discount-products-248b) .barbwoo-product-section-heading p {
   max-width: 520px;
   margin: 0;
   padding: 0;
   transform: translate(-1.6rem, -1.75rem);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 400;
   line-height: 1.8 !important;
   letter-spacing: .02em;
