@@ -9,6 +9,7 @@
 
 #team-lineup-233d #brand-header-H2 .barbwoo-team-lineup__title-wrap {
   margin-left: 0;
+  padding-block-end: 70px;
 }
 
 #brand-header-H2 :is(.barbwoo-team-lineup__title-e, .barbwoo-team-lineup__title-white-shadow) {
