@@ -1,4 +1,6 @@
-#brand-header-H2 .barbwoo-hero-shop-circles__button:first-child .barbwoo-hero-shop-circles__background::after {
+#brand-header-H2 .barbwoo-hero-shop-circles__background::after,
+#brand-header-H2 .barbwoo-hero-menu__primary-rest > .barbwoo-hero-menu__surface::after,
+#brand-header-H2 .barbwoo-hero-menu__appearance--inactive > .barbwoo-hero-menu__surface::after {
   content: "";
   position: absolute;
   inset: -1px;
@@ -10,10 +12,11 @@
   transition: opacity 300ms;
 }
 
-#brand-header-H2 .barbwoo-hero-shop-circles__button:first-child .barbwoo-hero-shop-circles__content > span {
+#brand-header-H2 .barbwoo-hero-shop-circles__content > span,
+#brand-header-H2 .barbwoo-hero-menu__item-content > span {
   color: #111111;
 }
 
-#brand-header-H2 .barbwoo-hero-shop-circles:is([data-hover-preview="booking"], :has(a:first-child[data-hero-active])) a:first-child .barbwoo-hero-shop-circles__background::after {
+#brand-header-H2 .barbwoo-hero-shop-circles__button[data-hero-active] .barbwoo-hero-shop-circles__background::after {
   opacity: 0;
 }
