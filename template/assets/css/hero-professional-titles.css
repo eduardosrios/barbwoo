@@ -1,0 +1,11 @@
+#team-lineup-233d {
+  --lineup-name-outside-color: #fff;
+}
+
+#team-carousel-233d .barbwoo-team-lineup__caption-copy:not(.barbwoo-team-lineup__caption-copy--light) {
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+#team-carousel-233d .barbwoo-team-lineup__caption-copy > h3 {
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.5);
+}
