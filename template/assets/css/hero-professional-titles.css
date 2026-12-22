@@ -11,6 +11,15 @@
   background: #FFFFFF;
 }
 
+#team-lineup-233d :is(.barbwoo-team-lineup__footer-actions, .barbwoo-team-lineup__navigation):not(:hover):not(:has(:focus-visible)) > :is(a, button) {
+  border-color: #eee;
+  color: #111111;
+}
+
+#team-lineup-233d :is(.barbwoo-team-lineup__footer-actions, .barbwoo-team-lineup__navigation):not(:hover):not(:has(:focus-visible)) > :is(a, button):last-child {
+  background: #eee;
+}
+
 #team-lineup-233d {
   --lineup-name-outside-color: #fff;
 }
