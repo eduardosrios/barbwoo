@@ -2,6 +2,14 @@
   --lineup-name-outside-color: #fff;
 }
 
+#team-lineup-233d #brand-header-H2 .barbwoo-team-lineup__title {
+  padding-inline-end: 0;
+}
+
+#team-lineup-233d #brand-header-H2 .barbwoo-team-lineup__title-wrap {
+  margin-left: 0;
+}
+
 #team-carousel-233d .barbwoo-team-lineup__caption-copy:not(.barbwoo-team-lineup__caption-copy--light) {
   clip-path: polygon(0 0, 100% 0, 100% 100%);
 }
