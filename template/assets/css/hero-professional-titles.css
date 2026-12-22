@@ -7,7 +7,7 @@
 }
 
 #team-carousel-233d .barbwoo-team-lineup__caption-copy > h3 {
-  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.7);
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
 }
 
 #brand-header-H2 .barbwoo-team-lineup__intro-line {
@@ -23,7 +23,7 @@
       padding: inherit;
       color: #FFFFFF;
       -webkit-text-fill-color: #FFFFFF;
-      text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.7);
+      text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.05);
       pointer-events: none;
     }
 
