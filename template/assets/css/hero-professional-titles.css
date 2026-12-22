@@ -42,6 +42,7 @@
   @supports (background-clip: text) {
     #brand-header-H2 .barbwoo-team-lineup__title-image {
       --lineup-title-split: inherit;
+      --lineup-image-zoom: 1.25;
       display: block;
       position: absolute;
       inset: 0;
@@ -49,6 +50,7 @@
       background-image: url('../images/hero-title-hair.webp');
       background-size: cover;
       background-position: center;
+      background-repeat: no-repeat;
       background-clip: text;
       -webkit-text-fill-color: transparent;
       mask-image: linear-gradient(var(--lineup-title-angle), #FFFFFF var(--lineup-title-split), transparent var(--lineup-title-split));
