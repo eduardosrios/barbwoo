@@ -2,6 +2,10 @@
   filter: none;
 }
 
+#team-carousel-233d .barbwoo-team-lineup__person > img {
+  filter: grayscale(1);
+}
+
 #team-lineup-233d {
   --lineup-name-outside-color: #fff;
 }
