@@ -1,0 +1,19 @@
+#brand-header-H2 .barbwoo-hero-shop-circles__button:first-child .barbwoo-hero-shop-circles__background::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  box-sizing: border-box;
+  border: 18px solid #FFFFFF;
+  border-radius: inherit;
+  background: var(--lineup-surface, #f1f1f1);
+  opacity: 1;
+  transition: opacity 300ms;
+}
+
+#brand-header-H2 .barbwoo-hero-shop-circles__button:first-child .barbwoo-hero-shop-circles__content > span {
+  color: #111111;
+}
+
+#brand-header-H2 .barbwoo-hero-shop-circles:is([data-hover-preview="booking"], :has(a:first-child[data-hero-active])) a:first-child .barbwoo-hero-shop-circles__background::after {
+  opacity: 0;
+}
