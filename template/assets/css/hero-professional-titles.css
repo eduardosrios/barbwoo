@@ -12,7 +12,7 @@
   padding-block-end: 70px;
 }
 
-#brand-header-H2 :is(.barbwoo-team-lineup__title-e, .barbwoo-team-lineup__title-white-shadow) {
+#brand-header-H2 :is(.barbwoo-team-lineup__title-e, .barbwoo-team-lineup__title-white-shadow, .barbwoo-team-lineup__title-image) {
   font: inherit !important;
   letter-spacing: inherit !important;
 }
@@ -22,7 +22,7 @@
   line-height: 0 !important;
 }
 
-#brand-header-H2 .barbwoo-team-lineup__title-white-shadow {
+#brand-header-H2 :is(.barbwoo-team-lineup__title-white-shadow, .barbwoo-team-lineup__title-image) {
   display: none;
 }
 
@@ -40,6 +40,21 @@
 
 @media (forced-colors: none) {
   @supports (background-clip: text) {
+    #brand-header-H2 .barbwoo-team-lineup__title-image {
+      --lineup-title-split: inherit;
+      display: block;
+      position: absolute;
+      inset: 0;
+      padding: inherit;
+      background-image: url('../images/hero-title-hair.webp');
+      background-size: cover;
+      background-position: center;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      mask-image: linear-gradient(var(--lineup-title-angle), #FFFFFF var(--lineup-title-split), transparent var(--lineup-title-split));
+      pointer-events: none;
+    }
+
     #brand-header-H2 :is(.barbwoo-team-lineup__intro-line, .barbwoo-team-lineup__title)[data-white-shadow-text]::after,
     #brand-header-H2 .barbwoo-team-lineup__title-white-shadow {
       display: block;

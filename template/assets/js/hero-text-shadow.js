@@ -21,6 +21,9 @@
         shadow.appendChild(child.cloneNode(true));
       });
       element.appendChild(shadow);
+      var image = shadow.cloneNode(true);
+      image.className = 'barbwoo-team-lineup__title-image';
+      element.insertBefore(image, shadow);
     }
   });
 })();
