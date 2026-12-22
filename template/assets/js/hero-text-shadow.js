@@ -24,11 +24,14 @@
       var scale = Math.max((bounds.width + 4) / photo.naturalWidth, (bounds.height + 4) / photo.naturalHeight) * zoom;
       var width = photo.naturalWidth * scale;
       var height = photo.naturalHeight * scale;
+      image.style.transition = 'none';
       image.style.backgroundSize = width + 'px ' + height + 'px';
       travelX = Math.max(0, width - bounds.width - 4);
       travelY = Math.max(0, height - bounds.height - 4);
       ready = true;
       positionImage();
+      image.getBoundingClientRect();
+      image.style.removeProperty('transition');
     }
 
     function moveImage(event) {

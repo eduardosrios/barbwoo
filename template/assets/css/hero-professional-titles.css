@@ -51,6 +51,7 @@
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
+      transition: background-position 650ms cubic-bezier(.25, .1, .25, 1);
       background-clip: text;
       -webkit-text-fill-color: transparent;
       mask-image: linear-gradient(var(--lineup-title-angle), #FFFFFF var(--lineup-title-split), transparent var(--lineup-title-split));
