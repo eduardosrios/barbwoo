@@ -1,3 +1,7 @@
+#brand-header-H2 .barbwoo-hero-shop-circles__background {
+  background: #FFFFFF;
+}
+
 #brand-header-H2 .barbwoo-hero-shop-circles__background::after,
 #brand-header-H2 .barbwoo-hero-menu__primary-rest > .barbwoo-hero-menu__surface::after,
 #brand-header-H2 .barbwoo-hero-menu__appearance--inactive > .barbwoo-hero-menu__surface::after {
