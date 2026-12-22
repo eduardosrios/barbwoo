@@ -44,6 +44,10 @@
 
 @media (forced-colors: none) {
   @supports (background-clip: text) {
+    #team-lineup-233d #brand-header-H2 .barbwoo-team-lineup__title:has(.barbwoo-team-lineup__title-image) {
+      background-image: none;
+    }
+
     #brand-header-H2 .barbwoo-team-lineup__title-image {
       --lineup-title-split: inherit;
       --lineup-image-zoom: 1.25;
