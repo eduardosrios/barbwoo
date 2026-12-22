@@ -1,3 +1,7 @@
+.barbwoo-editorial-section img {
+  filter: none;
+}
+
 #team-lineup-233d {
   --lineup-name-outside-color: #fff;
 }
