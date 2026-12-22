@@ -6,6 +6,11 @@
   filter: grayscale(1);
 }
 
+#team-lineup-233d .barbwoo-team-lineup__footer {
+  border: 1px solid #eaeaea;
+  background: #FFFFFF;
+}
+
 #team-lineup-233d {
   --lineup-name-outside-color: #fff;
 }
