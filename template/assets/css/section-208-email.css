@@ -1,0 +1,28 @@
+#groom-section-208 .barbwoo-quiz-email-field {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #FFFFFF;
+}
+
+#groom-section-208 .barbwoo-quiz-email-icon {
+  display: block;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  filter: invert(1);
+  opacity: .65;
+}
+
+#groom-section-208 .barbwoo-quiz-email-field > input {
+  flex: 1 1 auto;
+  min-width: 0;
+  border-bottom: 0;
+}
+
+@media (min-width: 992px) {
+  #groom-section-208 .barbwoo-quiz-grid > form {
+    padding-inline-start: 48px;
+  }
+}
