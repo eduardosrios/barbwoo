@@ -278,6 +278,34 @@
 :is(.body-section-158):where(.barber-import, .barber-import *){padding: 70px 19vw 104px; background: #FFFFFF; color: #0C0C0C; font-family: Manrope, sans-serif;}
 :is(.body-section-158 h2):where(.barber-import, .barber-import *){margin: 0px 0px 9px; color: #DDD; font-size: 64px; line-height: 1; letter-spacing: 0.02em;}
 :is(.body-section-158-list article):where(.barber-import, .barber-import *){position: relative; min-height: 98px; border-top: 1px solid #DDD;}
+#section-158 .body-section-158-list > [hidden] { display: none; }
+#section-158 .body-section-158-reveal {
+  min-height: 109px;
+  margin-inline: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+#section-158 .body-section-158-reveal > .bootstrap-cell { padding-left: 0; }
+#section-158 .body-section-158-more {
+  padding: 0;
+  border: 0;
+  background: #FFFFFF;
+  color: #111111 !important;
+  box-shadow: none;
+  cursor: pointer;
+}
+#section-158 .body-section-158-more:focus-visible {
+  outline: 1px solid #FFFFFF;
+  outline-offset: 4px;
+}
+#section-158 .body-section-158-more svg { display: block; flex: none; }
+@layer button-sizing {
+  #section-158 button.body-section-158-more {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    min-height: 48px !important;
+  }
+}
 :is(.body-section-158-list :where(.bootstrap-cell):last-child > :where(.column-inner) > article):where(.barber-import, .barber-import *){border-bottom: 1px solid #DDD;}
 :is(.body-section-158-list strong):where(.barber-import, .barber-import *){font-size: 35px; letter-spacing: 0.02em;}
 :is(.body-section-158-list span):where(.barber-import, .barber-import *){padding: 7px 13px; border-radius: 4px; background: #FFFFFF; font-size: 16px; font-weight: 700;}
