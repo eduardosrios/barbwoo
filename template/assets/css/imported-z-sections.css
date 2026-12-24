@@ -1072,3 +1072,4 @@ body.z-media-open{overflow:hidden}
 #import-145z .bz-145z-signature-treatment-prices{grid-template-columns:minmax(0,1fr) max-content}
 #import-145z .bz-145z-signature-treatment-prices li{display:grid;grid-template-columns:subgrid;grid-column:1/-1;padding-inline:24px}
 #import-145z .bz-145z-signature-treatment-price-tag{display:inline-flex;align-items:end;justify-content:end;align-self:stretch;padding:14px 24px;background:rgba(255,255,255,.1);margin-right:-24px;min-width:68px;text-align:right}
+@media(min-width:1200px){#import-145z .bz-145z-signature-treatment-categories > a:not(.bz-145z-signature-treatments-shop) > .bz-145z-bootstrap-column-content{font-size:clamp(26px,1.9vw,34px)!important;font-weight:400;line-height:1.15!important;letter-spacing:.01em!important}}
