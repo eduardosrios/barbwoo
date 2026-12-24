@@ -1064,3 +1064,7 @@ body.z-media-open{overflow:hidden}
 #import-145z .bz-145z-signature-treatment-categories > a:not(.bz-145z-signature-treatments-shop){position:relative}
 #import-145z .bz-145z-signature-treatment-price{position:absolute;left:24px;bottom:24px;display:inline-flex;align-items:flex-start;gap:2px;color:#111111;font-size:72px;font-weight:400;line-height:1!important;letter-spacing:-.04em}
 #import-145z .bz-145z-signature-treatment-currency{margin-top:.4em;font-size:.333333em;line-height:1!important;letter-spacing:0}
+/* Booking border: independently adjust stroke thickness, dash length, and gap. */
+#import-145z .bz-145z-signature-treatment-categories > .bz-145z-signature-treatments-shop{--booking-dash-width:1px;--booking-dash-length:8px;--booking-dash-gap:6px;position:relative;background:#FFFFFF}
+#import-145z .bz-145z-booking-border{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+#import-145z .bz-145z-booking-border circle{r:calc(50% - var(--booking-dash-width)/2);fill:none;stroke:#111111;stroke-width:var(--booking-dash-width);stroke-dasharray:var(--booking-dash-length) var(--booking-dash-gap)}
