@@ -254,3 +254,7 @@
   #selected-work .repair-eyebrow {text-align: left;}
   #contact-footer .repair-footer-wordmark {font-size: 12vw!important;}
 }
+
+#featured-catalog-244 .barbwoo-featured-catalog__sellers .barbwoo-featured-catalog__seller-card .barbwoo-square-product__footer {
+  padding-left: 20px;
+}
