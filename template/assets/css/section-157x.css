@@ -35,6 +35,7 @@
 }
 #craft-section-157 h2 { font-size: 50px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; }
 #craft-section-157 p { font-size: 18px; font-weight: 400; line-height: 1.8; letter-spacing: .02em; }
+#craft-section-157 .body-section-157__media-card p { transform: translateX(-2px); }
 #craft-section-157 .body-section-157__media-card {
   display: grid;
   grid-template-columns: minmax(0, 1fr) calc(223.5 * var(--section-unit) - 24px);
@@ -42,7 +43,7 @@
   gap: 24px;
   margin-left: calc(13% - 1.36rem);
   padding: 24px;
-  background: #FFFFFF;
+  background: linear-gradient(to left, #FFFFFF, rgba(255, 255, 255, 0));
 }
 #craft-section-157 .body-section-157__preview {
   position: relative;
