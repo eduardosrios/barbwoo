@@ -1,3 +1,15 @@
 #groom-section-178 .aloa-legal-footer-178__row > span {
   justify-content: flex-start;
 }
+
+@media (min-width: 992px) {
+  #groom-section-178 .aloa-legal-footer-178__legal {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  #groom-section-178 .aloa-legal-footer-178__legal p:last-child {
+    max-width: none;
+    text-align: left;
+  }
+}
