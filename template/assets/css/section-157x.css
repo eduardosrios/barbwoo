@@ -54,7 +54,7 @@
   gap: 24px;
   margin-left: calc(13% - 1.36rem);
   padding: 24px;
-  background: linear-gradient(to left, #FFFFFF, rgba(255, 255, 255, 0));
+  background: #FFFFFF;
 }
 #craft-section-157 .body-section-157__preview {
   position: relative;
