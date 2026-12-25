@@ -30,7 +30,7 @@
   #groom-section-178 .aloa-legal-footer-178__links { grid-template-columns: 90px minmax(0, 1fr); }
 }
 #groom-section-178 .aloa-legal-footer-178__legal p.dermwoo-type-step-0:is(:first-child, :last-child) {
-  font-size: 36px !important;
+  font-size: 16px !important;
 }
 
 @media (min-width: 992px) {
