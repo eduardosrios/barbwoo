@@ -35,6 +35,14 @@
 }
 #craft-section-157 h2 { font-size: 50px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; }
 #craft-section-157 p { font-size: 16px; font-weight: 400; line-height: 1.8; }
+#craft-section-157 .body-section-157__media-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) calc(223.5 * var(--section-unit) - 24px);
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+  background: #FFFFFF;
+}
 #craft-section-157 .body-section-157__preview {
   position: relative;
   inset: auto;
@@ -122,6 +130,7 @@
 @media (max-width: 1199.98px) { #craft-section-157 h2 { font-size: 42px; } }
 @media (max-width: 991.98px) {
   #craft-section-157 h2 { font-size: 34px; }
+  #craft-section-157 .body-section-157__media-card { grid-template-columns: minmax(0, 1fr); }
   #craft-section-157 .body-section-157__preview { max-width: 196px; }
   #craft-section-157 .body-section-157__preview span { width: 58px; height: 58px; }
 }
