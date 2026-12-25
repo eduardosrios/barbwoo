@@ -83,14 +83,17 @@
   figure.classList.add('bz-145z-signature-treatments-deck');
   figure.setAttribute('role', 'img');
   figure.setAttribute('aria-live', 'polite');
+  const viewport = document.createElement('div');
+  viewport.className = 'bz-145z-signature-treatments-deck__viewport';
+  figure.append(viewport);
   const cards = photos.map((photo, index) => {
     const image = index === 0 ? firstPhoto : document.createElement('img');
     if (index !== 0) {
       image.src = photo.src;
       image.loading = 'eager';
       image.decoding = 'async';
-      figure.append(image);
     }
+    viewport.append(image);
     image.alt = '';
     image.setAttribute('aria-hidden', 'true');
     image.classList.add('bz-145z-signature-treatments-deck__photo');
