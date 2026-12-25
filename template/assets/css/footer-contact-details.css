@@ -2,6 +2,18 @@
   text-transform: uppercase;
 }
 
+#contact-footer .repair-footer-brand > .repair-footer-signature {
+  display: block;
+  width: 500px;
+  max-width: 100%;
+}
+
+#contact-footer .repair-footer-signature > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 #contact-footer .repair-footer-caption {
   display: flex;
   flex-direction: column;
