@@ -234,7 +234,8 @@
 #contact-footer .repair-footer-contacts h2 {margin-bottom: 28px; font-size: 32px; font-weight: 800; text-transform: uppercase;}
 #contact-footer .repair-contact-line {padding: 18px 0; border-bottom: 2px solid #0C0C0C;}
 #contact-footer .repair-contact-line:last-child {border-bottom: 0;}
-#contact-footer .repair-contact-line :is(a,address) {color: #0C0C0C; font-size: 16px; font-weight: 700; font-style: normal; text-decoration: none;}
+#contact-footer .repair-contact-line :is(a,address,.repair-contact-copy) {color: #0C0C0C; font-size: 16px; font-weight: 700; font-style: normal; text-decoration: none;}
+#contact-footer .repair-contact-copy {margin: 0;}
 
 /* Keep permanent navigation clear of content and carousel arrows. */
 @media (min-width: 992px) {
