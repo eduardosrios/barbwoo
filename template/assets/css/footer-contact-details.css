@@ -1,4 +1,3 @@
-#contact-footer .repair-footer-wordmark,
 #contact-footer .repair-footer-action {
   text-transform: uppercase;
 }
@@ -12,9 +11,55 @@
   margin: 0 0 12px 12px;
 }
 
-#contact-footer .repair-footer-wordmark {
+#contact-footer .repair-footer-brand > .repair-footer-wordmark {
+  --lineup-title-split: calc(50% + .03em);
+  position: relative;
+  width: max-content;
+  max-width: 100%;
   margin: 0;
-  line-height: 1;
+  padding: 0 0 .04em;
+  color: #111111;
+  font-weight: 700;
+  letter-spacing: -.085em;
+  text-transform: none;
+  white-space: nowrap;
+  transition: --lineup-title-split 1500ms linear(
+    0, .101, .337, .619, .879, 1.074, 1.190, 1.231, 1.215,
+    1.164, 1.099, 1.037, .989, .959, .947, .949, .960, .975,
+    .989, 1.001, 1.009, 1.012, 1.012, 1.010, 1.006, 1
+  );
+}
+
+#contact-footer :is(.repair-footer-wordmark-e, .repair-footer-wordmark-white) {
+  font: inherit !important;
+  letter-spacing: inherit !important;
+}
+
+#contact-footer .repair-footer-wordmark-e {
+  vertical-align: .18em;
+  line-height: 0 !important;
+}
+
+#contact-footer .repair-footer-wordmark-white {
+  --lineup-title-split: inherit;
+  position: absolute;
+  inset: 0;
+  padding: inherit;
+  color: #FFFFFF;
+  text-shadow: 1px 1px 0 rgba(17, 17, 17, .1);
+  mask-image: linear-gradient(164.56deg, transparent var(--lineup-title-split), #FFFFFF var(--lineup-title-split));
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #contact-footer .repair-footer-brand > .repair-footer-wordmark:hover {
+    --lineup-title-split: calc(58% + .04em);
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #contact-footer .repair-footer-brand > .repair-footer-wordmark { transition: none; }
 }
 
 #contact-footer .repair-footer-handle {
@@ -48,7 +93,8 @@
 
 @layer button-sizing {
   #contact-footer .repair-footer-wordmark {
-    line-height: 1 !important;
+    font-size: clamp(90px, 12.5vw, 192px) !important;
+    line-height: .8 !important;
   }
   #contact-footer .repair-footer-handle {
     min-height: 0 !important;
