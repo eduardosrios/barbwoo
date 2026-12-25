@@ -179,29 +179,43 @@
           track.style.transform = `translate3d(${offset(track, index, phases[index])}px,0,0)`;
         });
       }
+      async function moveMosaic(direction) {
+        if (moving) return;
+        moving = true;
+        section.setAttribute('aria-busy', 'true');
+        buttons.forEach(control => { control.disabled = true; });
+        const next = phases.map((phase, index) => phase + (index === 0 ? direction : -direction));
+        const animations = mosaicTracks.map((track, index) => track.animate([
+          { transform: `translate3d(${offset(track, index, phases[index])}px,0,0)` },
+          { transform: `translate3d(${offset(track, index, next[index])}px,0,0)` }
+        ], { duration: 650, easing: 'cubic-bezier(.45, 0, .2, 1)', fill: 'forwards' }));
+        try { await Promise.all(animations.map(animation => animation.finished)); }
+        finally {
+          next.forEach((phase, index) => { phases[index] = (phase + counts[index]) % counts[index]; });
+          placeMosaic();
+          animations.forEach(animation => animation.cancel());
+          buttons.forEach(control => { control.disabled = false; });
+          section.removeAttribute('aria-busy');
+          moving = false;
+        }
+      }
       buttons.forEach(button => {
-        button.addEventListener('click', async () => {
-          if (moving) return;
-          moving = true;
-          section.setAttribute('aria-busy', 'true');
-          buttons.forEach(control => { control.disabled = true; });
-          const direction = button.dataset.galleryDirection === 'next' ? 1 : -1;
-          const next = phases.map((phase, index) => phase + (index === 0 ? direction : -direction));
-          const animations = mosaicTracks.map((track, index) => track.animate([
-            { transform: `translate3d(${offset(track, index, phases[index])}px,0,0)` },
-            { transform: `translate3d(${offset(track, index, next[index])}px,0,0)` }
-          ], { duration: reducedMotion.matches ? 0 : 650, easing: 'cubic-bezier(.45, 0, .2, 1)', fill: 'forwards' }));
-          try { await Promise.all(animations.map(animation => animation.finished)); }
-          finally {
-            next.forEach((phase, index) => { phases[index] = (phase + counts[index]) % counts[index]; });
-            placeMosaic();
-            animations.forEach(animation => animation.cancel());
-            buttons.forEach(control => { control.disabled = false; });
-            section.removeAttribute('aria-busy');
-            moving = false;
-          }
-        });
+        button.addEventListener('click', () => moveMosaic(button.dataset.galleryDirection === 'next' ? 1 : -1));
       });
+      if (section.dataset.sourceLayout === '231c') {
+        let autoplayTimer;
+        function resumeMosaic() {
+          window.clearInterval(autoplayTimer);
+          autoplayTimer = window.setInterval(() => {
+            if (!section.matches(':hover')) moveMosaic(1);
+          }, 3000);
+        }
+        section.addEventListener('mouseenter', () => {
+          window.clearInterval(autoplayTimer);
+        });
+        section.addEventListener('mouseleave', resumeMosaic);
+        if (!section.matches(':hover')) resumeMosaic();
+      }
       new ResizeObserver(() => { if (!moving) placeMosaic(); }).observe(section);
       placeMosaic();
     }
