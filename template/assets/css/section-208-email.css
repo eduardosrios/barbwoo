@@ -20,9 +20,3 @@
   min-width: 0;
   border-bottom: 0;
 }
-
-@media (min-width: 992px) {
-  #groom-section-208 .barbwoo-quiz-grid > form {
-    padding-inline-start: 48px;
-  }
-}
