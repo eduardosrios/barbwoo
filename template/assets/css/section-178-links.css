@@ -3,6 +3,17 @@
 }
 
 @media (min-width: 992px) {
+  #groom-section-178 .aloa-legal-footer-178__feature {
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+  }
+  #groom-section-178 .aloa-legal-footer-178__seal {
+    margin-top: 18px;
+  }
+  #groom-section-178 .aloa-legal-footer-178__message {
+    max-width: 402px;
+  }
   #groom-section-178 .aloa-legal-footer-178__legal {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
