@@ -1,0 +1,60 @@
+#contact-footer .repair-footer-wordmark,
+#contact-footer .repair-footer-copyright,
+#contact-footer .repair-footer-action {
+  text-transform: uppercase;
+}
+
+#contact-footer .repair-footer-caption {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: max-content;
+  max-width: 100%;
+  margin: 8px 0 0 12px;
+  isolation: isolate;
+}
+
+#contact-footer .repair-footer-caption::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -16px -24px;
+  background: #FFFFFF;
+  clip-path: polygon(0 65%, 25% 0, 50% 65%, 75% 0, 100% 65%, 100% 100%, 75% 40%, 50% 100%, 25% 40%, 0 100%);
+  transform: translate(12px, 8px);
+  pointer-events: none;
+}
+
+#contact-footer .repair-footer-handle {
+  color: #0C0C0C;
+  font: inherit;
+  text-decoration: none;
+}
+
+#contact-footer .repair-contact-line .repair-footer-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#contact-footer .repair-footer-action__icon {
+  display: grid;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  background: #FFFFFF;
+  color: #111111;
+}
+
+#contact-footer .repair-footer-action__icon i {
+  color: #111111;
+  font-size: 18px;
+}
+
+#contact-footer :is(.repair-footer-action, .repair-footer-handle):focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 4px;
+}
