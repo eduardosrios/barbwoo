@@ -23,6 +23,29 @@
   text-decoration: none;
 }
 
+#contact-footer .repair-contact-line .repair-footer-action {
+  color: #0C0C0C;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+#contact-footer .repair-footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+#contact-footer .repair-contact-line .repair-footer-socials a {
+  color: #111111;
+  font-size: 20px;
+  line-height: 1.8;
+  text-decoration: none;
+}
+
+#contact-footer .repair-footer-socials i {
+  font-size: 23px !important;
+}
+
 @layer button-sizing {
   #contact-footer .repair-footer-wordmark {
     line-height: 1 !important;
@@ -30,9 +53,13 @@
   #contact-footer .repair-footer-handle {
     min-height: 0 !important;
   }
+  #contact-footer .repair-footer-socials a {
+    height: auto !important;
+    min-height: 0 !important;
+  }
 }
 
-#contact-footer :is(.repair-footer-action, .repair-footer-handle):focus-visible {
+#contact-footer :is(.repair-footer-action, .repair-footer-handle, .repair-footer-socials a):focus-visible {
   outline: 2px solid #111111;
   outline-offset: 4px;
 }
