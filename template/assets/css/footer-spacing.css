@@ -1,0 +1,6 @@
+@media (min-width: 992px) {
+  :is(#groom-section-208, #contact-footer, #groom-section-178) {
+    min-height: 0;
+    padding-block: 80px;
+  }
+}
