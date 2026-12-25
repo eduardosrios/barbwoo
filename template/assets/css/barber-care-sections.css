@@ -1218,7 +1218,7 @@
 :is(.editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__side--left):where(.groom-import,.groom-import *){padding-top: 48px;}
 :is(.editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__side--right):where(.groom-import,.groom-import *){padding-top: 56px; padding-bottom: 16px;}
 :is(.editorial-testimonial-195__side--left > .bootstrap-column-content):where(.groom-import,.groom-import *){transform: translateY(7px);}
-:is(.editorial-testimonial-195__side--right .editorial-testimonial-195__people):where(.groom-import,.groom-import *){transform: translateY(9px);}
+:is(.editorial-testimonial-195__side--right .editorial-testimonial-195__people):where(.groom-import,.groom-import *){transform: translateY(-1px);}
 :is(.editorial-testimonial-195__center blockquote):where(.groom-import,.groom-import *),:is(.editorial-testimonial-195__center .editorial-testimonial-195__author):where(.groom-import,.groom-import *){transform: translateY(30px);}
 :is(.editorial-testimonial-195__side--right .editorial-testimonial-195__controls):where(.groom-import,.groom-import *){top: -19px;}
 :is(.editorial-testimonial-195__side--right .editorial-testimonial-195__people):where(.groom-import,.groom-import *){position: relative; align-items: center;}
