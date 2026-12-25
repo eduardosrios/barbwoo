@@ -1,4 +1,4 @@
-/* Barbwoo service collections and studio interactions. */
+/* Wosell service collections and studio interactions. */
 (() => {
   'use strict';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -113,7 +113,7 @@
           images.forEach(image => {
             const active = image === next;
             image.classList.toggle('is-current', active);
-            image.alt = active ? `${link.textContent.trim()} at Barbwoo` : '';
+            image.alt = active ? `${link.textContent.trim()} at Wosell` : '';
             if (active) image.removeAttribute('aria-hidden'); else image.setAttribute('aria-hidden', 'true');
           });
           current = next;
@@ -143,7 +143,7 @@
     gallery.querySelectorAll('.body-section-123__arrows button').forEach((button, index) => button.addEventListener('click', () => {
       current = (current + (index ? 1 : -1) + photos.length) % photos.length;
       image.src = `assets/images/${photos[current]}`;
-      image.alt = ['The Barbwoo studio', 'Barbwoo barber tools and grooming details', 'A signature Barbwoo haircut'][current];
+      image.alt = ['The Wosell studio', 'Wosell barber tools and grooming details', 'A signature Wosell haircut'][current];
     }));
   }
   document.querySelectorAll('#craft-section-138 .new-service-toggle').forEach(button => button.addEventListener('click', () => {

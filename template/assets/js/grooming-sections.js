@@ -84,7 +84,7 @@
         var name = feedback.querySelector('footer p');
         name.replaceChildren();
         var caption = document.createElement('small');
-        caption.textContent = 'Barbwoo regular';
+        caption.textContent = 'Wosell regular';
         name.append(caption, index ? 'Daniel Kim' : 'Samuel McGill');
         feedback.querySelectorAll('nav button').forEach(function (item, i) { item.classList.toggle('is-active', i === index); });
       });
@@ -111,7 +111,7 @@
     });
   }
 
-  // Rebuild neighboring cycles from the existing Barbwoo service cards.
+  // Rebuild neighboring cycles from the existing Wosell service cards.
   var section = document.getElementById('section-153');
   var viewport = section && section.querySelector('.body-section-153-viewport');
   var track = viewport && viewport.querySelector('.body-section-153-track');
@@ -174,7 +174,7 @@
   var lastWidth = 0;
   viewport.setAttribute('role', 'region');
   viewport.setAttribute('aria-roledescription', 'carousel');
-  viewport.setAttribute('aria-label', 'Barbwoo grooming services');
+  viewport.setAttribute('aria-label', 'Wosell grooming services');
   viewport.tabIndex = 0;
   track.classList.add('is-carousel-ready');
   function position() {

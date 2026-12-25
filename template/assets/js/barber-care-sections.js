@@ -1,4 +1,4 @@
-/* Barbwoo grooming collections and studio interactions. */
+/* Wosell grooming collections and studio interactions. */
 (() => {
   document.querySelectorAll('.groom-import button[data-href]').forEach(button => {
     button.addEventListener('click', () => {
@@ -112,7 +112,7 @@
     {
       name: 'Adam J.',
       rating: '4.9',
-      quote: "My haircut feels sharper, cleaner, and easier to style thanks to Barbwoo’s careful attention and personal grooming advice."
+      quote: "My haircut feels sharper, cleaner, and easier to style thanks to Wosell’s careful attention and personal grooming advice."
     },
     {
       name: 'Alex P.',
@@ -132,7 +132,7 @@
     {
       name: 'Noah T.',
       rating: '5.0',
-      quote: "From the consultation to the hot towel finish, Barbwoo makes every appointment feel personal."
+      quote: "From the consultation to the hot towel finish, Wosell makes every appointment feel personal."
     }
   ].map((person, index) => ({ ...person, node: identities[index] }));
 

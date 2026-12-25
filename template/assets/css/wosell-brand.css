@@ -1,0 +1,26 @@
+img[src$="/wosell-crown.png"] {
+  object-fit: contain;
+  filter: brightness(0) invert(.066666667);
+}
+:is(.barbwoo-sticky-nav, .hero-section, #footer-section-2, #groom-section-178) img[src$="/wosell-crown.png"] {
+  filter: brightness(0) invert(1);
+}
+.aloa-legal-footer-178__seal::before {
+  content: "Wosell" !important;
+}
+.wosell-seal-mark img {
+  display: block;
+  width: 64px;
+  height: 64px;
+}
+.barbwoo-lineup-menu__brand:is(:hover, :focus-visible) .barbwoo-lineup-menu__brand-sequence > div {
+  animation-name: wosell-brand-letter;
+  animation-duration: 3.6s;
+}
+.barbwoo-lineup-menu__brand-sequence > div:nth-child(5) { --lineup-brand-letter-delay: 2.4s; }
+.barbwoo-lineup-menu__brand-sequence > div:nth-child(6) { --lineup-brand-letter-delay: 3s; }
+@keyframes wosell-brand-letter {
+  0% { visibility: visible; transform: translateY(var(--lineup-brand-letter-travel, 18%)); }
+  5% { visibility: visible; transform: translateY(0); }
+  16.666%, 100% { visibility: hidden; transform: translateY(0); }
+}
