@@ -1,5 +1,10 @@
 img[src$="/wosell-crown.png"] {
-  object-fit: contain;
+  object-fit: contain !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
   filter: brightness(0) invert(.066666667);
 }
 :is(.barbwoo-sticky-nav, .hero-section, #footer-section-2, #groom-section-178) img[src$="/wosell-crown.png"] {
@@ -7,6 +12,11 @@ img[src$="/wosell-crown.png"] {
 }
 .aloa-legal-footer-178__seal::before {
   content: "Wosell" !important;
+}
+#groom-section-178 .wosell-seal-mark {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
 }
 .wosell-seal-mark img {
   display: block;
