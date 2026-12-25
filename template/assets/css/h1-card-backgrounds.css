@@ -1,0 +1,11 @@
+/* Shared portrait inside the existing H1 service-card masks. */
+[data-fidelity="H1"] .hero-section__category-mask {
+  background-image: url("../images/h1-card-portrait.webp");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+[data-fidelity="H1"] .hero-section__category-artwork .hero-section__category-icon {
+  filter: brightness(0) invert(1);
+}
