@@ -1,6 +1,34 @@
 #groom-section-178 .aloa-legal-footer-178__row > span {
   justify-content: flex-start;
 }
+#groom-section-178 .aloa-legal-footer-178__links {
+  grid-template-columns: 118px minmax(0, 1fr);
+  grid-template-rows: repeat(3, minmax(min-content, 1fr));
+}
+#groom-section-178 .aloa-legal-footer-178__title-panel {
+  display: grid;
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  grid-template-rows: subgrid;
+  align-items: center;
+  width: max-content;
+  margin: -24px;
+  padding: 24px;
+  background: #FFFFFF;
+}
+#groom-section-178 .aloa-legal-footer-178__title-panel b {
+  color: #111111 !important;
+}
+#groom-section-178 .aloa-legal-footer-178__row {
+  grid-column: 2;
+  grid-template-columns: minmax(0, 1fr);
+}
+#groom-section-178 .aloa-legal-footer-178__row--shop { grid-row: 1; }
+#groom-section-178 .aloa-legal-footer-178__row--support { grid-row: 2; }
+#groom-section-178 .aloa-legal-footer-178__row--company { grid-row: 3; }
+@media (max-width: 900px) {
+  #groom-section-178 .aloa-legal-footer-178__links { grid-template-columns: 90px minmax(0, 1fr); }
+}
 #groom-section-178 .aloa-legal-footer-178__legal p.dermwoo-type-step-0:is(:first-child, :last-child) {
   font-size: 36px !important;
 }
