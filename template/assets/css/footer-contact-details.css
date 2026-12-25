@@ -9,7 +9,12 @@
   align-items: flex-start;
   width: max-content;
   max-width: 100%;
-  margin: 8px 0 0 12px;
+  margin: 0 0 12px 12px;
+}
+
+#contact-footer .repair-footer-wordmark {
+  margin: 0;
+  line-height: 1;
 }
 
 #contact-footer .repair-footer-handle {
@@ -19,7 +24,10 @@
 }
 
 @layer button-sizing {
-  #contact-footer .repair-footer-caption > .repair-footer-handle {
+  #contact-footer .repair-footer-wordmark {
+    line-height: 1 !important;
+  }
+  #contact-footer .repair-footer-handle {
     min-height: 0 !important;
   }
 }
