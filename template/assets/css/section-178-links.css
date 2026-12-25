@@ -12,8 +12,8 @@
   grid-template-rows: subgrid;
   align-items: center;
   width: max-content;
-  margin: -24px;
-  padding: 24px;
+  margin: -4px -24px;
+  padding: 4px 24px;
   background: #FFFFFF;
 }
 #groom-section-178 .aloa-legal-footer-178__title-panel b {
