@@ -10,13 +10,31 @@ img[src$="/wosell-crown.png"] {
 :is(.barbwoo-sticky-nav, .hero-section, #footer-section-2, #groom-section-178) img[src$="/wosell-crown.png"] {
   filter: brightness(0) invert(1);
 }
-.aloa-legal-footer-178__seal::before {
-  content: "Wosell" !important;
+#groom-section-178 .aloa-legal-footer-178__seal::before,
+#groom-section-178 .aloa-legal-footer-178__seal::after {
+  content: none !important;
+}
+#groom-section-178 .aloa-legal-footer-178__seal {
+  justify-self: start;
+  align-self: start;
+  width: max-content;
+  height: 64px;
+  transform: none;
 }
 #groom-section-178 .wosell-seal-mark {
+  width: max-content;
+  height: 64px;
   border: 0;
   background: transparent;
   box-shadow: none;
+  transform: none;
+}
+#groom-section-178 .wosell-seal-mark img {
+  width: auto;
+}
+#groom-section-178 .aloa-legal-footer-178__legal p:first-child {
+  font-size: 16px !important;
+  text-transform: none;
 }
 .wosell-seal-mark img {
   display: block;
