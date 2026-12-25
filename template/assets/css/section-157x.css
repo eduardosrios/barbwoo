@@ -75,13 +75,16 @@
   object-fit: cover;
 }
 #craft-section-157 .body-section-157__preview span {
+  --play-size: calc(58 * var(--section-unit));
   position: relative;
+  box-sizing: border-box;
   display: grid;
   place-items: center;
-  width: calc(58 * var(--section-unit));
-  height: calc(58 * var(--section-unit));
+  width: var(--play-size);
+  height: var(--play-size);
+  border: calc(var(--play-size) * 12 / 110) solid #FFFFFF;
   border-radius: 50%;
-  background: #111111;
+  background: transparent;
   color: #FFFFFF;
 }
 #craft-section-157 .body-section-157__preview span::before,
@@ -91,17 +94,27 @@
   top: 50%;
   left: 50%;
   box-sizing: border-box;
-  width: calc(100% * 17 / 11);
-  height: calc(100% * 17 / 11);
-  border: 1px solid #111111;
+  width: calc(var(--play-size) * 17 / 11);
+  height: calc(var(--play-size) * 17 / 11);
+  border: 1px solid #FFFFFF;
   border-radius: 50%;
   transform: translate(-50%, -50%);
   pointer-events: none;
+  animation: craft-157-play-pulse 2.4s ease-out infinite;
 }
 #craft-section-157 .body-section-157__preview span::after {
-  width: calc(100% * 23 / 11);
-  height: calc(100% * 23 / 11);
+  width: calc(var(--play-size) * 23 / 11);
+  height: calc(var(--play-size) * 23 / 11);
   opacity: .55;
+  animation-delay: -1.2s;
+}
+@keyframes craft-157-play-pulse {
+  from { transform: translate(-50%, -50%) scale(.82); opacity: .75; }
+  to { transform: translate(-50%, -50%) scale(1); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #craft-section-157 .body-section-157__preview span::before,
+  #craft-section-157 .body-section-157__preview span::after { animation: none; }
 }
 #craft-section-157 .body-section-157__preview i {
   margin-left: calc(3 * var(--section-unit));
@@ -164,6 +177,6 @@
   #craft-section-157 h2 { font-size: 34px; }
   #craft-section-157 .body-section-157__media-card { grid-template-columns: minmax(0, 1fr); margin-left: 0; }
   #craft-section-157 .body-section-157__preview { max-width: 196px; }
-  #craft-section-157 .body-section-157__preview span { width: 58px; height: 58px; }
+  #craft-section-157 .body-section-157__preview span { --play-size: 58px; }
 }
 @media (max-width: 550px) { #craft-section-157 :is(h2, p) br { display: none; } }
