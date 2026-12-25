@@ -138,13 +138,13 @@
   });
 
   document.querySelectorAll('#brand-header-H2 .barbwoo-team-lineup__intro-line, #brand-header-H2 .barbwoo-team-lineup__title').forEach(function (element) {
-    element.setAttribute('data-white-shadow-text', element.textContent.trim());
-    if (element.matches('.barbwoo-team-lineup__title') && element.textContent.trim() === 'WoSell') {
+    if (element.matches('.barbwoo-team-lineup__title') && /^WoSell$/i.test(element.textContent.trim())) {
       var letter = document.createElement('span');
       letter.className = 'barbwoo-team-lineup__title-e';
       letter.textContent = 'e';
       element.replaceChildren('WoS', letter, 'll');
     }
+    element.setAttribute('data-white-shadow-text', element.textContent.trim());
     if (element.querySelector('.barbwoo-team-lineup__title-e')) {
       var shadow = document.createElement('span');
       shadow.className = 'barbwoo-team-lineup__title-white-shadow';
