@@ -13,11 +13,12 @@
   align-items: center;
   width: max-content;
   margin: -4px -24px;
-  padding: 4px 24px;
-  background: #FFFFFF;
+  padding: 4px var(--bs-gutter-x, 1.5rem);
+  border-right: 1px solid #FFFFFF;
+  background: transparent;
 }
 #groom-section-178 .aloa-legal-footer-178__title-panel b {
-  color: #111111 !important;
+  color: #FFFFFF !important;
 }
 #groom-section-178 .aloa-legal-footer-178__row {
   grid-column: 2;
