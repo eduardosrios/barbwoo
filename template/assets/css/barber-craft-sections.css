@@ -1289,7 +1289,7 @@
 :is(body .body-section-126 .body-section-126__media a):where(.craft-import,.craft-import *){grid-template-columns: 48px minmax(0px, 1fr); column-gap: 16px; padding-block: 16px; border-bottom: 0px;}
 :is(body .body-section-126 .body-section-126__media-column > a:not(:last-child)):where(.craft-import,.craft-import *){border-bottom: 1px solid #DDD;}
 :is(body .body-section-126 .body-section-126__media a):where(.craft-import,.craft-import *)::before{content: none;}
-:is(body .body-section-126 .body-section-126__media a i):where(.craft-import,.craft-import *){width: 48px; height: 48px; margin-left: 0px; background: transparent; color: #111111; border: 1px solid #DDD; border-radius: 0px; transition: background-color 400ms ease-in-out, color 400ms ease-in-out, border-color 400ms ease-in-out, border-radius 800ms ease-in-out !important;}
+:is(body .body-section-126 .body-section-126__media a i):where(.craft-import,.craft-import *){width: 48px; height: 48px; margin-left: 0px; background: transparent; color: #111111; border: 1px solid #DDD; border-radius: 0px; transition: background-color 250ms ease-out, color 250ms ease-out, border-color 250ms ease-out, border-radius 450ms ease-out !important;}
 :is(body .body-section-126 .body-section-126__media a.is-active i):where(.craft-import,.craft-import *){background: #111111; color: #FFFFFF; border: 1px solid transparent; border-radius: 50%;}
 :is(body .body-section-126 .body-section-126__media a span):where(.craft-import,.craft-import *){padding-left: 0px; overflow-wrap: anywhere; color: #111111; text-transform: capitalize; font-size: 18px !important; transition: color 300ms !important;}
 :is(body .body-section-126 .body-section-126__media a.is-active span):where(.craft-import,.craft-import *){color: #111111;}
