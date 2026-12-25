@@ -4,7 +4,7 @@
   position: relative;
   margin: 0;
   padding: 0;
-  background: #DDD;
+  background: #EDEDED;
   color: #111111;
   font-size: 16px;
   line-height: 1.8;
@@ -33,7 +33,7 @@
   letter-spacing: normal;
   text-transform: none;
 }
-#craft-section-157 h2 { font-size: 48px; font-weight: 700; line-height: 1.2; }
+#craft-section-157 h2 { font-size: 50px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; }
 #craft-section-157 p { font-size: 16px; font-weight: 400; line-height: 1.8; }
 #craft-section-157 .body-section-157__preview {
   position: relative;
