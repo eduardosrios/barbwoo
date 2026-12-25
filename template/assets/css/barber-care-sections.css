@@ -1166,7 +1166,7 @@
 :is(.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__main):where(.groom-import,.groom-import *){min-height: 265px;}
 :is(.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__legal):where(.groom-import,.groom-import *){padding-top: 25px;}
 :is(.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__legal p:first-child):where(.groom-import,.groom-import *){letter-spacing: -0.02em; text-transform: uppercase; font-family:Manrope,sans-serif; font-size: 16px !important;}
-:is(.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__legal p:last-child):where(.groom-import,.groom-import *){width: 535px; margin-right: 0px; font-family:Manrope,sans-serif; letter-spacing: -0.02em; white-space: nowrap; font-size: 16px !important;}
+:is(.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__legal p:last-child):where(.groom-import,.groom-import *){width: 535px; margin-right: 0px; font-family:Manrope,sans-serif; letter-spacing: -0.02em; white-space: nowrap; font-size: 14px !important;}
 :is(.aloa-legal-footer-178.aloa-legal-footer-178 > .container.section-bootstrap-container > .row.section-bootstrap-row > .col-12.section-bootstrap-column > .bootstrap-column-content > .reference-controls):where(.groom-import,.groom-import *){top: 18px; right: 14px; bottom: auto; grid-template-columns: repeat(4, 40px);}
 }
 @keyframes transformation-editorial-187-arc-spin {
