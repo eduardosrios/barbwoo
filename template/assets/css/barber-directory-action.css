@@ -1,7 +1,11 @@
 @layer shared-action-buttons {
+  #section-158 .body-section-158-read-more,
+  #section-158 .hospmed-btn[data-button-href="#section-158"] {
+    border-radius: 0 !important;
+  }
+
   #section-158 .hospmed-btn[data-button-href="#section-158"] {
     border: 1px solid currentColor !important;
-    border-radius: 4px !important;
     padding: 12px 24px !important;
     gap: 24px !important;
     font-weight: 400 !important;
