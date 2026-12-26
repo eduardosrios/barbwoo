@@ -59,6 +59,10 @@
 }
 
 @layer barbwoo-contrast {
+  #studio-section-231c.studio-import {
+    background: #EEEEEE !important;
+  }
+
   #import-80bz.barbwoo-import-z {
     background: rgba(221, 221, 221, .32) !important;
   }
