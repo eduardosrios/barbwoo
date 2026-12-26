@@ -53,6 +53,23 @@
   letter-spacing: inherit;
 }
 
+#groom-section-195 .editorial-testimonial-195__top {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+#groom-section-195 .editorial-testimonial-195__subtitle {
+  max-width: 520px;
+  margin: 0;
+  color: #111111;
+  font-size: 18px !important;
+  font-weight: 400;
+  line-height: 1.8 !important;
+  letter-spacing: .02em;
+  text-align: right;
+}
+
 @media (min-width: 992px) {
   :is(#import-80bz-tech-statement-80b-title, #section-158-title, #studio-social-gallery-title, #open-hours-title, #contact-footer-title) {
     --text-h2: 50px;
