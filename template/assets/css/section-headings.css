@@ -71,6 +71,10 @@
 }
 
 @media (min-width: 992px) {
+  #square-products-247b {
+    padding-top: 104px;
+  }
+
   :is(#import-80bz-tech-statement-80b-title, #section-158-title, #studio-social-gallery-title, #open-hours-title, #contact-footer-title) {
     --text-h2: 50px;
     font-size: 50px !important;
