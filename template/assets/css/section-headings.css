@@ -82,6 +82,56 @@
 }
 
 @media (min-width: 992px) {
+  :is(#grooming-booking, #square-products-247b, #discount-products-248b, #craft-section-126, #import-80bz, #import-145z, #featured-catalog-244, #section-158, #groom-section-195, #studio-gallery-heading, #open-hours) {
+    --barbwoo-heading-content-gap: 64px;
+  }
+
+  :is(#square-products-247b, #discount-products-248b, #craft-section-126, #featured-catalog-244) .barbwoo-product-section-heading,
+  #grooming-booking #grooming-booking-title,
+  #groom-section-195 .editorial-testimonial-195__top,
+  #open-hours .repair-open-heading {
+    margin-bottom: var(--barbwoo-heading-content-gap);
+  }
+
+  /* Include the countdown's 23px overhang in the visible content boundary. */
+  #discount-products-248b .barbwoo-product-section-heading {
+    margin-bottom: calc(var(--barbwoo-heading-content-gap) + 23px);
+  }
+
+  /* The first barber row's border starts one Bootstrap gutter above its cell. */
+  #section-158 #section-158-title {
+    margin-bottom: calc(var(--barbwoo-heading-content-gap) + var(--bs-gutter-y, 24px));
+  }
+
+  /* Keep the craft composition together below its section heading. */
+  #craft-section-126 .body-section-126__video {
+    margin-top: 0;
+  }
+
+  #craft-section-126 .section-content > article {
+    margin-top: 15px;
+  }
+
+  #craft-section-126 .body-section-126__iso {
+    top: 0;
+  }
+
+  #import-145z.bz-145z-signature-treatments-section .bz-145z-bootstrap-column-content > header {
+    height: auto;
+    padding-bottom: var(--barbwoo-heading-content-gap);
+  }
+
+  /* The photo mosaic already contributes 24px above its images. */
+  #studio-gallery-heading {
+    padding-bottom: calc(var(--barbwoo-heading-content-gap) - 24px);
+  }
+
+  @layer barbwoo-contrast {
+    #import-80bz #import-80bz-tech-statement-80b-title {
+      margin-bottom: var(--barbwoo-heading-content-gap) !important;
+    }
+  }
+
   #craft-section-126 {
     padding-bottom: 32px;
   }
