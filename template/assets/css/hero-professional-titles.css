@@ -27,6 +27,24 @@
   background: #FFFFFF;
 }
 
+#team-lineup-233d .barbwoo-team-lineup__navigation button[data-lineup-direction="1"] {
+  border: 0;
+}
+
+#team-lineup-233d .barbwoo-team-lineup__navigation button[data-lineup-direction="1"] .barbwoo-team-lineup__nav-arrow {
+  display: none;
+}
+
+#team-lineup-233d .barbwoo-team-lineup__navigation button[data-lineup-direction="1"]::before {
+  content: "";
+  flex: none;
+  width: 36px;
+  height: 26px;
+  background: currentColor;
+  -webkit-mask: url("../images/carousel-double-chevron.svg") center / contain no-repeat;
+  mask: url("../images/carousel-double-chevron.svg") center / contain no-repeat;
+}
+
 #team-lineup-233d :is(.barbwoo-team-lineup__footer-actions, .barbwoo-team-lineup__navigation):not(:hover):not(:has(:focus-visible)) > :is(a, button) {
   border-color: #eee;
   color: #111111;
