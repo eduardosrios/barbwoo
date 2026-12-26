@@ -32,6 +32,29 @@
 }
 #groom-section-178 .aloa-legal-footer-178__legal p.dermwoo-type-step-0:is(:first-child, :last-child) {
   font-size: 16px !important;
+  color: #FFFFFF !important;
+  opacity: 0.6;
+}
+#groom-section-178.aloa-legal-footer-178 {
+  padding-bottom: 0;
+}
+#groom-section-178 .aloa-legal-footer-178__bottom-strip {
+  margin-top: 80px;
+  background: #000;
+}
+#groom-section-178 .aloa-legal-footer-178__legal {
+  min-height: 60px;
+  align-items: center;
+  padding-block: 12px;
+  border: 0;
+}
+#groom-section-178 .aloa-legal-footer-178__legal p {
+  line-height: 24px;
+}
+@media (max-width: 991px) {
+  #groom-section-178 .aloa-legal-footer-178__bottom-strip {
+    margin-top: 40px;
+  }
 }
 
 @media (min-width: 992px) {
