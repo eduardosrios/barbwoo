@@ -1,0 +1,20 @@
+@layer shared-action-buttons {
+  #section-158 .hospmed-btn[data-button-href="#section-158"] {
+    border: 0 !important;
+  }
+
+  #section-158 .hospmed-btn[data-button-href="#section-158"] > .hospmed-btn__icon {
+    display: none !important;
+  }
+
+  #section-158 .hospmed-btn[data-button-href="#section-158"]::after {
+    content: "" !important;
+    display: block !important;
+    flex: none;
+    width: 36px;
+    height: 26px;
+    background: currentColor;
+    -webkit-mask: url("../images/carousel-double-chevron.svg") center / contain no-repeat;
+    mask: url("../images/carousel-double-chevron.svg") center / contain no-repeat;
+  }
+}
