@@ -39,3 +39,16 @@
 #craft-section-126 .barbwoo-product-section-heading {
   margin-bottom: 0;
 }
+
+#craft-section-126 #craft-126-showcase-title {
+  font-size: 50px;
+  font-weight: 400;
+  line-height: 1.2 !important;
+  letter-spacing: -.01em;
+  text-transform: none;
+}
+
+#craft-section-126 #craft-126-showcase-title strong {
+  font-weight: 700;
+  letter-spacing: inherit;
+}
