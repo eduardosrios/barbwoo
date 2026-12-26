@@ -39,25 +39,22 @@
   padding-bottom: 0;
 }
 #groom-section-178 .aloa-legal-footer-178__bottom-strip {
-  margin-top: 80px;
+  margin-top: 40px;
   background: #000;
 }
 #groom-section-178 .aloa-legal-footer-178__legal {
-  min-height: 60px;
+  min-height: 88px;
   align-items: center;
-  padding-block: 12px;
+  padding-block: 24px;
   border: 0;
 }
 #groom-section-178 .aloa-legal-footer-178__legal p {
   line-height: 24px;
 }
-@media (max-width: 991px) {
-  #groom-section-178 .aloa-legal-footer-178__bottom-strip {
-    margin-top: 40px;
-  }
-}
-
 @media (min-width: 992px) {
+  #groom-section-178 .aloa-legal-footer-178__main {
+    min-height: 0;
+  }
   #groom-section-178 .aloa-legal-footer-178__links {
     grid-template-columns: max-content minmax(0, 1fr);
     column-gap: var(--bs-gutter-x);
