@@ -54,6 +54,9 @@
   line-height: 24px;
 }
 @media (min-width: 992px) {
+  #groom-section-178 .aloa-legal-footer-178__bottom-strip {
+    margin-top: 80px;
+  }
   #groom-section-178 .aloa-legal-footer-178__main {
     min-height: 0;
   }
