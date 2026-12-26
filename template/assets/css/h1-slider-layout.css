@@ -1,0 +1,10 @@
+[data-fidelity="H1"] .hero-section__looks {
+  margin-top: var(--bs-gutter-y, 1.5rem) !important;
+  margin-bottom: 0 !important;
+}
+
+@media (min-width: 992px) {
+  [data-fidelity="H1"] {
+    padding-block: 60px 72px;
+  }
+}

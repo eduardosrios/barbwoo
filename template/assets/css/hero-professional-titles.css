@@ -12,18 +12,6 @@
     font-size: 54px !important;
     font-weight: 500;
   }
-
-  body [data-fidelity="H1"] #hero-title {
-    font-size: 54px !important;
-    font-weight: 500;
-    text-align: right;
-  }
-
-  [data-fidelity="H1"] .hero-section__content p {
-    margin-inline-start: auto;
-    margin-inline-end: 0;
-    text-align: right;
-  }
 }
 
 #team-carousel-233d .barbwoo-team-lineup__person > img {

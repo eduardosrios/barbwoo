@@ -52,3 +52,34 @@
   font-weight: 700;
   letter-spacing: inherit;
 }
+
+@media (min-width: 992px) {
+  :is(#import-80bz-tech-statement-80b-title, #section-158-title, #studio-social-gallery-title, #open-hours-title, #contact-footer-title) {
+    --text-h2: 50px;
+    font-size: 50px !important;
+    font-weight: 400 !important;
+    letter-spacing: -.01em !important;
+    line-height: 1.2 !important;
+  }
+
+  :is(#import-80bz-tech-statement-80b-title, #studio-social-gallery-title) > :is(span, strong) {
+    font-size: inherit !important;
+    letter-spacing: inherit !important;
+    line-height: inherit !important;
+  }
+
+  #studio-gallery-heading #studio-social-gallery-title > span {
+    font-weight: inherit;
+    line-height: inherit !important;
+  }
+
+  #studio-gallery-heading {
+    padding-top: 64px;
+  }
+
+  @layer text-rhythm {
+    #import-80bz #import-80bz-tech-statement-80b-title {
+      font-size: 50px !important;
+    }
+  }
+}
