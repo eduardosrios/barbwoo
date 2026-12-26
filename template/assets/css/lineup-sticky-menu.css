@@ -1,3 +1,9 @@
+.barbwoo-lineup-menu .barbwoo-lineup-menu__search input:focus {
+  outline: none;
+  border: 0;
+  box-shadow: none;
+}
+
 .barbwoo-lineup-menu.is-scroll-fixed {
   position: fixed;
   inset: 0 0 auto;
