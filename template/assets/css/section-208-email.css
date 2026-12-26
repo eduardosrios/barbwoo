@@ -3,6 +3,9 @@
 }
 
 @media (min-width: 992px) {
+  #groom-section-208 .barbwoo-quiz-grid > .col-lg-6 > h2 {
+    margin-bottom: 24px;
+  }
   #groom-section-208 .barbwoo-quiz-grid > .col-lg-6 > p {
     max-width: 90%;
   }
