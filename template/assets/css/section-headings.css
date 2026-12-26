@@ -49,8 +49,12 @@
 }
 
 #craft-section-126 #craft-126-showcase-title strong {
-  font-weight: 700;
+  font-weight: inherit;
   letter-spacing: inherit;
+}
+
+#import-80bz #import-80bz-tech-statement-80b-title > strong {
+  font-weight: inherit !important;
 }
 
 #groom-section-195 .editorial-testimonial-195__top {
