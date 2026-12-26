@@ -2,10 +2,13 @@
   justify-content: flex-start;
 }
 #groom-section-178 .aloa-legal-footer-178__links {
+  --footer-title-row-gap: 26px;
   grid-template-columns: 118px minmax(0, 1fr);
   grid-template-rows: repeat(3, minmax(min-content, 1fr));
+  row-gap: var(--footer-title-row-gap);
 }
 #groom-section-178 .aloa-legal-footer-178__title-panel {
+  position: relative;
   display: grid;
   grid-column: 1;
   grid-row: 1 / span 3;
@@ -14,8 +17,17 @@
   width: max-content;
   margin: -4px -24px;
   padding: 4px var(--bs-gutter-x, 1.5rem);
-  border-right: 1px solid #FFFFFF;
+  border-right: 1px solid transparent;
   background: transparent;
+}
+#groom-section-178 .aloa-legal-footer-178__title-panel::after {
+  content: "";
+  position: absolute;
+  inset-block: calc(4px + (100% - 8px - 2 * var(--footer-title-row-gap)) / 6 - 0.5cap);
+  right: -1px;
+  width: 1px;
+  background: #FFFFFF;
+  pointer-events: none;
 }
 #groom-section-178 .aloa-legal-footer-178__title-panel b {
   color: #FFFFFF !important;
