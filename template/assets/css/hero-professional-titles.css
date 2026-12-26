@@ -14,6 +14,10 @@
   }
 }
 
+#team-lineup-233d > #team-carousel-233d {
+  padding-bottom: 40px;
+}
+
 #team-carousel-233d .barbwoo-team-lineup__person > img {
   filter: grayscale(1);
 }
