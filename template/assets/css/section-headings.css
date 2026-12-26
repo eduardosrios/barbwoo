@@ -57,6 +57,12 @@
   font-weight: inherit !important;
 }
 
+@layer barbwoo-contrast {
+  #import-80bz.barbwoo-import-z {
+    background: rgba(221, 221, 221, .32) !important;
+  }
+}
+
 #groom-section-195 .editorial-testimonial-195__top {
   flex-direction: column;
   align-items: flex-end;
@@ -75,6 +81,14 @@
 }
 
 @media (min-width: 992px) {
+  #craft-section-126 {
+    padding-bottom: 32px;
+  }
+
+  #import-80bz > .bz80-template-container {
+    padding-top: 32px;
+  }
+
   #square-products-247b {
     padding-top: 104px;
   }
