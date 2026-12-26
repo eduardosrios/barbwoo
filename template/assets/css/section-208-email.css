@@ -2,6 +2,12 @@
   background: #0C0C0C;
 }
 
+@media (min-width: 992px) {
+  #groom-section-208 .barbwoo-quiz-grid > .col-lg-6 > p {
+    max-width: 90%;
+  }
+}
+
 #groom-section-208 .barbwoo-quiz-email-field {
   display: flex;
   align-items: center;
